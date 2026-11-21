@@ -1,0 +1,21 @@
+{
+  "image": "/assets/images/g1.webp",
+  "imageAlt": "",
+  "imageWidth": 1200,
+  "imageHeight": 800,
+  "marker": "✓",
+  "items": [
+    {
+      "title": "Professional & Reliable",
+      "text": "Delivering precision-engineered plastic solutions that power innovation across Medical, Electrical, Pharma, and Automotive industries."
+    },
+    {
+      "title": "Modern & Technology-Focused",
+      "text": "Combining advanced moulding technology with industry expertise to craft durable, high-performance plastic components for every application."
+    },
+    {
+      "title": "Customer-Focused & Impactful",
+      "text": "Your trusted manufacturing partner for customized plastic products — built for quality, reliability, and industry excellence."
+    }
+  ]
+}

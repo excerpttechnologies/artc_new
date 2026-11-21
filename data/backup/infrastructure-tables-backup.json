@@ -1,0 +1,137 @@
+{
+  "pageId": "infrastructure",
+  "route": "/inf",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Machining Support",
+      "columns": [
+        "Sl.No",
+        "Machine Type",
+        "Machine Name"
+      ],
+      "rows": [
+        {
+          "Sl.No": "01",
+          "Machine Type": "Milling Machine",
+          "Machine Name": "Hooran 850x450 bed size"
+        },
+        {
+          "Sl.No": "02",
+          "Machine Type": "Cylindrical Grinding 1&2",
+          "Machine Name": "Universal dia 150x500 L & Fortuna 670 dia 80x150 L"
+        },
+        {
+          "Sl.No": "03",
+          "Machine Type": "Surface Grinder 1&2",
+          "Machine Name": "Kent (Taiwan make) 400x200x300 & John Shipman 300x150x200"
+        },
+        {
+          "Sl.No": "04",
+          "Machine Type": "Drilling machine 1&2",
+          "Machine Name": "Vertical Column Ifco make & Bench Drilling Ifco make"
+        },
+        {
+          "Sl.No": "05",
+          "Machine Type": "Bench Grinder",
+          "Machine Name": "Mico Makita"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "CNC Machining Support",
+      "columns": [
+        "Sl.No",
+        "Machine Type",
+        "Machine Make"
+      ],
+      "rows": [
+        {
+          "Sl.No": "01",
+          "Machine Type": "CNC VMC",
+          "Machine Make": "Micron Machine (Agie Charmilles) 600x450x450 mm"
+        },
+        {
+          "Sl.No": "02",
+          "Machine Type": "CNC VMC",
+          "Machine Make": "DOOSAN (Korean make) 600x500x500 mm"
+        },
+        {
+          "Sl.No": "03",
+          "Machine Type": "CNC Wirecut",
+          "Machine Make": "Sodick bed size 550x350x300 mm"
+        },
+        {
+          "Sl.No": "04",
+          "Machine Type": "CNC Wirecut",
+          "Machine Make": "Fanuc bed size 320x220x200 mm"
+        },
+        {
+          "Sl.No": "05",
+          "Machine Type": "CNC EDM",
+          "Machine Make": "Electronica and Ecomax-4322, bed size 430x320x200"
+        },
+        {
+          "Sl.No": "06",
+          "Machine Type": "CNC VMC",
+          "Machine Make": "COSMOS CVM-800 (800x510x510) export version"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Injection Moulding Support",
+      "columns": [
+        "Sl.No",
+        "Machine Name",
+        "Tonnage",
+        "Make",
+        "Shot Wt",
+        "Tie Bar"
+      ],
+      "rows": [
+        {
+          "Sl.No": "1",
+          "Machine Name": "GP-80",
+          "Tonnage": "80 T",
+          "Make": "Genius Plast",
+          "Shot Wt": "180 g",
+          "Tie Bar": "240x350 mm"
+        },
+        {
+          "Sl.No": "2",
+          "Machine Name": "EL-80",
+          "Tonnage": "80 T",
+          "Make": "Electronica",
+          "Shot Wt": "120 g",
+          "Tie Bar": "360x300 mm"
+        },
+        {
+          "Sl.No": "3",
+          "Machine Name": "HT-90",
+          "Tonnage": "90 T",
+          "Make": "Haitian",
+          "Shot Wt": "170 g",
+          "Tie Bar": "360x350 mm"
+        },
+        {
+          "Sl.No": "4",
+          "Machine Name": "EL-100",
+          "Tonnage": "100 T",
+          "Make": "Electronica",
+          "Shot Wt": "260 g",
+          "Tie Bar": "370x410 mm"
+        },
+        {
+          "Sl.No": "5",
+          "Machine Name": "PGC-100",
+          "Tonnage": "100 T",
+          "Make": "Polymech Plast Gold Coin",
+          "Shot Wt": "230 g",
+          "Tie Bar": "410x410 mm"
+        }
+      ]
+    }
+  ]
+}

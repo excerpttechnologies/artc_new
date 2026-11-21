@@ -1,0 +1,73 @@
+{
+  "enabled": true,
+  "ariaLabel": "Product images",
+  "autoplay": true,
+  "speed": 30,
+  "pauseOnHover": true,
+  "loop": true,
+  "images": [
+    {
+      "id": "facility-01",
+      "src": "/assets/images/home-facilities/facility-01.webp",
+      "alt": "Colorful perforated plastic mesh tubes",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-02",
+      "src": "/assets/images/home-facilities/facility-02.webp",
+      "alt": "Colorful green, blue and red plastic cups",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-03",
+      "src": "/assets/images/home-facilities/facility-03.webp",
+      "alt": "Yellow, blue, pink and brown perforated mesh tubes",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-04",
+      "src": "/assets/images/home-facilities/facility-04.webp",
+      "alt": "Rows of green, blue and red plastic cups",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-05",
+      "src": "/assets/images/home-facilities/facility-05.webp",
+      "alt": "Rows of colorful plastic marker pens",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-06",
+      "src": "/assets/images/home-facilities/facility-06.webp",
+      "alt": "Precision metal components in a blue tray",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-07",
+      "src": "/assets/images/home-facilities/facility-07.webp",
+      "alt": "Colorful injection-moulded plastic caps",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-08",
+      "src": "/assets/images/home-facilities/facility-08.webp",
+      "alt": "Technician working with a 3D printer",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-09",
+      "src": "/assets/images/home-facilities/facility-09.webp",
+      "alt": "Colorful plastic toy nuts and bolts",
+      "visible": true,
+      "link": ""
+    }
+  ]
+}

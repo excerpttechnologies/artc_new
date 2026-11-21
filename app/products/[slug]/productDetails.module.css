@@ -1,0 +1,60 @@
+.details {
+  color: #444;
+}
+
+.summary {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.description {
+  white-space: pre-wrap;
+}
+
+.specifications {
+  margin-top: 28px;
+}
+
+.specifications h3 {
+  color: #333;
+}
+
+.specifications dl {
+  margin: 0;
+  border-top: 1px solid #e4e9e9;
+}
+
+.specifications dl > div {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) 2fr;
+  gap: 18px;
+  padding: 11px 4px;
+  border-bottom: 1px solid #e4e9e9;
+}
+
+.specifications dt {
+  font-weight: 700;
+}
+
+.specifications dd {
+  margin: 0;
+}
+
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.detailImage {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #f1f5f5;
+}
+
+.detailImage img {
+  object-fit: cover;
+}

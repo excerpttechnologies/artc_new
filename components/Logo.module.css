@@ -1,0 +1,32 @@
+.logo {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  text-decoration: none;
+}
+
+.header {
+  gap: 12px;
+}
+
+.footer {
+  width: fit-content;
+  max-width: 100%;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.image {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  object-fit: contain;
+}
+
+@media (max-width: 860px) {
+  .footer {
+    margin-inline: auto;
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ariaLabel": "Company highlights",
+  "heading": "Producing Comprehensive High Quality Moulds...",
+  "text": "At AR Techno Craft, we combine advanced moulding technology, quality craftsmanship, and industry expertise to deliver reliable, durable, and customized plastic products.",
+  "intervalMs": 5000,
+  "previousLabel": "Previous slide",
+  "nextLabel": "Next slide",
+  "previousIcon": "‹",
+  "nextIcon": "›",
+  "showSlideLabel": "Show slide",
+  "images": [
+    "/assets/images/Gallery/images/moulds/thumb/opti/1.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/4.png",
+    "/assets/images/Gallery/images/moulds/thumb/opti/7.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/9.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/13.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/14.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/16.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/17.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/21.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/31.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/35.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/36.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/37.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/39.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/44.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/45.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/46.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/47.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/48.webp",
+    "/assets/images/Gallery/images/moulds/thumb/opti/49.webp"
+  ]
+}

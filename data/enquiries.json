@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sample-enquiry-1",
+    "sample": true,
+    "name": "Sample Enquiry",
+    "phone": "9000000001",
+    "email": "sample1@example.invalid",
+    "product": "Injection mould enquiry",
+    "requirement": "Sample record for admin testing.",
+    "source": "Contact form",
+    "createdAt": "2026-01-01T10:00:00.000Z",
+    "status": "New"
+  },
+  {
+    "id": "sample-enquiry-2",
+    "sample": true,
+    "name": "Sample Enquiry",
+    "phone": "9000000002",
+    "email": "sample2@example.invalid",
+    "product": "Moulded component enquiry",
+    "requirement": "Sample record for admin testing.",
+    "source": "Chat assistant",
+    "createdAt": "2026-01-02T10:00:00.000Z",
+    "status": "New"
+  }
+]

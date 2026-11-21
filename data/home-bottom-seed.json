@@ -1,0 +1,78 @@
+{
+  "process": {
+    "heading": "Product Moulding Workflow",
+    "steps": [
+      {
+        "id": "design",
+        "title": "Design",
+        "subtitle": "AutoCAD Modelling",
+        "icon": "FaDraftingCompass",
+        "color": "#2f6fb5",
+        "visible": true
+      },
+      {
+        "id": "raw-material",
+        "title": "Raw Material",
+        "subtitle": "Procurement & Preparation",
+        "icon": "FaCubes",
+        "color": "#2e7d32",
+        "visible": true
+      },
+      {
+        "id": "cnc-machine",
+        "title": "CNC Machine",
+        "subtitle": "Precision Moulding Process",
+        "icon": "FaIndustry",
+        "color": "#8a6d3b",
+        "visible": true
+      },
+      {
+        "id": "delivery",
+        "title": "Delivery",
+        "subtitle": "Final Product Dispatch",
+        "icon": "FaTruck",
+        "color": "#c0392b",
+        "visible": true
+      }
+    ]
+  },
+  "moulds": {
+    "heading": "Moulds",
+    "items": [
+      {
+        "id": "mould-crc-38",
+        "title": "32 cavity fully hot runner injection moulds for CRC 38MM INNER & OUTER CAPS",
+        "image": "/assets/images/home/mould-01.webp",
+        "link": "/mould",
+        "visible": true
+      },
+      {
+        "id": "mould-flipoff-13-20-a",
+        "title": "48 cavity fully hot runner injection moulds for 13MM & 20MM FLIP OFF SEALS",
+        "image": "/assets/images/home/mould-02.webp",
+        "link": "/mould",
+        "visible": true
+      },
+      {
+        "id": "mould-flipoff-13-20-b",
+        "title": "48 cavity fully hot runner injection moulds for 13MM & 20MM FLIP OFF SEALS",
+        "image": "/assets/images/home/mould-03.webp",
+        "link": "/mould",
+        "visible": true
+      }
+    ]
+  },
+  "certification": {
+    "heading": "Certification",
+    "useCertificatesPageImage": true,
+    "image": ""
+  },
+  "video": {
+    "heading": "Corporate Video",
+    "file": "/assets/videos/corporate-video.mp4",
+    "poster": "/assets/images/home/video-poster.jpg",
+    "loop": true,
+    "muted": true,
+    "showControls": false
+  }
+}

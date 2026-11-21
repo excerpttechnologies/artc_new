@@ -1,0 +1,552 @@
+.hero {
+  --hero-header-height: 135px;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: calc(100vh - var(--hero-header-height));
+  height: calc(100svh - var(--hero-header-height));
+  min-height: 520px;
+  overflow: hidden;
+  background: #e7edf1;
+}
+
+.slides,
+.slide {
+  position: absolute;
+  inset: 0;
+}
+
+.split {
+  --slide-layout: split;
+}
+
+.centered {
+  --slide-layout: centered;
+}
+
+.slide {
+  z-index: 0;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.active {
+  z-index: 1;
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.entering {
+  z-index: 3;
+  visibility: visible;
+  opacity: 1;
+}
+
+.leaving {
+  z-index: 2;
+  visibility: visible;
+  pointer-events: none;
+  opacity: 1;
+}
+
+/* Layer 1: a full-slide image with a soft blur and white veil. */
+.backgroundFrame,
+.backgroundVeil {
+  position: absolute;
+  inset: 0;
+}
+
+.backgroundFrame {
+  z-index: 0;
+  overflow: hidden;
+}
+
+.backgroundFrame img {
+  object-fit: cover;
+  filter: blur(2px);
+  transform: scale(1);
+  will-change: transform;
+}
+
+.active .backgroundFrame img {
+  animation: background-zoom 8s ease-out both;
+}
+
+.leaving .backgroundFrame img {
+  animation: none;
+  transform: scale(1.08);
+}
+
+.backgroundVeil {
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.75);
+  pointer-events: none;
+}
+
+/* Layer 2: full-frame photos clipped into the requested diagonal shapes. */
+.photoFrame {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  will-change: transform, opacity, clip-path;
+}
+
+.photoFrame img {
+  object-fit: cover;
+}
+
+.featureFrame {
+  clip-path: polygon(65% 0, 100% 0, 100% 100%, 46% 100%);
+}
+
+.leftFrame {
+  clip-path: polygon(0 0, 13% 0, 28% 100%, 0 100%);
+}
+
+.rightFrame {
+  clip-path: polygon(87.5% 0, 100% 0, 100% 100%, 72.5% 100%);
+}
+
+.triangleAccent {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  clip-path: polygon(46% 100%, 52% 100%, 50% 80%);
+  background: #0b6fd6;
+  opacity: 1;
+  transform: scale(1);
+  transform-origin: 50% 100%;
+  will-change: transform, opacity;
+}
+
+/* Layer 3: heading, optional subline, and any existing per-slide link. */
+.copy {
+  position: absolute;
+  z-index: 4;
+  box-sizing: border-box;
+  color: #111;
+}
+
+.splitCopy {
+  top: 50%;
+  left: clamp(64px, 6.5vw, 104px);
+  width: min(42%, 560px);
+  transform: translateY(-50%);
+}
+
+.centeredCopy {
+  top: 50%;
+  left: 50%;
+  width: min(68%, 880px);
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.heading {
+  margin: 0;
+  color: #111;
+  font-family: Poppins, Signika, "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.splitHeading {
+  font-size: clamp(32px, 2.5vw, 40px);
+}
+
+.centeredHeading {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: clamp(32px, 2.5vw, 40px);
+}
+
+.headingWord {
+  display: inline-block;
+  opacity: 1;
+  transform: translateY(0);
+  will-change: transform, opacity;
+}
+
+.highlight {
+  color: #00929f;
+}
+
+.subText {
+  margin: 12px 0 0;
+  color: #30343a;
+  font: 400 clamp(16px, 1.25vw, 18px)/1.4 Poppins, Signika, "Segoe UI", Arial, sans-serif;
+  opacity: 1;
+}
+
+.slideLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+  padding: 10px 20px;
+  border-radius: 4px;
+  background: #00929f;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Photos exit toward their own edge; incoming photos enter from that edge. */
+.entering.split .featureFrame {
+  animation: photo-from-right 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.leaving.split .featureFrame {
+  animation: photo-to-right 0.6s ease-in both;
+}
+
+.entering.centered .leftFrame {
+  animation: photo-from-left 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.entering.centered .rightFrame {
+  animation: photo-from-right 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.leaving.centered .leftFrame {
+  animation: photo-to-left 0.6s ease-in both;
+}
+
+.leaving.centered .rightFrame {
+  animation: photo-to-right 0.6s ease-in both;
+}
+
+/* Text reveals by word; the split subline and triangle have separate delays. */
+.entering .headingWord {
+  animation: word-rise 0.42s ease-out both;
+}
+
+.entering.split .subText,
+.entering.split .slideLink {
+  animation: fade-up 0.45s ease-out 0.9s both;
+}
+
+.entering.centered .slideLink {
+  animation: fade-up 0.45s ease-out 0.9s both;
+}
+
+.entering.split .triangleAccent {
+  animation: triangle-pop 0.4s ease-out 0.5s both;
+}
+
+.leaving .headingWord,
+.leaving .subText,
+.leaving .slideLink {
+  animation: text-fade-out 0.6s ease-in both;
+}
+
+@keyframes background-zoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+@keyframes photo-from-right {
+  from { opacity: 0; transform: translateX(100%); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes photo-from-left {
+  from { opacity: 0; transform: translateX(-100%); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes photo-to-right {
+  to { opacity: 0; transform: translateX(100%); }
+}
+
+@keyframes photo-to-left {
+  to { opacity: 0; transform: translateX(-100%); }
+}
+
+@keyframes word-rise {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes triangle-pop {
+  from { opacity: 0; transform: scale(0.72); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes text-fade-out {
+  to { opacity: 0; }
+}
+
+@keyframes simple-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes simple-fade-out {
+  to { opacity: 0; }
+}
+
+/* Controls retain the existing white outlined dots, lifted above the fixed pill. */
+.arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 8;
+  display: grid;
+  width: 48px;
+  height: 60px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font: 300 50px/1 Arial, sans-serif;
+  place-items: center;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  transform: translateY(-50%);
+}
+
+.previousArrow {
+  left: 8px;
+}
+
+.nextArrow {
+  right: 8px;
+}
+
+.dots {
+  position: absolute;
+  bottom: 96px;
+  left: 50%;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transform: translateX(-50%);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
+}
+
+.activeDot {
+  background: #fff;
+}
+
+.arrow:focus-visible,
+.dot:focus-visible,
+.slideLink:focus-visible {
+  outline: 3px solid #00929f;
+  outline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    --hero-header-height: 164px;
+  }
+}
+
+@media (max-width: 992px) {
+  .splitHeading,
+  .centeredHeading {
+    font-size: clamp(26px, 3vw, 30px);
+  }
+
+  .subText {
+    font-size: clamp(16px, 1.8vw, 18px);
+  }
+}
+
+@media (max-width: 767px) {
+  .dots {
+    bottom: 160px;
+  }
+
+  .featureFrame {
+    inset: 0 0 auto;
+    height: 36%;
+    clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%);
+  }
+
+  .triangleAccent {
+    display: none;
+  }
+
+  .splitCopy {
+    top: 38%;
+    left: 0;
+    width: 100%;
+    height: 62%;
+    padding: 16px 42px 84px;
+    text-align: center;
+    transform: none;
+  }
+
+  .splitHeading {
+    font-size: clamp(26px, 3vw, 30px);
+  }
+
+  .subText {
+    margin-top: 8px;
+    font-size: clamp(16px, 4.2vw, 18px);
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+
+  .leftFrame,
+  .rightFrame {
+    display: none;
+  }
+
+  .centeredCopy {
+    top: 46%;
+    left: 0;
+    width: 100%;
+    padding: 0 42px;
+    transform: translateY(-50%);
+  }
+
+  .centeredHeading {
+    font-size: clamp(26px, 3vw, 30px);
+  }
+
+  .arrow {
+    width: 38px;
+    height: 54px;
+    font-size: 42px;
+  }
+
+  .previousArrow {
+    left: 4px;
+  }
+
+  .nextArrow {
+    right: 4px;
+  }
+}
+
+@media (max-width: 767px) and (max-height: 700px) {
+  .featureFrame {
+    height: 23%;
+  }
+
+  .splitCopy {
+    top: 25%;
+    padding-top: 8px;
+  }
+
+  .splitHeading {
+    font-size: clamp(26px, 3vw, 30px);
+  }
+
+  .subText {
+    margin-top: 8px;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .centeredCopy {
+    top: 40%;
+  }
+
+  .centeredHeading {
+    font-size: clamp(26px, 3vw, 30px);
+  }
+}
+
+@media (max-width: 767px) and (max-height: 679px) {
+  .dots {
+    bottom: 200px;
+  }
+}
+
+@media (max-width: 767px) and (max-height: 640px) {
+  .dots {
+    bottom: 224px;
+  }
+
+  .featureFrame {
+    height: 14%;
+  }
+
+  .splitCopy {
+    top: 14%;
+  }
+
+  .splitHeading {
+    font-size: clamp(26px, 3vw, 30px);
+  }
+
+  .subText {
+    -webkit-line-clamp: 2;
+  }
+
+  .centeredCopy {
+    top: 32%;
+  }
+}
+
+@media (max-width: 576px) {
+  .heading.splitHeading,
+  .heading.centeredHeading {
+    font-size: clamp(20px, 5.5vw, 22px);
+  }
+}
+
+@media (min-width: 577px) and (max-width: 767px) and (max-height: 640px) {
+  .featureFrame {
+    height: 18%;
+  }
+
+  .splitCopy {
+    top: 17%;
+  }
+
+  .subText {
+    -webkit-line-clamp: 2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entering,
+  .leaving {
+    animation: simple-fade-in 0.3s ease both;
+  }
+
+  .leaving {
+    animation-name: simple-fade-out;
+  }
+
+  .backgroundFrame img,
+  .active .backgroundFrame img {
+    animation: none;
+    transform: scale(1);
+  }
+
+  .photoFrame,
+  .triangleAccent,
+  .headingWord,
+  .subText,
+  .slideLink {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}

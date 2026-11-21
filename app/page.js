@@ -1,69 +1,55 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import HomePageContent from "../components/HomePageContent";
+import MarqueeStrip from "../components/MarqueeStrip";
+import { notFound } from "next/navigation";
+import { getById } from "../lib/db";
+import { loadHomePageData, readContentFile } from "../lib/contentFiles";
 
-export default function Home() {
+export const dynamic = "force-dynamic";
+
+function getCertificatesPageImage(page) {
+  const item = (page?.sections || [])
+    .filter((section) => section.type === "certificateGrid" && section.visible !== false)
+    .flatMap((section) => section.items || [])
+    .find((certificate) => certificate.visible !== false && certificate.image);
+  return item?.image || "";
+}
+
+export async function generateMetadata() {
+  const site = await readContentFile("site");
+  return site.homeMetadata;
+}
+
+export default async function Home() {
+  const [page, certificatesPage] = await Promise.all([
+    getById("pages", "home"),
+    getById("pages", "certificates"),
+  ]);
+  if (page?.visible === false) notFound();
+  const data = await loadHomePageData();
+  const heroSection = page?.sections?.find((section) => section.type === "slides" && section.visible !== false);
+  const heroSlides = heroSection ? {
+    ...data.heroSlides,
+    images: (heroSection.items || [])
+      .filter((slide) => slide.visible !== false)
+      .map((slide, index) => ({ ...slide, id: slide.id || `home-hero-${index + 1}` })),
+  } : data.heroSlides;
+  const homeBottom = page?.homeBottom;
+  const certificateImage = getCertificatesPageImage(certificatesPage);
+  const resolvedHomeBottom = homeBottom ? {
+    ...homeBottom,
+    certification: {
+      ...homeBottom.certification,
+      image: homeBottom.certification.useCertificatesPageImage
+        ? certificateImage || homeBottom.certification.image
+        : homeBottom.certification.image,
+    },
+  } : null;
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.js</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <HomePageContent
+      data={{ ...data, heroSlides }}
+      marquee={<MarqueeStrip facilitiesCarousel={page?.facilitiesCarousel} />}
+      homeBottom={resolvedHomeBottom}
+      homeHighlights={page?.homeHighlights}
+    />
   );
 }

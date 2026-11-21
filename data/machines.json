@@ -1,0 +1,26 @@
+{
+  "ariaLabel": "Our machinery",
+  "items": [
+    {
+      "image": "/assets/images/cnc2.webp",
+      "imageWidth": 249,
+      "imageHeight": 268,
+      "title": "CNC Machine",
+      "text": "Our CNC machining services enable rapid and precise product development with exceptional accuracy and surface finish. We specialize in prototype and small-batch production, turning your 3D designs into functional parts within days. Using advanced multi-axis machines, we handle complex geometries and diverse materials with ease. From concept to completion, we ensure consistent quality, tight tolerances, and on-time delivery for every project."
+    },
+    {
+      "image": "/assets/images/cnc1.webp",
+      "imageWidth": 740,
+      "imageHeight": 525,
+      "title": "CNC Machine",
+      "text": "Our state-of-the-art CNC machining unit brings innovation and precision together to accelerate your product development process. We create high-quality molds, prototypes, and production components that meet demanding industrial standards. Every part is engineered with advanced CAD/CAM tools and automated machining accuracy for flawless results. With a focus on speed, reliability, and craftsmanship, we help transform your ideas into finished products — faster than ever."
+    },
+    {
+      "image": "/assets/images/cnc3.webp",
+      "imageWidth": 740,
+      "imageHeight": 740,
+      "title": "VMC Machine",
+      "text": "Our CNC machining capabilities serve a wide range of industries including Medical, Electrical, Pharma, and Automotive sectors. We deliver precision-engineered plastic and metal components that meet each industry's unique performance and quality standards. From intricate medical housings to durable automotive fittings, every part is produced with accuracy, consistency, and reliability. By combining advanced machinery, skilled craftsmanship, and strict quality control, we ensure excellence from prototype to production."
+    }
+  ]
+}

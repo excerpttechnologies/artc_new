@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "iconColor": "#1e88e5",
+  "items": [
+    {
+      "id": "professional-reliable",
+      "title": "Professional & Reliable",
+      "text": "Delivering precision-engineered plastic solutions that power innovation across Medical, Electrical, Pharma, and Automotive industries.",
+      "visible": true
+    },
+    {
+      "id": "modern-technology-focused",
+      "title": "Modern & Technology-Focused",
+      "text": "Combining advanced moulding technology with industry expertise to craft durable, high-performance plastic components for every application.",
+      "visible": true
+    },
+    {
+      "id": "customer-focused-impactful",
+      "title": "Customer-Focused & Impactful",
+      "text": "Your trusted manufacturing partner for customized plastic products - built for quality, reliability, and industry excellence.",
+      "visible": true
+    }
+  ],
+  "image": {
+    "src": "/assets/images/g1.webp",
+    "alt": "Precision plastic injection moulds",
+    "maxHeight": 420
+  }
+}

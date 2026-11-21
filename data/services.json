@@ -1,0 +1,50 @@
+{
+  "intro": {
+    "heading": "Precision Plastic Injection Moulding & Moulded Components",
+    "text": "AR TECHNO CRAFT was established in 2022 and specializes in the design and manufacturing of moulds, press tools, jigs and fixtures, and production of injection moulding components. We serve satisfied clients in and around the state across Automotive, Medical, Toys, and Electrical & Electronic parts. We are committed to precision tool making and quality objectives."
+  },
+  "items": [
+    {
+      "image": "/assets/images/41.webp",
+      "imageWidth": 1200,
+      "imageHeight": 586,
+      "title": "Custom Plastic Moulding",
+      "description": "concept to production — we deliver precision-engineered moulded parts with superior strength and consistency."
+    },
+    {
+      "image": "/assets/images/p2.webp",
+      "imageWidth": 1024,
+      "imageHeight": 570,
+      "title": "Industry-Specific Manufacturing",
+      "description": "Tailored plastic solutions designed for Medical, Electrical, Pharma, and Automotive requirements with strict quality compliance."
+    },
+    {
+      "image": "/assets/images/p5.webp",
+      "imageWidth": 680,
+      "imageHeight": 340,
+      "title": "End-to-End Production & Delivery",
+      "description": "Complete in-house tooling, assembly, and packaging to ensure fast turnaround and reliable delivery every time."
+    },
+    {
+      "image": "/assets/images/p4.webp",
+      "imageWidth": 1024,
+      "imageHeight": 508,
+      "title": "Product Design & Prototyping",
+      "description": "Transform your concept into reality with our advanced CAD/CAM design and rapid prototyping."
+    },
+    {
+      "image": "/assets/images/p6.webp",
+      "imageWidth": 1024,
+      "imageHeight": 964,
+      "title": "Tooling & Mold Development",
+      "description": "Precision mold design & fabrication ensuring longevity and cost efficiency."
+    },
+    {
+      "image": "/assets/images/p3.webp",
+      "imageWidth": 1024,
+      "imageHeight": 676,
+      "title": "Quality Assurance & Compliance",
+      "description": "ISO-certified testing to ensure every part meets the highest levels of safety, reliability & performance."
+    }
+  ]
+}

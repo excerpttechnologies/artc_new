@@ -1,0 +1,32 @@
+{
+  "companyName": "AR TechnoCraft",
+  "tagline": "- Empowering mechanical minds to build the world of tomorrow. Start your journey here",
+  "sectionTitles": {
+    "quickLinks": "QUICK LINKS",
+    "contactInfo": "CONTACT INFO"
+  },
+  "contactInfo": {
+    "address": {
+      "label": "1st Floor, B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post Bangalore, Karnataka-560048",
+      "href": "https://www.google.com/maps/search/?api=1&query=1st%20Floor%2C%20B134%2F1%2C%20KSSIDC%20ITI%20Estate%2C%20Whitefield%20Road%2C%20Mahadevpura%20Post%20Bangalore%2C%20Karnataka-560048",
+      "icon": "fa-solid fa-location-dot",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    "phone": {
+      "label": "+91 99163 67445",
+      "href": "tel:+919916367445",
+      "icon": "fa-solid fa-phone"
+    },
+    "email": {
+      "label": "info@artechnocraft.com",
+      "href": "mailto:info@artechnocraft.com",
+      "icon": "fa-solid fa-envelope"
+    }
+  },
+  "copyright": {
+    "beforeDesigner": "© 2026 ARTC. All rights reserved. Designed by",
+    "designerName": "Excerpt Technologies",
+    "designerHref": "#"
+  }
+}

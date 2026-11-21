@@ -1,0 +1,980 @@
+[
+  {
+    "id": "home",
+    "slug": "home",
+    "route": "/",
+    "title": "Home",
+    "visible": true,
+    "heroImage": "/assets/images/41.webp",
+    "facilitiesCarousel": {
+      "enabled": true,
+      "ariaLabel": "Product images",
+      "autoplay": true,
+      "speed": 30,
+      "pauseOnHover": true,
+      "loop": true,
+      "images": [
+        {
+          "id": "facility-01",
+          "src": "/assets/images/home-facilities/facility-01.webp",
+          "alt": "Colorful perforated plastic mesh tubes",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-02",
+          "src": "/assets/images/home-facilities/facility-02.webp",
+          "alt": "Colorful green, blue and red plastic cups",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-03",
+          "src": "/assets/images/home-facilities/facility-03.webp",
+          "alt": "Yellow, blue, pink and brown perforated mesh tubes",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-04",
+          "src": "/assets/images/home-facilities/facility-04.webp",
+          "alt": "Rows of green, blue and red plastic cups",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-05",
+          "src": "/assets/images/home-facilities/facility-05.webp",
+          "alt": "Rows of colorful plastic marker pens",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-06",
+          "src": "/assets/images/home-facilities/facility-06.webp",
+          "alt": "Precision metal components in a blue tray",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-07",
+          "src": "/assets/images/home-facilities/facility-07.webp",
+          "alt": "Colorful injection-moulded plastic caps",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-08",
+          "src": "/assets/images/home-facilities/facility-08.webp",
+          "alt": "Technician working with a 3D printer",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-09",
+          "src": "/assets/images/home-facilities/facility-09.webp",
+          "alt": "Colorful plastic toy nuts and bolts",
+          "visible": true,
+          "link": ""
+        }
+      ]
+    },
+    "homeHighlights": {
+      "enabled": true,
+      "iconColor": "#1e88e5",
+      "items": [
+        {
+          "id": "professional-reliable",
+          "title": "Professional & Reliable",
+          "text": "Delivering precision-engineered plastic solutions that power innovation across Medical, Electrical, Pharma, and Automotive industries.",
+          "visible": true
+        },
+        {
+          "id": "modern-technology-focused",
+          "title": "Modern & Technology-Focused",
+          "text": "Combining advanced moulding technology with industry expertise to craft durable, high-performance plastic components for every application.",
+          "visible": true
+        },
+        {
+          "id": "customer-focused-impactful",
+          "title": "Customer-Focused & Impactful",
+          "text": "Your trusted manufacturing partner for customized plastic products - built for quality, reliability, and industry excellence.",
+          "visible": true
+        }
+      ],
+      "image": {
+        "src": "/assets/images/g1.webp",
+        "alt": "Precision plastic injection moulds",
+        "maxHeight": 420
+      }
+    },
+    "homeBottom": {
+      "process": {
+        "heading": "Product Moulding Workflow",
+        "steps": [
+          {
+            "id": "design",
+            "title": "Design",
+            "subtitle": "AutoCAD Modelling",
+            "icon": "FaDraftingCompass",
+            "color": "#2f6fb5",
+            "visible": true
+          },
+          {
+            "id": "raw-material",
+            "title": "Raw Material",
+            "subtitle": "Procurement & Preparation",
+            "icon": "FaCubes",
+            "color": "#2e7d32",
+            "visible": true
+          },
+          {
+            "id": "cnc-machine",
+            "title": "CNC Machine",
+            "subtitle": "Precision Moulding Process",
+            "icon": "FaIndustry",
+            "color": "#8a6d3b",
+            "visible": true
+          },
+          {
+            "id": "delivery",
+            "title": "Delivery",
+            "subtitle": "Final Product Dispatch",
+            "icon": "FaTruck",
+            "color": "#c0392b",
+            "visible": true
+          }
+        ]
+      },
+      "moulds": {
+        "heading": "Moulds",
+        "items": [
+          {
+            "id": "mould-crc-38",
+            "title": "32 cavity fully hot runner injection moulds for CRC 38MM INNER & OUTER CAPS",
+            "image": "/assets/images/home/mould-01.webp",
+            "link": "/mould",
+            "visible": true
+          },
+          {
+            "id": "mould-flipoff-13-20-a",
+            "title": "48 cavity fully hot runner injection moulds for 13MM & 20MM FLIP OFF SEALS",
+            "image": "/assets/images/home/mould-02.webp",
+            "link": "/mould",
+            "visible": true
+          },
+          {
+            "id": "mould-flipoff-13-20-b",
+            "title": "48 cavity fully hot runner injection moulds for 13MM & 20MM FLIP OFF SEALS",
+            "image": "/assets/images/home/mould-03.webp",
+            "link": "/mould",
+            "visible": true
+          }
+        ]
+      },
+      "certification": {
+        "heading": "Certification",
+        "useCertificatesPageImage": true,
+        "image": ""
+      },
+      "video": {
+        "heading": "Corporate Video",
+        "file": "/assets/videos/corporate-video.mp4",
+        "poster": "/assets/images/home/video-poster.jpg",
+        "loop": true,
+        "muted": true,
+        "showControls": false
+      }
+    },
+    "sections": [
+      {
+        "type": "slides",
+        "items": [
+          {
+            "id": "hero-slide-01",
+            "image": "/assets/images/home-slider/slide-01.webp",
+            "alt": "Colourful numbered injection-moulded plastic components",
+            "heading": "providing friendly consultation on product design, mould design and manufacture and supply of the highest quality injection moulded components.",
+            "text": "",
+            "buttonLabel": "",
+            "buttonHref": "",
+            "visible": true
+          },
+          {
+            "id": "hero-slide-02",
+            "image": "/assets/images/home-slider/slide-02.webp",
+            "alt": "Colourful rows of moulded plastic components",
+            "heading": "Specialty Machinery That Make Our World",
+            "text": "",
+            "buttonLabel": "",
+            "buttonHref": "",
+            "visible": true
+          },
+          {
+            "id": "hero-slide-03",
+            "image": "/assets/images/home-slider/slide-03.webp",
+            "alt": "Precision industrial moulding machinery",
+            "heading": "Engineered to be enjoyed",
+            "text": "",
+            "buttonLabel": "",
+            "buttonHref": "",
+            "visible": true
+          },
+          {
+            "id": "hero-slide-04",
+            "image": "/assets/images/home-slider/slide-04.webp",
+            "alt": "Operator measuring a mould with a digital gauge",
+            "heading": "Precision manufacture of moulds, to the tightest tolerances.",
+            "text": "",
+            "buttonLabel": "",
+            "buttonHref": "",
+            "visible": true
+          }
+        ]
+      },
+      {
+        "type": "clientCarousel",
+        "items": [
+          {
+            "name": "Elmex",
+            "image": "/assets/images/client1.webp",
+            "visible": true
+          },
+          {
+            "name": "Aequus",
+            "image": "/assets/images/client2.webp",
+            "visible": true
+          },
+          {
+            "name": "",
+            "image": "/assets/images/client3.webp",
+            "visible": true
+          },
+          {
+            "name": "TE Connectivity",
+            "image": "/assets/images/client4.webp",
+            "visible": true
+          },
+          {
+            "name": "Altigreen",
+            "image": "/assets/images/client5.webp",
+            "visible": true
+          },
+          {
+            "name": "Little Fingers",
+            "image": "/assets/images/client6.webp",
+            "visible": true
+          },
+          {
+            "name": "JTPL",
+            "image": "/assets/images/client7.webp",
+            "visible": true
+          },
+          {
+            "name": "Atumobile",
+            "image": "/assets/images/client8.webp",
+            "visible": true
+          },
+          {
+            "name": "Prebo",
+            "image": "/assets/images/client9.webp",
+            "visible": true
+          },
+          {
+            "name": "Lumax",
+            "image": "/assets/images/client10.webp",
+            "visible": true
+          }
+        ]
+      },
+      {
+        "type": "intro",
+        "heading": "Precision Plastic Injection Moulding & Moulded Components",
+        "text": "AR TECHNO CRAFT was established in 2022 and specializes in the design and manufacturing of moulds, press tools, jigs and fixtures, and production of injection moulding components. We serve satisfied clients in and around the state across Automotive, Medical, Toys, and Electrical & Electronic parts. We are committed to precision tool making and quality objectives."
+      },
+      {
+        "type": "services",
+        "items": [
+          {
+            "image": "/assets/images/41.webp",
+            "title": "Custom Plastic Moulding",
+            "description": "concept to production — we deliver precision-engineered moulded parts with superior strength and consistency."
+          },
+          {
+            "image": "/assets/images/p2.webp",
+            "title": "Industry-Specific Manufacturing",
+            "description": "Tailored plastic solutions designed for Medical, Electrical, Pharma, and Automotive requirements with strict quality compliance."
+          },
+          {
+            "image": "/assets/images/p5.webp",
+            "title": "End-to-End Production & Delivery",
+            "description": "Complete in-house tooling, assembly, and packaging to ensure fast turnaround and reliable delivery every time."
+          },
+          {
+            "image": "/assets/images/p4.webp",
+            "title": "Product Design & Prototyping",
+            "description": "Transform your concept into reality with our advanced CAD/CAM design and rapid prototyping."
+          },
+          {
+            "image": "/assets/images/p6.webp",
+            "title": "Tooling & Mold Development",
+            "description": "Precision mold design & fabrication ensuring longevity and cost efficiency."
+          },
+          {
+            "image": "/assets/images/p3.webp",
+            "title": "Quality Assurance & Compliance",
+            "description": "ISO-certified testing to ensure every part meets the highest levels of safety, reliability & performance."
+          }
+        ]
+      },
+      {
+        "type": "features",
+        "image": "/assets/images/g1.webp",
+        "items": [
+          {
+            "title": "Professional & Reliable",
+            "text": "Delivering precision-engineered plastic solutions that power innovation across Medical, Electrical, Pharma, and Automotive industries."
+          },
+          {
+            "title": "Modern & Technology-Focused",
+            "text": "Combining advanced moulding technology with industry expertise to craft durable, high-performance plastic components for every application."
+          },
+          {
+            "title": "Customer-Focused & Impactful",
+            "text": "Your trusted manufacturing partner for customized plastic products — built for quality, reliability, and industry excellence."
+          }
+        ]
+      },
+      {
+        "type": "machinery",
+        "items": [
+          {
+            "image": "/assets/images/cnc2.webp",
+            "imageWidth": 249,
+            "imageHeight": 268,
+            "title": "CNC Machine",
+            "text": "Our CNC machining services enable rapid and precise product development with exceptional accuracy and surface finish. We specialize in prototype and small-batch production, turning your 3D designs into functional parts within days. Using advanced multi-axis machines, we handle complex geometries and diverse materials with ease. From concept to completion, we ensure consistent quality, tight tolerances, and on-time delivery for every project."
+          },
+          {
+            "image": "/assets/images/cnc1.webp",
+            "imageWidth": 740,
+            "imageHeight": 525,
+            "title": "CNC Machine",
+            "text": "Our state-of-the-art CNC machining unit brings innovation and precision together to accelerate your product development process. We create high-quality molds, prototypes, and production components that meet demanding industrial standards. Every part is engineered with advanced CAD/CAM tools and automated machining accuracy for flawless results. With a focus on speed, reliability, and craftsmanship, we help transform your ideas into finished products — faster than ever."
+          },
+          {
+            "image": "/assets/images/cnc3.webp",
+            "imageWidth": 740,
+            "imageHeight": 740,
+            "title": "VMC Machine",
+            "text": "Our CNC machining capabilities serve a wide range of industries including Medical, Electrical, Pharma, and Automotive sectors. We deliver precision-engineered plastic and metal components that meet each industry's unique performance and quality standards. From intricate medical housings to durable automotive fittings, every part is produced with accuracy, consistency, and reliability. By combining advanced machinery, skilled craftsmanship, and strict quality control, we ensure excellence from prototype to production."
+          }
+        ]
+      },
+      {
+        "type": "workflow",
+        "title": "Product Moulding Workflow",
+        "items": [
+          [
+            "Design",
+            "AutoCAD Modelling"
+          ],
+          [
+            "Raw Material",
+            "Procurement & Preparation"
+          ],
+          [
+            "CNC Machine",
+            "Precision Moulding Process"
+          ],
+          [
+            "Delivery",
+            "Final Product Dispatch"
+          ]
+        ]
+      },
+      {
+        "type": "homeMedia",
+        "columns": [
+          {
+            "type": "moulds",
+            "title": "Moulds",
+            "items": [
+              {
+                "image": "/assets/images/Gallery/images/moulds/thumb/opti/44.webp",
+                "text": "32 cavity fully hot runner injection moulds for CRC 38MM INNER & OUTER CAPS"
+              },
+              {
+                "image": "/assets/images/Gallery/images/moulds/thumb/opti/45.webp",
+                "text": "48 cavity fully hot runner injection moulds for 13MM & 20MM FLIP OFF SEALS"
+              },
+              {
+                "image": "/assets/images/Gallery/images/moulds/thumb/opti/46.webp",
+                "text": "48 cavity fully hot runner injection moulds for 13MM & 20MM FLIP OFF SEALS"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "title": "Certification",
+            "image": "/assets/images/certify3-BtZagwWK.jpg",
+            "alt": "ISO 9001:2015 Otabu certificate"
+          },
+          {
+            "type": "video",
+            "title": "Corporate Video",
+            "src": "/assets/images/video.mp4",
+            "poster": "/assets/images/hp1.webp"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Products & Manufacturing Facilities",
+        "text": "AR TECHNO CRAFT will consistently provide products & services that meet or exceed the requirements. We will actively pursue ever improving quality through programs that enable each employee to do their job right the first time and every time.",
+        "href": "/products",
+        "linkLabel": "Read More"
+      },
+      {
+        "type": "gallery",
+        "layout": "home",
+        "heading": "Gallery",
+        "items": [
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/1.webp", "caption": "Gallery 1" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/4.png", "caption": "Gallery 2" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/7.webp", "caption": "Gallery 3" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/9.webp", "caption": "Gallery 4" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/13.webp", "caption": "Gallery 5" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/14.webp", "caption": "Gallery 6" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/16.webp", "caption": "Gallery 7" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/17.webp", "caption": "Gallery 8" },
+          { "image": "/assets/images/Gallery/images/moulds/thumb/opti/21.webp", "caption": "Gallery 9" }
+        ]
+      },
+      {
+        "type": "aboutSummary",
+        "heading": "About Us",
+        "text": "M/S. AR TECHNO CRAFT established in 2022, expertise in Design & Manufacturing of molds, press tools, jigs and fixture, and production of injection molding components. it has well satisfied clients in and around the state, in all the sectors (i.e. : Automotive, Medical, Toys, Electrical & Electronic parts). The company is determined for precision tool making and manufacturing of molding components. The strategic completive of AR TECHNO CRAFT are committed to customer to manufacturing of plastic injection moulds and molding components as per customer requirement to produce the good quality products by monitoring and measuring and continually improving process to achieve quality product and quality objectives.",
+        "image": "/assets/images/company_profile_1-CVaGTy2M.jpg",
+        "buttonLabel": "Read More",
+        "buttonHref": "/about"
+      }
+    ]
+  },
+  {
+    "id": "about-us",
+    "slug": "about-us",
+    "route": "/about",
+    "title": "Company Profile",
+    "visible": true,
+    "heroImage": "/assets/images/company_profile_1-CVaGTy2M.jpg",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "text": "M/S. AR TECHNO CRAFT established in 2022, expertise in Design & Manufacturing of molds, press tools, jigs and fixture, and production of injection molding components. it has well satisfied clients in and around the state, in all the sectors (i.e. : Automotive, Medical, Toys, Electrical & Electronic parts). The company is determined for precision tool making and manufacturing of molding components. The strategic completive of AR TECHNO CRAFT are committed to customer to manufacturing of plastic injection moulds and molding components as per customer requirement to produce the good quality products by monitoring and measuring and continually improving process to achieve quality product and quality objectives."
+      },
+      {
+        "type": "text",
+        "hideHeading": true,
+        "text": "Since 2003, artechnocraft has been a significantly expanding company, producing high quality moulds, custom made moulds, and manufacturing specialty moulds for requirements in both the Indian and overseas markets. Our customer focused attitude combined with meticulous research and development, enables us to deliver innovative, difficult-to-source moulds and products."
+      },
+      {
+        "type": "text",
+        "heading": "Vision",
+        "text": "To be a leading global partner in precision plastic manufacturing, recognized for quality, innovation, and customer satisfaction."
+      },
+      {
+        "type": "text",
+        "heading": "Mission",
+        "text": "To continuously improve our technology, process, and people to provide sustainable and value-driven plastic products across diverse industries."
+      },
+      {
+        "type": "list",
+        "heading": "Industries",
+        "items": [
+          "FMCG",
+          "Auto Mobile Engineering",
+          "Medical",
+          "Electrical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "company-profile",
+    "slug": "company-profile",
+    "route": "/company-profile",
+    "title": "Company Profile",
+    "visible": true,
+    "heroImage": "/assets/images/company_profile_1-CVaGTy2M.jpg",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "text": "M/S. AR TECHNO CRAFT established in 2022, expertise in Design & Manufacturing of molds, press tools, jigs and fixture, and production of injection molding components. it has well satisfied clients in and around the state, in all the sectors (i.e. : Automotive, Medical, Toys, Electrical & Electronic parts). The company is determined for precision tool making and manufacturing of molding components. The strategic completive of AR TECHNO CRAFT are committed to customer to manufacturing of plastic injection moulds and molding components as per customer requirement to produce the good quality products by monitoring and measuring and continually improving process to achieve quality product and quality objectives."
+      },
+      {
+        "type": "text",
+        "hideHeading": true,
+        "text": "Since 2003, artechnocraft has been a significantly expanding company, producing high quality moulds, custom made moulds, and manufacturing specialty moulds for requirements in both the Indian and overseas markets. Our customer focused attitude combined with meticulous research and development, enables us to deliver innovative, difficult-to-source moulds and products."
+      },
+      {
+        "type": "text",
+        "heading": "Vision",
+        "text": "To be a leading global partner in precision plastic manufacturing, recognized for quality, innovation, and customer satisfaction."
+      },
+      {
+        "type": "text",
+        "heading": "Mission",
+        "text": "To continuously improve our technology, process, and people to provide sustainable and value-driven plastic products across diverse industries."
+      },
+      {
+        "type": "list",
+        "heading": "Industries",
+        "items": [
+          "FMCG",
+          "Auto Mobile Engineering",
+          "Medical",
+          "Electrical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "values",
+    "slug": "values",
+    "route": "/about1",
+    "title": "Values",
+    "visible": true,
+    "heroImage": "/assets/images/values_1-Bq2m-76r.jpg",
+    "sections": [
+      {
+        "type": "values",
+        "heading": "Our Values",
+        "items": [
+          {
+            "heading": "Customer Focus",
+            "text": "We listen closely to customer needs and deliver dependable, application-focused solutions.",
+            "image": "/assets/images/customer_focus-DcPAeUi0.png"
+          },
+          {
+            "heading": "Quality",
+            "text": "We work to consistently meet requirements and continually improve our products and processes.",
+            "image": "/assets/images/quality-wZfFQADE.png"
+          },
+          {
+            "heading": "Teamwork",
+            "text": "Our people collaborate across design, tooling, and production to achieve shared goals.",
+            "image": "/assets/images/teamwork-CQSd1X5T.png"
+          },
+          {
+            "heading": "Trust",
+            "text": "We build lasting relationships through responsible, transparent, and reliable work.",
+            "image": "/assets/images/trust-Mrr_M7xV.png"
+          },
+          {
+            "heading": "Co-operation",
+            "text": "We partner with customers and colleagues to solve challenges and deliver value.",
+            "image": "/assets/images/co_operation-LQHAhspg.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "product-design",
+    "slug": "product-design",
+    "route": "/product",
+    "title": "Product Design",
+    "visible": true,
+    "heroImage": "/assets/images/product_design_1-BCz0twBW.jpg",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Product Design",
+        "text": "our Product Design team bridges creativity and engineering precision. We use advanced CAD/CAM software and 3D modeling tools to design plastic components that meet functional, aesthetic, and production requirements. Our engineers collaborate closely with clients to optimize each design for durability, material efficiency, and moldability. From concept sketches to final 3D prototypes, we ensure every product is ready for flawless manufacturing and real-world performance."
+      }
+    ]
+  },
+  {
+    "id": "rapid-prototype",
+    "slug": "rapid-prototype",
+    "route": "/Rapid",
+    "title": "Rapid Prototype",
+    "visible": true,
+    "heroImage": "/assets/images/product/inner-bann/opti/rapid_protype_1.webp",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Rapid Prototype",
+        "text": "Rapid Prototyping is often used to create a physical sample of a design concept. It can be used to calculate form, fit and function and to evaluate new and innovative ideas."
+      },
+      {
+        "type": "text",
+        "hideHeading": true,
+        "text": "we specialize in producing of high-quality, low cost rapid prototypes. With a range of technologies at our disposal, we are the ideal one stop shop for all your prototyping requirements, and when you’re prepared we also provide volume manufacturing up to hundreds of thousands of units."
+      },
+      {
+        "type": "list",
+        "heading": "Benefits of Prototypes",
+        "items": [
+          "Show your customers and investors a model of your product",
+          "Demonstrate the appearance, dimensions and features of your product",
+          "Test your design for its suitability",
+          "Save time and money by identifying and reducing design flaws",
+          "Improve and streamline the production process",
+          "Create multiple versions with different colors, surface textures, etc."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mould-design",
+    "slug": "mould-design",
+    "route": "/mould",
+    "title": "Mould Design",
+    "visible": true,
+    "heroImage": "/assets/images/mould/inner-bann/opti/mould_design_1.webp",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Mould Design",
+        "text": "With our wide ranging experience in tooling, we have the expertise and perspectives to design and deliver. Staying sharp and up to date with these fundamental skills allows us to invent higher innovative solutions, continuously reinventing how we do molds. Understanding the crux of the technical outlook permits us to approach our designs with endless creativity. Addtionaly, using automated programs allows us to test our designs before going into production, giving us added flexibility when designing and engineering molds."
+      }
+    ]
+  },
+  {
+    "id": "mould-manufacturing",
+    "slug": "mould-manufacturing",
+    "route": "/mmanu",
+    "title": "Mould manufacturing",
+    "visible": true,
+    "heroImage": "/assets/images/mmanu/inner-bann/opti/mould_manufacturing_1.webp",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Mould manufacturing",
+        "text": "With deep roots in mold tooling, Mold & Design, we have the expertise and perspectives to efficiently design, build and deliver high-performing, custom, mold manufacturing solutions for a variety of applications."
+      },
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Single & Multi-cavity Moulds",
+        "text": "Single & Multi cavity molds - From single cavity molds for lesser volumes to multi-cavity molds for high-volume parts, we are equipped and ready for any challenge. Based on a customer’s needs, we offer the greatest value with our mold manufacturing service, taking into consideration of lower upfront costs, minimal long-term maintenance and overall exceptional quality."
+      },
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Bridge Tooling",
+        "text": "Bridge Tooling - It grants us to produce tools proficient of supporting small quantities while gaining market acceptance. It saves from premature spending on expensive tools or prototypes, gauging performance before making a huge investment. We offer this to our clients to simplify their supply chains while allowing them to commercialize their product instantly and affordably while securing market acceptance. Once they are ready to go ahead with the real thing, we haul out every rupee of cost and go full bore on tooling."
+      }
+    ]
+  },
+  {
+    "id": "mould-testing",
+    "slug": "mould-testing",
+    "route": "/mtq",
+    "title": "Mould Testing & Qualifying",
+    "visible": true,
+    "heroImage": "/assets/images/mtq/inner-bann/opti/mass_production_1.webp",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Mould Testing & Qualifying",
+        "text": "Unlike others we carry the mould testing activity at our premises itself, we take pride in having armed with latest processors which are completely managed by high end injection moulding machines from across various global standard branded companies and perform the testing activity in full range of capacity."
+      },
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Qualification",
+        "text": "Our well trained and experienced staff does the Mould qualification, they perform the process and qualify the moulds after many stages of careful and accurate exercises for outstanding results in production. We also practice a habit of delivering the qualified and validated moulds by our own staff so as to ensure that the commissioning of the mould is done perfectly for our clients."
+      }
+    ]
+  },
+  {
+    "id": "mass-production",
+    "slug": "mass-production",
+    "route": "/mp",
+    "title": "Mass Production",
+    "visible": true,
+    "heroImage": "/assets/images/mp/inner-bann/opti/mould_testing_1.webp",
+    "sections": [
+      {
+        "type": "text",
+        "hideHeading": true,
+        "heading": "Mass Production",
+        "text": "Seamlessly integrating our in-house processes, we also work with outsource partners to maintain optimal quality and efficiency. Overseeing the entire process gives us the ability to manage the material selection and mold design, ensuring a successful run from start to finish. This allows us to speed things up and control schedules solely based on our own (and our clients’) sense of urgency and priorities."
+      },
+      {
+        "type": "text",
+        "heading": "Service highlighting points",
+        "text": "artechnocraft is consistently striving for excellence as a sustainable outsource. Through employing world-className viable manufacturing and environmentally friendly practices, we enhance the profitability of our customers – understanding that reducing energy – means producing higher economical plastic components and industrial solutions."
+      },
+      {
+        "type": "text",
+        "heading": "Quality highlighting points",
+        "text": "A commitment to meeting the long term needs of our customers by providing an environment of continuous improvement though which our customers and artechnocraft will prosper and share in long term profitability."
+      }
+    ]
+  },
+  {
+    "id": "infrastructure",
+    "slug": "infrastructure",
+    "route": "/inf",
+    "title": "Infrastructure",
+    "visible": true,
+    "heroImage": "/assets/images/Gallery/images/moulds/thumb/opti/54.webp",
+    "sections": [
+      {
+        "type": "text",
+        "heading": "Machining support",
+        "text": "Our machining and CNC facilities support precision mould and component manufacturing."
+      },
+      {
+        "type": "gallery",
+        "heading": "CNC and Infrastructure Gallery",
+        "items": [
+          {
+            "image": "/assets/images/cnc1.webp",
+            "caption": "CNC machine 1"
+          },
+          {
+            "image": "/assets/images/cnc2.webp",
+            "caption": "CNC machine 2"
+          },
+          {
+            "image": "/assets/images/cnc3.webp",
+            "caption": "CNC machine 3"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/46.webp",
+            "caption": "Infrastructure 1"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/47.webp",
+            "caption": "Infrastructure 2"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/48.webp",
+            "caption": "Infrastructure 3"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/49.webp",
+            "caption": "Infrastructure 4"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/50.webp",
+            "caption": "Infrastructure 5"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/51.webp",
+            "caption": "Infrastructure 6"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/52.webp",
+            "caption": "Infrastructure 7"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/53.webp",
+            "caption": "Infrastructure 8"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/35.webp",
+            "caption": "Infrastructure 9"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/36.webp",
+            "caption": "Infrastructure 10"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/37.webp",
+            "caption": "Infrastructure 11"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/9.webp",
+            "caption": "Infrastructure 12"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/54.webp",
+            "caption": "Infrastructure 13"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/55.webp",
+            "caption": "Infrastructure 14"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/56.webp",
+            "caption": "Infrastructure 15"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/57.webp",
+            "caption": "Infrastructure 16"
+          },
+          {
+            "image": "/assets/images/Gallery/images/moulds/thumb/opti/58.webp",
+            "caption": "Infrastructure 17"
+          }
+        ]
+      }
+    ],
+    "tables": [],
+    "images": [],
+    "seoTitle": "",
+    "seoDescription": "",
+    "items": []
+  },
+  {
+    "id": "clients",
+    "slug": "clients",
+    "route": "/Client",
+    "title": "Clients",
+    "visible": true,
+    "heroImage": "/assets/images/clients-Bm6C7IKY.jpg",
+    "sections": [
+      {
+        "type": "text",
+        "heading": "Our Clients",
+        "text": "We are proud to work with customers across automotive, medical, toys, electrical and electronic sectors."
+      },
+      {
+        "type": "logoGrid",
+        "heading": "Our Clients",
+        "items": [
+          {
+            "name": "Elmex",
+            "image": "/assets/images/client1.webp",
+            "visible": true
+          },
+          {
+            "name": "Aequus",
+            "image": "/assets/images/client2.webp",
+            "visible": true
+          },
+          {
+            "name": "",
+            "image": "/assets/images/client3.webp",
+            "visible": true
+          },
+          {
+            "name": "TE Connectivity",
+            "image": "/assets/images/client4.webp",
+            "visible": true
+          },
+          {
+            "name": "Altigreen",
+            "image": "/assets/images/client5.webp",
+            "visible": true
+          },
+          {
+            "name": "Little Fingers",
+            "image": "/assets/images/client6.webp",
+            "visible": true
+          },
+          {
+            "name": "JTPL",
+            "image": "/assets/images/client7.webp",
+            "visible": true
+          },
+          {
+            "name": "Atumobile",
+            "image": "/assets/images/client8.webp",
+            "visible": true
+          },
+          {
+            "name": "Prebo",
+            "image": "/assets/images/client9.webp",
+            "visible": true
+          },
+          {
+            "name": "Lumax",
+            "image": "/assets/images/client10.webp",
+            "visible": true
+          },
+          {
+            "name": "Fancy Fittings Ltd.",
+            "image": "/assets/images/client2.webp",
+            "visible": false
+          },
+          {
+            "name": "Matrix Moon",
+            "image": "/assets/images/client7.webp",
+            "visible": false
+          },
+          {
+            "name": "Caker St.",
+            "image": "/assets/images/client8.webp",
+            "visible": false
+          },
+          {
+            "name": "Xpanse",
+            "image": "/assets/images/client9.webp",
+            "visible": false
+          },
+          {
+            "name": "Elite Technologies",
+            "image": "/assets/images/client10.webp",
+            "visible": false
+          },
+          {
+            "name": "PlayShifu",
+            "image": "",
+            "visible": false
+          },
+          {
+            "name": "AP",
+            "image": "",
+            "visible": false
+          }
+        ]
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": "certificates",
+    "slug": "certificates",
+    "route": "/certificates",
+    "title": "Certificates",
+    "visible": true,
+    "heroImage": "/assets/images/certicates_1-Dua14a-F.jpg",
+    "sections": [
+      {
+        "type": "certificateGrid",
+        "visible": true,
+        "items": [
+          {
+            "title": "ISO 9001:2015 Certificate",
+            "image": "/assets/images/home/certificate.jpg",
+            "visible": true
+          }
+        ]
+      }
+    ],
+    "items": []
+  },
+  {
+    "id": "contact",
+    "slug": "contact",
+    "route": "/Contact",
+    "title": "Contact Us",
+    "visible": true,
+    "heroImage": "/assets/images/Contact/inner-bann/opti/contact.webp",
+    "sections": [
+      {
+        "type": "text",
+        "heading": "Enquiry",
+        "text": "Contact AR TECHNO CRAFT for mould design, manufacturing, and injection moulding enquiries."
+      },
+      {
+        "type": "contact",
+        "heading": "Contact details"
+      }
+    ]
+  }
+]

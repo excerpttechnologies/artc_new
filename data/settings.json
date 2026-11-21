@@ -1,0 +1,415 @@
+[
+  {
+    "id": "site-settings",
+    "companyName": "AR TECHNO CRAFT",
+    "brandName": "AR TECHNO CRAFT",
+    "brandSubline": "TECHNICALLY CRAFTED",
+    "showBrandSubline": true,
+    "tagline": "Expertise in Plastic injection moulding & Moulded components.",
+    "footerCompanyName": "AR TechnoCraft",
+    "footerTagline": "- Empowering mechanical minds to build the world of tomorrow. Start your journey here",
+    "footerPhone": "+91 99163 67445",
+    "contactPerson": "Ramchandra V",
+    "phone": "+91-9916367445",
+    "phoneE164": "+919916367445",
+    "email": "info@artechnocraft.com",
+    "contactFormNotificationEmail": "info@artechnocraft.com",
+    "contactFormSuccessMessage": "Thank you. Your enquiry has been sent.",
+    "careersPage": {
+      "title": "Careers",
+      "introLine": "Currently we have Vacancies for:",
+      "noOpeningsMessage": "There are no current openings, but we are always happy to hear from talented people.",
+      "forwardCvLine": "Forward your CV to",
+      "showCoverNote": false,
+      "successMessage": "Thank you. We have received your application.",
+      "consentText": "I agree that AR Techno Craft may store my details and resume for recruitment purposes.",
+      "heroImage": "/assets/images/Gallery/images/moulds/thumb/opti/54.webp",
+      "heroAlt": "",
+      "form": {
+        "generalApplication": "General application",
+        "submitLabel": "Submit",
+        "submittingLabel": "Submitting...",
+        "resumeHelp": "PDF, DOC or DOCX, maximum 5 MB.",
+        "honeypotLabel": "Leave this field empty",
+        "fields": {
+          "name": "Name*",
+          "email": "E-Mail*",
+          "phone": "Mobile*",
+          "location": "Location",
+          "experience": "Years of Experience",
+          "functionalArea": "Functional Area",
+          "applyingFor": "Applying for",
+          "resume": "Upload Resume*",
+          "coverNote": "Cover note"
+        },
+        "errors": {
+          "required": "Please enter your name.",
+          "email": "Enter a valid email address.",
+          "phone": "Enter a valid 10-digit Indian mobile number.",
+          "resumeRequired": "Please upload your resume.",
+          "resumeInvalid": "Upload a PDF, DOC or DOCX file no larger than 5 MB.",
+          "consent": "Please provide consent to submit your application.",
+          "submit": "Unable to submit your application right now."
+        }
+      }
+    },
+    "workingHours": "Monday to Saturday, 9:00 AM to 6:00 PM",
+    "address": "Plot No: 1st Floor & B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post Bangalore, Karnataka-560048",
+    "footerAddress": "1st Floor, B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post Bangalore, Karnataka-560048",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3244.7019808397727!2d77.6987291!3d12.999456299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11e9faec1367%3A0x11b13e6bedaab7fe!2sAR%20TECHNO%20CRAFT!5e1!3m2!1sen!2sin!4v1762519081513!5m2!1sen!2sin",
+    "website": "www.artechnocraft.com",
+    "whatsappNumber": "919916367445",
+    "whatsappMessage": "Hello, I would like to know more about AR TECHNOCRAFT.",
+    "whatsappLabel": "Chat with us on WhatsApp",
+    "socialLinks": [
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "icon": "fa-brands fa-facebook-f",
+        "url": "#",
+        "visible": true,
+        "showInTopBar": true,
+        "showInFooter": false
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "icon": "fa-brands fa-twitter",
+        "url": "#",
+        "visible": true,
+        "showInTopBar": true,
+        "showInFooter": false
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "icon": "fa-brands fa-linkedin-in",
+        "url": "#",
+        "visible": true,
+        "showInTopBar": true,
+        "showInFooter": false
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "icon": "fa-brands fa-instagram",
+        "url": "#",
+        "visible": true,
+        "showInTopBar": true,
+        "showInFooter": false
+      }
+    ],
+    "topBar": {
+      "enabled": true,
+      "showIcons": true,
+      "links": [
+        {
+          "id": "news-events",
+          "label": "News & Events",
+          "href": "/news-events",
+          "visible": true
+        },
+        {
+          "id": "clients",
+          "label": "Clients",
+          "href": "/clients",
+          "visible": true
+        },
+        {
+          "id": "careers",
+          "label": "Careers",
+          "href": "/careers",
+          "visible": true
+        },
+        {
+          "id": "contact",
+          "label": "Contact us",
+          "href": "/Contact",
+          "visible": true
+        }
+      ]
+    },
+    "topBarLinks": [
+      {
+        "id": "news-events",
+        "label": "News & Events",
+        "href": "/news-events",
+        "visible": true
+      },
+      {
+        "id": "clients",
+        "label": "Clients",
+        "href": "/clients",
+        "visible": true
+      },
+      {
+        "id": "careers",
+        "label": "Careers",
+        "href": "/careers",
+        "visible": true
+      },
+      {
+        "id": "contact",
+        "label": "Contact us",
+        "href": "/Contact",
+        "visible": true
+      }
+    ],
+    "brochure": {
+      "label": "Corporate Brochure",
+      "mode": "link",
+      "linkType": "googleDrive",
+      "url": "https://drive.google.com/file/d/1SrhzhRj6zv-F819FyWCkWdatuvLiFQNQ/view?usp=drive_link",
+      "clickAction": "view",
+      "file": "/assets/brochure/AR_TECHNO_CRAFT_COMPANY_PROFILE.pdf",
+      "downloadName": "AR-Techno-Craft-Company-Profile.pdf",
+      "openInNewTab": true,
+      "icon": "fa fa-download",
+      "visible": true
+    },
+    "copyright": {
+      "symbol": "©",
+      "year": 2026,
+      "owner": "ARTC",
+      "rightsText": "All rights reserved.",
+      "designerPrefix": "Designed by",
+      "designerName": "Excerpt Technologies",
+      "designerUrl": "#"
+    },
+    "footerQuickLinks": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "id": "company",
+        "label": "Company Profile",
+        "href": "/company-profile"
+      },
+      {
+        "id": "products",
+        "label": "Products",
+        "href": "/products"
+      },
+      {
+        "id": "careers",
+        "label": "Careers",
+        "href": "/careers"
+      },
+      {
+        "id": "gallery",
+        "label": "Moulds Gallery",
+        "href": "/Gallry"
+      },
+      {
+        "id": "contact",
+        "label": "Contact Us",
+        "href": "/Contact"
+      }
+    ],
+    "adminAccess": {
+      "enabled": true,
+      "href": "/admin",
+      "label": "Admin login",
+      "tooltip": "Admin"
+    },
+    "chatFlow": {
+      "storageKey": "artc-chat-assistant-v1",
+      "typingDelay": 650,
+      "avatar": {
+        "text": "AR",
+        "label": "AR TECHNOCRAFT assistant"
+      },
+      "ui": {
+        "launcherLabel": "What are you looking for?",
+        "launcherAriaLabel": "Open chat assistant",
+        "title": "AR TECHNOCRAFT",
+        "online": "Online",
+        "closeLabel": "Close chat",
+        "restartLabel": "Restart chat",
+        "sendLabel": "Send message",
+        "inputLabel": "Type an answer",
+        "typingLabel": "Assistant is typing",
+        "footer": "Chat by AR TECHNOCRAFT",
+        "requestError": "We could not submit your enquiry just now. Please try again.",
+        "retryLabel": "Retry submission",
+        "retryUserText": "Retry submission",
+        "requiredAnswer": "Please enter an answer.",
+        "invalidName": "Please enter your name.",
+        "invalidPhone": "Enter a valid 10-digit Indian mobile number.",
+        "invalidEmail": "Enter a valid email address.",
+        "time": {
+          "justNow": "just now",
+          "minuteSuffix": "m ago",
+          "hourSuffix": "h ago",
+          "daySuffix": "d ago"
+        },
+        "summaryHeading": "Enquiry summary",
+        "summaryFields": [
+          {
+            "key": "lookingFor",
+            "label": "Enquiry"
+          },
+          {
+            "key": "productDetails",
+            "label": "Product details"
+          },
+          {
+            "key": "quantity",
+            "label": "Quantity / requirement"
+          },
+          {
+            "key": "name",
+            "label": "Name"
+          },
+          {
+            "key": "phone",
+            "label": "Phone"
+          },
+          {
+            "key": "email",
+            "label": "Email"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "looking-for",
+          "answerKey": "lookingFor",
+          "botMessage": "👋 What are you looking for?",
+          "type": "options",
+          "options": [
+            "Injection Moulds",
+            "Press Tools",
+            "Jigs & Fixtures",
+            "Molding Components",
+            "Other Enquiry"
+          ],
+          "next": {
+            "Injection Moulds": "injection-mould-details",
+            "Press Tools": "press-tool-details",
+            "Jigs & Fixtures": "jig-fixture-details",
+            "Molding Components": "molding-component-details",
+            "Other Enquiry": "other-enquiry-details"
+          }
+        },
+        {
+          "id": "injection-mould-details",
+          "answerKey": "productDetails",
+          "botMessage": "What product do you need an injection mould for?",
+          "type": "text",
+          "placeholder": "Describe the product",
+          "maxLength": 1000,
+          "next": "quantity"
+        },
+        {
+          "id": "press-tool-details",
+          "answerKey": "productDetails",
+          "botMessage": "What part or process is the press tool for?",
+          "type": "text",
+          "placeholder": "Describe the part or process",
+          "maxLength": 1000,
+          "next": "quantity"
+        },
+        {
+          "id": "jig-fixture-details",
+          "answerKey": "productDetails",
+          "botMessage": "What operation or component should the jig or fixture support?",
+          "type": "text",
+          "placeholder": "Describe the operation or component",
+          "maxLength": 1000,
+          "next": "quantity"
+        },
+        {
+          "id": "molding-component-details",
+          "answerKey": "productDetails",
+          "botMessage": "Which molded component or product are you looking for?",
+          "type": "text",
+          "placeholder": "Describe the component",
+          "maxLength": 1000,
+          "next": "quantity"
+        },
+        {
+          "id": "other-enquiry-details",
+          "answerKey": "productDetails",
+          "botMessage": "Please tell us a little more about your enquiry.",
+          "type": "text",
+          "placeholder": "Describe your enquiry",
+          "maxLength": 1000,
+          "next": "quantity"
+        },
+        {
+          "id": "quantity",
+          "answerKey": "quantity",
+          "botMessage": "What quantity or other requirement details should we know?",
+          "type": "text",
+          "placeholder": "Quantity and requirement details",
+          "maxLength": 2000,
+          "next": "name"
+        },
+        {
+          "id": "name",
+          "answerKey": "name",
+          "botMessage": "What is your name?",
+          "type": "name",
+          "placeholder": "Your name",
+          "maxLength": 120,
+          "next": "phone"
+        },
+        {
+          "id": "phone",
+          "answerKey": "phone",
+          "botMessage": "What is the best 10-digit Indian mobile number to reach you?",
+          "type": "phone",
+          "placeholder": "10-digit mobile number",
+          "maxLength": 10,
+          "next": "email"
+        },
+        {
+          "id": "email",
+          "answerKey": "email",
+          "botMessage": "What is your email address?",
+          "type": "email",
+          "placeholder": "you@example.com",
+          "maxLength": 254,
+          "next": "complete"
+        }
+      ],
+      "final": {
+        "thankYou": "Thank you! Our team will contact you shortly.",
+        "summaryTemplate": "{heading}\n{summary}\n\n{thankYou}",
+        "actions": [
+          {
+            "id": "whatsapp",
+            "label": "Chat on WhatsApp",
+            "action": "whatsapp"
+          },
+          {
+            "id": "call",
+            "label": "Call us",
+            "action": "call"
+          },
+          {
+            "id": "restart",
+            "label": "Start over",
+            "action": "restart"
+          }
+        ]
+      },
+      "apiMessages": {
+        "requestTooLarge": "Request is too large.",
+        "invalidJson": "Invalid JSON request.",
+        "invalidEnquiry": "Enquiry details are required.",
+        "invalidCategory": "Choose a valid enquiry category.",
+        "invalidProductDetails": "Product details must be between 1 and 1000 characters.",
+        "invalidRequirement": "Requirement details must be between 1 and 2000 characters.",
+        "invalidName": "Name must be between 1 and 120 characters.",
+        "invalidPhone": "Enter a valid 10-digit Indian mobile number.",
+        "invalidEmail": "Enter a valid email address.",
+        "rateLimited": "Too many submissions. Please try again later.",
+        "saveError": "Unable to save your enquiry right now."
+      }
+    }
+  }
+]

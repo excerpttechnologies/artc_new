@@ -1,0 +1,133 @@
+.root {
+  display: grid;
+  justify-items: start;
+  gap: 7px;
+  width: min(100%, 300px);
+}
+
+.thumbnail {
+  width: 100%;
+  height: 280px;
+  padding: 6px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: zoom-in;
+}
+
+.thumbnailImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hint {
+  color: #555;
+  font: 13px/18px Arial, sans-serif;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.94);
+  color: #fff;
+}
+
+.toolbar {
+  position: absolute;
+  z-index: 1;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar button,
+.toolbar a {
+  display: inline-flex;
+  min-width: 42px;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 4px;
+  background: rgba(20, 20, 20, 0.78);
+  color: #fff;
+  font: 16px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+
+.toolbar button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.toolbar span {
+  min-width: 48px;
+  text-align: center;
+  font: 14px/1 Arial, sans-serif;
+}
+
+.viewport {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 72px 24px 24px;
+  touch-action: pan-x pan-y pinch-zoom;
+}
+
+.fullImage {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 95vw;
+  max-height: 90vh;
+  object-fit: contain;
+  transform-origin: center;
+  transition: transform 120ms ease;
+  cursor: zoom-in;
+  touch-action: pan-x pan-y pinch-zoom;
+}
+
+@media (max-width: 560px) {
+  .thumbnail {
+    height: 240px;
+  }
+
+  .toolbar {
+    right: 8px;
+    left: 8px;
+    justify-content: flex-end;
+    gap: 5px;
+  }
+
+  .toolbar button,
+  .toolbar a {
+    min-width: 38px;
+    min-height: 40px;
+    padding: 8px;
+  }
+
+  .viewport {
+    padding: 64px 8px 12px;
+  }
+
+  .fullImage {
+    max-width: 96vw;
+    max-height: 90vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fullImage {
+    transition: none;
+  }
+}

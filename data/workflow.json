@@ -1,0 +1,22 @@
+{
+  "title": "Product Moulding Workflow",
+  "arrow": "→",
+  "steps": [
+    {
+      "title": "Design",
+      "detail": "AutoCAD Modelling"
+    },
+    {
+      "title": "Raw Material",
+      "detail": "Procurement & Preparation"
+    },
+    {
+      "title": "CNC Machine",
+      "detail": "Precision Moulding Process"
+    },
+    {
+      "title": "Delivery",
+      "detail": "Final Product Dispatch"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "category-automotive-parts",
+    "slug": "automotive-parts",
+    "name": "Automotive Parts",
+    "visible": true,
+    "sortOrder": 0
+  },
+  {
+    "id": "category-medical-parts",
+    "slug": "medical-parts",
+    "name": "Medical Parts",
+    "visible": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "category-toys",
+    "slug": "toys",
+    "name": "Toys",
+    "visible": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "category-electrical-electronic-parts",
+    "slug": "electrical-electronic-parts",
+    "name": "Electrical & Electronic Parts",
+    "visible": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "category-injection-moulds",
+    "slug": "injection-moulds",
+    "name": "Injection Moulds",
+    "visible": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "category-press-tools-jigs-fixtures",
+    "slug": "press-tools-jigs-fixtures",
+    "name": "Press Tools / Jigs & Fixtures",
+    "visible": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "category-products",
+    "slug": "products",
+    "name": "Products",
+    "visible": true,
+    "sortOrder": 6
+  }
+]
