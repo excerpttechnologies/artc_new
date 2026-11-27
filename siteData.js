@@ -1,7 +1,7 @@
 const contactPageAddress =
-  "Plot No: 1st Floor & B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post Bangalore, Karnataka-560048";
+  "P-13, ITI Industrial Estate, Mahadevpura, Bangalore - 560048";
 const footerAddress =
-  "Floor, B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post, Bangalore, Karnataka-560048";
+  "P-13, ITI Industrial Estate, Mahadevpura, Bangalore - 560048";
 const phoneNumber = "+919916367445";
 const emailAddress = "info@artechnocraft.com";
 
@@ -65,15 +65,15 @@ const siteData = {
     enabled: true,
     showIcons: true,
     links: [
-      { id: "news-events", label: "News & Events", href: "/news-events", visible: true },
       { id: "clients", label: "Clients", href: "/clients", visible: true },
       { id: "careers", label: "Careers", href: "/careers", visible: true },
-      { id: "contact", label: "Contact us", href: "/Contact", visible: true },
+      { id: "contact", label: "Contact us", href: "/Contact#office-details", visible: true },
     ],
   },
   sidebar: {
     industriesLabel: "Industries",
     industries: [
+      { icon: "fa-shopping-cart", name: "FMCG" },
       { icon: "fa-car", name: "Automotive" },
       { icon: "fa-stethoscope", name: "Medical" },
       { icon: "fa-puzzle-piece", name: "Toys" },

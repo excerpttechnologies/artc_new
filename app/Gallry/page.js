@@ -22,13 +22,15 @@ export default async function GalleryPage() {
     <main className="gallery-layout">
       <div className="gallery-main">
         <div className="gallery-hero">
-          <Image
-            src="/moulds/moulds-gallery-feature.webp"
-            alt="Precision steel injection mould"
-            fill
-            sizes="(max-width: 860px) 100vw, 75vw"
-            preload
-          />
+          <div className="gallery-hero-frame">
+            <Image
+              src="/moulds/moulds-gallery-feature.webp"
+              alt="Precision steel injection mould"
+              fill
+              sizes="(max-width: 860px) 100vw, 75vw"
+              preload
+            />
+          </div>
         </div>
         <h2 className="gallery-section-title">Moulds</h2>
         <GalleryGrid moulds={moulds} />

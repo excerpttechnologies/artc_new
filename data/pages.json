@@ -312,8 +312,8 @@
         "items": [
           {
             "id": "hero-slide-01",
-            "image": "/assets/images/infrastructure/infrastructure-13.png",
-            "alt": "Precision injection mould tool plates from AR Techno Craft",
+            "image": "/assets/images/infrastructure/injection-machine.webp",
+            "alt": "Injection moulding machine at AR Techno Craft",
             "heading": "providing friendly consultation on product design, mould design and manufacture and supply of the highest quality injection moulded components.",
             "text": "",
             "buttonLabel": "",
@@ -982,8 +982,8 @@
     "route": "/mtq",
     "title": "Mould Testing & Qualifying",
     "visible": true,
-    "heroImage": "/assets/images/infrastructure/infrastructure-13.png",
-    "heroAlt": "Precision injection mould plates used for testing and qualification",
+    "heroImage": "/assets/images/infrastructure/injection-machine.webp",
+    "heroAlt": "Injection moulding machine used for testing and qualification",
     "sections": [
       {
         "type": "text",

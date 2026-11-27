@@ -169,5 +169,31 @@
         "time": "2026-11-24T06:20:35.128Z"
       }
     ]
+  },
+  {
+    "id": "117936e5-d180-4c89-a1f3-3b937ddd3192",
+    "name": "",
+    "phone": "",
+    "email": "",
+    "product": "Injection Moulds",
+    "requirement": "Injection Moulds",
+    "source": "Chat assistant",
+    "status": "New",
+    "createdAt": "2026-11-27T06:36:23.525Z",
+    "updatedAt": "2026-11-27T06:36:23.666Z",
+    "pageUrl": "/",
+    "sessionId": "a96d3c06-ba6c-47ed-afaf-cd371c1a7227",
+    "conversation": [
+      {
+        "role": "visitor",
+        "text": "Injection Moulds",
+        "time": "2026-11-27T06:36:23.525Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What product do you need an injection mould for?",
+        "time": "2026-11-27T06:36:23.666Z"
+      }
+    ]
   }
 ]

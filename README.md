@@ -73,13 +73,15 @@ server:
 
 ```powershell
 Copy-Item .env.example .env.local
-npm run set-admin-password -- "<admin username>" "<admin password>"
+npm run set-admin-password -- "<admin username or email>"
 npm run seed
 npm run dev
 ```
 
-The password setup script stores only a bcrypt hash and generates the session
-secret in the ignored `.env.local` file. The seed command fills empty collections
+The password setup script securely prompts for the password without displaying
+it or placing it in command history. It stores only a bcrypt hash and generates
+the session secret in the ignored `.env.local` file. Restart the dev server after
+changing credentials. The seed command fills empty collections
 in `data\` with the current site content; it does not overwrite existing records.
 The dashboard, Products, and Categories screens are available. Other content
 management screens will be added in subsequent stages.

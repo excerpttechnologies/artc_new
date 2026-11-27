@@ -7,7 +7,7 @@ const footerData = {
   contactInfo: {
     address: {
       ...siteData.contactInfo.address,
-      footerLabel: "1st Floor, B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post Bangalore, Karnataka-560048",
+      footerLabel: "P-13, ITI Industrial Estate, Mahadevpura, Bangalore - 560048",
     },
     phone: {
       ...siteData.contactInfo.phone,
