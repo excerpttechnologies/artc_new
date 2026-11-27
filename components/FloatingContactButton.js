@@ -2,11 +2,10 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import styles from "./FloatingContactButton.module.css";
 
-export default function FloatingContactButton({ settings, config }) {
-  const [isOpen, setIsOpen] = useState(false);
+export default function FloatingContactButton({ settings, config, isOpen, onOpenChange }) {
   const launcherRef = useRef(null);
   const closeButtonRef = useRef(null);
 
@@ -28,7 +27,7 @@ export default function FloatingContactButton({ settings, config }) {
     closeButtonRef.current?.focus();
 
     function handleKeyDown(event) {
-      if (event.key === "Escape") setIsOpen(false);
+      if (event.key === "Escape") onOpenChange(false);
     }
 
     window.addEventListener("keydown", handleKeyDown);
@@ -36,10 +35,10 @@ export default function FloatingContactButton({ settings, config }) {
       window.removeEventListener("keydown", handleKeyDown);
       launcher?.focus();
     };
-  }, [isOpen]);
+  }, [isOpen, onOpenChange]);
 
   function closePopup() {
-    setIsOpen(false);
+    onOpenChange(false);
   }
 
   return (
@@ -49,7 +48,7 @@ export default function FloatingContactButton({ settings, config }) {
         aria-expanded={isOpen}
         aria-controls={isOpen ? "floating-contact-dialog" : undefined}
         className={styles.launcher}
-        onClick={() => setIsOpen(true)}
+        onClick={() => onOpenChange(true)}
         ref={launcherRef}
         title="Contact us"
         type="button"

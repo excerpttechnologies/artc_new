@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "ariaLabel": "Product images",
+  "ariaLabel": "Automotive, medical, and toy product images",
   "autoplay": true,
   "speed": 30,
   "pauseOnHover": true,
@@ -8,64 +8,190 @@
   "images": [
     {
       "id": "facility-01",
-      "src": "/assets/images/home-facilities/facility-01.webp",
-      "alt": "Colorful perforated plastic mesh tubes",
+      "src": "/products/automotive/auto-01-reflector-cover.webp",
+      "alt": "Automotive reflector cover",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-02",
-      "src": "/assets/images/home-facilities/facility-02.webp",
-      "alt": "Colorful green, blue and red plastic cups",
+      "src": "/products/automotive/auto-02-reflector-base.webp",
+      "alt": "Automotive reflector base",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-03",
-      "src": "/assets/images/home-facilities/facility-03.webp",
-      "alt": "Yellow, blue, pink and brown perforated mesh tubes",
+      "src": "/products/automotive/auto-03-seat-belt-guide.webp",
+      "alt": "Automotive seat belt guide",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-04",
-      "src": "/assets/images/home-facilities/facility-04.webp",
-      "alt": "Rows of green, blue and red plastic cups",
+      "src": "/products/automotive/auto-04-tail-lamp-shield-clear.webp",
+      "alt": "Clear automotive tail lamp shield",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-05",
-      "src": "/assets/images/home-facilities/facility-05.webp",
-      "alt": "Rows of colorful plastic marker pens",
+      "src": "/products/automotive/auto-05-tail-lamp-shield.webp",
+      "alt": "Automotive tail lamp shield",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-06",
-      "src": "/assets/images/home-facilities/facility-06.webp",
-      "alt": "Precision metal components in a blue tray",
+      "src": "/products/automotive/auto-06-side-indicator.webp",
+      "alt": "Automotive side indicator",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-07",
-      "src": "/assets/images/home-facilities/facility-07.webp",
-      "alt": "Colorful injection-moulded plastic caps",
+      "src": "/products/medical/med-01-nebulizer-part.webp",
+      "alt": "Nebulizer component",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-08",
-      "src": "/assets/images/home-facilities/facility-08.webp",
-      "alt": "Technician working with a 3D printer",
+      "src": "/products/medical/med-02-nebulizer-part.webp",
+      "alt": "Nebulizer component",
       "visible": true,
       "link": ""
     },
     {
       "id": "facility-09",
-      "src": "/assets/images/home-facilities/facility-09.webp",
-      "alt": "Colorful plastic toy nuts and bolts",
+      "src": "/products/medical/med-03-nebulizer-cap.webp",
+      "alt": "Nebulizer cap",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-10",
+      "src": "/products/medical/med-04-urine-bag-handle.webp",
+      "alt": "Urine bag handle",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-11",
+      "src": "/products/medical/med-05-urine-bag-cap.webp",
+      "alt": "Urine bag cap",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-12",
+      "src": "/products/medical/med-06-urine-bag-connector.webp",
+      "alt": "Urine bag connector",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-13",
+      "src": "/products/medical/med-07-humidification-part.webp",
+      "alt": "Humidification component",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-14",
+      "src": "/products/medical/med-08-humidification-cup.webp",
+      "alt": "Humidification cup",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-15",
+      "src": "/products/medical/med-09-humidification-connector.webp",
+      "alt": "Humidification connector",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-16",
+      "src": "/products/medical/med-10-humidification-connector.webp",
+      "alt": "Humidification connector, second design",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-17",
+      "src": "/products/medical/med-11-humidification-twin-tube.webp",
+      "alt": "Humidification twin tube",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-18",
+      "src": "/products/medical/med-12-humidification-elbow.webp",
+      "alt": "Humidification elbow",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-19",
+      "src": "/products/toys/toy-01-construction-trucks.webp",
+      "alt": "Toy construction trucks",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-20",
+      "src": "/products/toys/toy-02-elephant-pull-toy.webp",
+      "alt": "Blue elephant pull toy",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-21",
+      "src": "/products/toys/toy-03-suv-model.webp",
+      "alt": "Toy SUV model",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-22",
+      "src": "/products/toys/toy-04-bunny-ride-on.webp",
+      "alt": "Bunny ride-on toy",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-23",
+      "src": "/products/toys/toy-05-shape-sorter.webp",
+      "alt": "Shape sorter toy",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-24",
+      "src": "/products/toys/toy-06-toy-collection.webp",
+      "alt": "Collection of moulded toys",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-25",
+      "src": "/products/toys/toy-07-ice-cream-set.webp",
+      "alt": "Toy ice cream set",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-26",
+      "src": "/products/toys/toy-08-digital-ice-lolly.webp",
+      "alt": "Digital ice lolly toy",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "facility-27",
+      "src": "/products/toys/toy-09-dino-figure.webp",
+      "alt": "Dinosaur toy figure",
       "visible": true,
       "link": ""
     }

@@ -4,7 +4,7 @@
   "phoneDisplay": "+91 99163 67445",
   "phoneE164": "+919916367445",
   "email": "info@artechnocraft.com",
-  "address": "1st Floor, B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post Bangalore, Karnataka-560048",
+  "address": "P-13, ITI Industrial Estate, Mahadevpura, Bangalore - 560048",
   "contactLinkTemplates": {
     "phone": "tel:{phone}",
     "email": "mailto:{email}"
@@ -106,7 +106,7 @@
       { "id": "products", "label": "Products", "href": "/products" },
       { "id": "infrastructure", "label": "Infrastructure", "href": "/inf" },
       { "id": "clients", "label": "Clients", "href": "/Client", "mobileOnly": true },
-      { "id": "contact", "label": "Contact us", "href": "/Contact", "mobileOnly": true }
+      { "id": "contact", "label": "Contact us", "href": "/Contact#office-details", "mobileOnly": true }
     ],
     "adminAccess": {
       "enabled": true,
@@ -121,10 +121,9 @@
     "showIcons": true,
     "ariaLabel": "Utility navigation",
     "links": [
-      { "id": "news-events", "label": "News & Events", "href": "/news-events", "visible": true },
       { "id": "clients", "label": "Clients", "href": "/clients", "visible": true },
       { "id": "careers", "label": "Careers", "href": "/careers", "visible": true },
-      { "id": "contact", "label": "Contact us", "href": "/Contact", "visible": true }
+      { "id": "contact", "label": "Contact us", "href": "/Contact#office-details", "visible": true }
     ]
   },
   "footerQuickLinks": [
@@ -139,15 +138,17 @@
     "ariaLabel": "Our clients",
     "items": [
       { "name": "Elmex", "image": "/assets/images/client1.webp", "visible": true },
-      { "name": "Aequus", "image": "/assets/images/client2.webp", "visible": true },
-      { "name": "", "image": "/assets/images/client3.webp", "visible": true },
+      { "name": "Fancy Fittings Ltd.", "image": "/clients/fancy-fittings.png", "visible": true },
       { "name": "TE Connectivity", "image": "/assets/images/client4.webp", "visible": true },
-      { "name": "Altigreen", "image": "/assets/images/client5.webp", "visible": true },
+      { "name": "AR logo", "image": "/clients/ar-logo.png", "visible": true },
+      { "name": "Altigreen Drive Electric", "image": "/assets/images/client5.webp", "visible": true },
       { "name": "Little Fingers", "image": "/assets/images/client6.webp", "visible": true },
       { "name": "JTPL", "image": "/assets/images/client7.webp", "visible": true },
-      { "name": "Atumobile", "image": "/assets/images/client8.webp", "visible": true },
-      { "name": "Prebo", "image": "/assets/images/client9.webp", "visible": true },
-      { "name": "Lumax", "image": "/assets/images/client10.webp", "visible": true }
+      { "name": "Matrix Moon", "image": "/clients/matrix-moon.png", "visible": true },
+      { "name": "Caker St.", "image": "/clients/caker-st.png", "visible": true },
+      { "name": "Xpanse", "image": "/clients/xpanse.png", "visible": true },
+      { "name": "Elite Technologies", "image": "/clients/elite-technologies.png", "visible": true },
+      { "name": "PlayShifu", "image": "/clients/playshifu.png", "visible": true }
     ]
   },
   "productBanner": {

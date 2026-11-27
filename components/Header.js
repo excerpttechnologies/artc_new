@@ -1,16 +1,35 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import siteData from "../siteData";
 
-function Dropdown({ item, icon, openMenu, setOpenMenu, onNavigate }) {
+function getPathname(href) {
+  return href.split(/[?#]/, 1)[0] || "/";
+}
+
+function isPathActive(pathname, href) {
+  const targetPath = getPathname(href);
+  return pathname === targetPath || (targetPath !== "/" && pathname.startsWith(`${targetPath}/`));
+}
+
+function Dropdown({ item, icon, openMenu, setOpenMenu, onNavigate, pathname }) {
   const isOpen = openMenu === item.id;
+  const isActive = isPathActive(pathname, item.href)
+    || item.children.some((child) => isPathActive(pathname, child.href));
 
   return (
-    <li className={`has-sub${isOpen ? " open" : ""}`}>
-      <Link href={item.href} onClick={onNavigate}>{item.label}</Link>
+    <li className={`has-sub${isOpen ? " open" : ""}${isActive ? " is-active" : ""}`}>
+      <Link
+        className={isActive ? "is-active" : undefined}
+        href={item.href}
+        aria-current={pathname === getPathname(item.href) ? "page" : undefined}
+        onClick={onNavigate}
+      >
+        {item.label}
+      </Link>
       <button
         className="submenu-toggle"
         type="button"
@@ -22,7 +41,16 @@ function Dropdown({ item, icon, openMenu, setOpenMenu, onNavigate }) {
       </button>
       <ul className="sub">
         {item.children.map((child) => (
-          <li key={child.href}><Link href={child.href} onClick={onNavigate}>{child.label}</Link></li>
+          <li key={child.href}>
+            <Link
+              className={isPathActive(pathname, child.href) ? "is-active" : undefined}
+              href={child.href}
+              aria-current={pathname === getPathname(child.href) ? "page" : undefined}
+              onClick={onNavigate}
+            >
+              {child.label}
+            </Link>
+          </li>
         ))}
       </ul>
     </li>
@@ -30,8 +58,10 @@ function Dropdown({ item, icon, openMenu, setOpenMenu, onNavigate }) {
 }
 
 export default function Header({ config, settings }) {
+  const pathname = usePathname() || "/";
   const [menuOpen, setMenuOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState(null);
+  const [isScrolled, setIsScrolled] = useState(false);
   const brandName = settings?.brandName?.trim() || siteData.brand.name;
   const brandSubline = settings?.brandSubline ?? siteData.brand.subline;
   const showBrandSubline = settings?.showBrandSubline ?? siteData.brand.showSubline;
@@ -39,8 +69,16 @@ export default function Header({ config, settings }) {
     setMenuOpen(false);
     setOpenMenu(null);
   };
+
+  useEffect(() => {
+    const updateScrollState = () => setIsScrolled(window.scrollY > 8);
+    updateScrollState();
+    window.addEventListener("scroll", updateScrollState, { passive: true });
+    return () => window.removeEventListener("scroll", updateScrollState);
+  }, []);
+
   return (
-    <header className="hed-row">
+    <header className={`hed-row${isScrolled ? " is-scrolled" : ""}`}>
       <div className="container head-in">
         <Logo
           href={config.homeHref}
@@ -71,10 +109,21 @@ export default function Header({ config, settings }) {
               openMenu={openMenu}
               setOpenMenu={setOpenMenu}
               onNavigate={closeMenu}
+              pathname={pathname}
             />
           ) : (
-            <li className={item.mobileOnly ? "m-only" : ""} key={item.id}>
-              <Link href={item.href} onClick={closeMenu}>{item.label}</Link>
+            <li
+              className={`${item.mobileOnly ? "m-only" : ""}${isPathActive(pathname, item.href) ? " is-active" : ""}`.trim()}
+              key={item.id}
+            >
+              <Link
+                className={isPathActive(pathname, item.href) ? "is-active" : undefined}
+                href={item.href}
+                aria-current={pathname === getPathname(item.href) ? "page" : undefined}
+                onClick={closeMenu}
+              >
+                {item.label}
+              </Link>
             </li>
           ))}
         </ul>

@@ -1,4 +1,5 @@
 import ContentDataPage from "../../components/ContentDataPage";
+import ToolLabBanner from "../../components/ToolLabBanner";
 import { getPageMetadata } from "../../lib/pageMetadata";
 
 export const dynamic = "force-dynamic";
@@ -7,5 +8,14 @@ export async function generateMetadata() {
 }
 
 export default function RapidPrototypePage() {
-  return <ContentDataPage pageId="rapid-prototype" fallbackTitle="Rapid Prototype" fallbackImage="/assets/images/product/inner-bann/opti/rapid_protype_1.webp" />;
+  return (
+    <ContentDataPage
+      pageId="rapid-prototype"
+      fallbackTitle="Rapid Prototype"
+      fallbackImage="/assets/images/cnc1.webp"
+      fallbackAlt="CNC machine used for precision tooling and prototyping"
+    >
+      <ToolLabBanner />
+    </ContentDataPage>
+  );
 }

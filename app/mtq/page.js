@@ -7,5 +7,5 @@ export async function generateMetadata() {
 }
 
 export default function MouldTestingPage() {
-  return <ContentDataPage pageId="mould-testing" fallbackTitle="Mould Testing & Qualifying" fallbackImage="/assets/images/mtq/inner-bann/opti/mass_production_1.webp" />;
+  return <ContentDataPage pageId="mould-testing" fallbackTitle="Mould Testing & Qualifying" fallbackImage="/assets/images/infrastructure/infrastructure-13.png" fallbackAlt="Precision injection mould plates used for testing and qualification" />;
 }

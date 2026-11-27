@@ -1,12 +1,20 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
+import { isLocalImageSource } from "../lib/imageSource";
 
 export default function ImageLightboxGrid({
   images,
   className,
   itemClassName,
   imageClassName,
+  imageFrameClassName,
+  captionClassName,
+  useNextImage = true,
+  imageWidth = 800,
+  imageHeight = 600,
+  sizes = "(max-width: 560px) 100vw, (max-width: 860px) 50vw, 33vw",
 }) {
   const [selectedIndex, setSelectedIndex] = useState(null);
   const isOpen = selectedIndex !== null;
@@ -43,7 +51,26 @@ export default function ImageLightboxGrid({
               aria-label={`View ${image.alt || "image"}`}
               onClick={() => setSelectedIndex(index)}
             >
-              <img className={imageClassName} src={image.src} alt={image.alt} />
+              {useNextImage && isLocalImageSource(image.src) ? (
+                <>
+                  <span className={imageFrameClassName}>
+                    <Image
+                      className={imageClassName}
+                      src={image.src}
+                      alt={image.alt}
+                      width={imageWidth}
+                      height={imageHeight}
+                      sizes={sizes}
+                      loading="lazy"
+                    />
+                  </span>
+                  {image.caption && (
+                    <span className={captionClassName}>{image.caption}</span>
+                  )}
+                </>
+              ) : (
+                <img className={imageClassName} src={image.src} alt={image.alt} />
+              )}
             </button>
           </li>
         ))}
@@ -75,12 +102,25 @@ export default function ImageLightboxGrid({
           >
             ‹
           </button>
-          <img
-            className="gallery-lightbox-image"
-            src={images[selectedIndex].src}
-            alt={images[selectedIndex].alt}
-            onClick={(event) => event.stopPropagation()}
-          />
+          {useNextImage && isLocalImageSource(images[selectedIndex].src) ? (
+            <Image
+              className="gallery-lightbox-image"
+              src={images[selectedIndex].src}
+              alt={images[selectedIndex].alt}
+              width={imageWidth}
+              height={imageHeight}
+              sizes="90vw"
+              loading="lazy"
+              onClick={(event) => event.stopPropagation()}
+            />
+          ) : (
+            <img
+              className="gallery-lightbox-image"
+              src={images[selectedIndex].src}
+              alt={images[selectedIndex].alt}
+              onClick={(event) => event.stopPropagation()}
+            />
+          )}
           <button
             className="gallery-lightbox-arrow next"
             type="button"

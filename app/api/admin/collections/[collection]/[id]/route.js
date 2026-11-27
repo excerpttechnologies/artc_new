@@ -65,7 +65,7 @@ function isAssetUrl(value, allowEmpty = false) {
 
 function isValidHomeBottom(bottom) {
   if (!bottom || typeof bottom !== "object" || Array.isArray(bottom)) return false;
-  const { process, moulds, certification, video } = bottom;
+  const { process, moulds, certification } = bottom;
   if (!process || typeof process.heading !== "string" || !Array.isArray(process.steps) || process.steps.length > 50) return false;
   const stepIds = new Set();
   const validSteps = process.steps.every((step) => {
@@ -94,15 +94,7 @@ function isValidHomeBottom(bottom) {
       typeof certification.useCertificatesPageImage !== "boolean" ||
       !isAssetUrl(certification.image, true) ||
       (!certification.useCertificatesPageImage && !certification.image)) return false;
-  return Boolean(
-    video &&
-    typeof video.heading === "string" && video.heading.trim() &&
-    isAssetUrl(video.file) &&
-    isAssetUrl(video.poster, true) &&
-    typeof video.loop === "boolean" &&
-    typeof video.muted === "boolean" &&
-    typeof video.showControls === "boolean"
-  );
+  return true;
 }
 
 function isValidHomeHighlights(highlights) {
@@ -134,7 +126,12 @@ function isValidRecord(collection, value) {
   if (collection === "gallery") return Boolean(value.image && value.caption && value.category);
   if (collection === "careers") return Boolean(value.title && value.description);
   if (collection === "applications") return Boolean(value.name && value.email && value.jobTitle);
-  if (collection === "enquiries") return Boolean(value.name && (value.phone || value.email));
+  if (collection === "enquiries") {
+    if (value.source === "Chat assistant" && typeof value.sessionId === "string" && Array.isArray(value.conversation)) {
+      return true;
+    }
+    return Boolean(value.name && (value.phone || value.email));
+  }
   if (collection === "pages") {
     if (!value.title || !value.slug || !Array.isArray(value.sections)) return false;
     if (value.id === "home" && value.facilitiesCarousel && !isValidFacilitiesCarousel(value.facilitiesCarousel)) return false;

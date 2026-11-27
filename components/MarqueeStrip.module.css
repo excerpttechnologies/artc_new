@@ -1,7 +1,7 @@
 .strip {
   overflow: hidden;
-  padding: 32px 0;
-  background: #fafafa;
+  padding: 36px 0;
+  background: #EAF7FA;
 }
 
 .track {
@@ -43,8 +43,16 @@
   height: 134px;
   margin-right: 20px;
   overflow: hidden;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgb(11 45 72 / 12%);
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgb(11 45 72 / 12%);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.link:hover .item,
+.itemWrapper:hover .item {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 14px 28px rgb(11 45 72 / 20%);
 }
 
 .item img {
@@ -72,5 +80,14 @@
 @media (prefers-reduced-motion: reduce) {
   .track {
     animation: none;
+  }
+
+  .item {
+    transition: none;
+  }
+
+  .link:hover .item,
+  .itemWrapper:hover .item {
+    transform: none;
   }
 }

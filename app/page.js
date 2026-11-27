@@ -1,4 +1,5 @@
 import HomePageContent from "../components/HomePageContent";
+import DesignNotesSection from "../components/DesignNotesSection";
 import MarqueeStrip from "../components/MarqueeStrip";
 import { notFound } from "next/navigation";
 import { getById } from "../lib/db";
@@ -50,6 +51,7 @@ export default async function Home() {
       marquee={<MarqueeStrip facilitiesCarousel={page?.facilitiesCarousel} />}
       homeBottom={resolvedHomeBottom}
       homeHighlights={page?.homeHighlights}
+      designNotes={<DesignNotesSection />}
     />
   );
 }

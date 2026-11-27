@@ -1,7 +1,7 @@
 import bcrypt from "bcryptjs";
 import { NextResponse } from "next/server";
 import { ADMIN_COOKIE_NAME, ADMIN_SESSION_MAX_AGE, createAdminSession } from "../../../../lib/auth";
-import { getAdminCredentials } from "../../../../lib/adminCredentials";
+import { getAdminCredentials, normalizeAdminLogin } from "../../../../lib/adminCredentials";
 
 export const runtime = "nodejs";
 
@@ -71,7 +71,7 @@ export async function POST(request) {
   const configuredUsername = credentials.username;
   const configuredHash = credentials.passwordHash;
   if (!configuredUsername || !configuredHash || !process.env.ADMIN_SESSION_SECRET) {
-    console.error("Admin login is not configured. Set ADMIN_USERNAME, ADMIN_PASSWORD_HASH, and ADMIN_SESSION_SECRET.");
+    console.error("Admin login is not configured. Set ADMIN_EMAIL (or ADMIN_USERNAME), ADMIN_PASSWORD_HASH, and ADMIN_SESSION_SECRET.");
     return NextResponse.json(
       { error: "Admin login is temporarily unavailable." },
       { status: 503 },
@@ -89,7 +89,10 @@ export async function POST(request) {
     );
   }
 
-  if (username !== configuredUsername || !passwordMatches) {
+  if (
+    normalizeAdminLogin(username) !== normalizeAdminLogin(configuredUsername) ||
+    !passwordMatches
+  ) {
     registerFailure(clientKey, now);
     return NextResponse.json({ error: loginError }, { status: 401 });
   }

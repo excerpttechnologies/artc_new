@@ -1,0 +1,237 @@
+[
+  {
+    "slug": "fmcg",
+    "name": "FMCG",
+    "icon": "fa-shopping-cart",
+    "title": "FMCG",
+    "description": "Explore precision-moulded plastic components for fast-moving consumer goods.",
+    "images": [
+      {
+        "src": "/assets/images/opti/p2.webp",
+        "alt": "Bottle caps",
+        "caption": "Bottle caps"
+      },
+      {
+        "src": "/assets/images/opti/p3.webp",
+        "alt": "Bottle caps on a moulding runner",
+        "caption": "Bottle caps on a moulding runner"
+      },
+      {
+        "src": "/assets/images/opti/p6.webp",
+        "alt": "Moulded plastic cups",
+        "caption": "Moulded plastic cups"
+      },
+      {
+        "src": "/assets/images/opti/vaseline.webp",
+        "alt": "Moulded consumer product container",
+        "caption": "Moulded consumer product container"
+      },
+      {
+        "src": "/assets/images/products/product-03.webp",
+        "alt": "Can closures",
+        "caption": "Can closures"
+      },
+      {
+        "src": "/assets/images/Gallery/images/moulds/thumb/opti/46.webp",
+        "alt": "Flip-off seals on a moulding runner",
+        "caption": "Flip-off seals on a moulding runner"
+      }
+    ]
+  },
+  {
+    "slug": "automotive",
+    "name": "Automotive",
+    "icon": "fa-car",
+    "title": "Automotive",
+    "description": "Explore durable, precision-moulded components for automotive applications.",
+    "images": [
+      {
+        "src": "/products/automotive/auto-01-reflector-cover.webp",
+        "alt": "Reflector cover",
+        "caption": "Reflector cover"
+      },
+      {
+        "src": "/products/automotive/auto-02-reflector-base.webp",
+        "alt": "Reflector base",
+        "caption": "Reflector base"
+      },
+      {
+        "src": "/products/automotive/auto-04-tail-lamp-shield-clear.webp",
+        "alt": "Tail lamp shield (clear)",
+        "caption": "Tail lamp shield (clear)"
+      },
+      {
+        "src": "/products/automotive/auto-05-tail-lamp-shield.webp",
+        "alt": "Tail lamp shield (black)",
+        "caption": "Tail lamp shield (black)"
+      },
+      {
+        "src": "/products/automotive/auto-03-seat-belt-guide.webp",
+        "alt": "Seat belt guide",
+        "caption": "Seat belt guide"
+      },
+      {
+        "src": "/products/automotive/auto-06-side-indicator.webp",
+        "alt": "Side indicator (LH/RH)",
+        "caption": "Side indicator (LH/RH)"
+      }
+    ]
+  },
+  {
+    "slug": "medical",
+    "name": "Medical",
+    "icon": "fa-stethoscope",
+    "title": "Medical",
+    "description": "Explore precision-moulded components developed for medical products.",
+    "images": [
+      {
+        "src": "/products/medical/med-01-nebulizer-part.webp",
+        "alt": "Nebulizer component",
+        "caption": "Nebulizer component"
+      },
+      {
+        "src": "/products/medical/med-02-nebulizer-part.webp",
+        "alt": "Nebulizer assembly part",
+        "caption": "Nebulizer assembly part"
+      },
+      {
+        "src": "/products/medical/med-03-nebulizer-cap.webp",
+        "alt": "Nebulizer cap",
+        "caption": "Nebulizer cap"
+      },
+      {
+        "src": "/products/medical/med-04-urine-bag-handle.webp",
+        "alt": "Urine bag handle",
+        "caption": "Urine bag handle"
+      },
+      {
+        "src": "/products/medical/med-05-urine-bag-cap.webp",
+        "alt": "Urine bag cap",
+        "caption": "Urine bag cap"
+      },
+      {
+        "src": "/products/medical/med-06-urine-bag-connector.webp",
+        "alt": "Urine bag connector",
+        "caption": "Urine bag connector"
+      },
+      {
+        "src": "/products/medical/med-07-humidification-part.webp",
+        "alt": "Humidification component",
+        "caption": "Humidification component"
+      },
+      {
+        "src": "/products/medical/med-08-humidification-cup.webp",
+        "alt": "Humidification cup",
+        "caption": "Humidification cup"
+      },
+      {
+        "src": "/products/medical/med-09-humidification-connector.webp",
+        "alt": "Humidification connector",
+        "caption": "Humidification connector"
+      },
+      {
+        "src": "/products/medical/med-10-humidification-connector.webp",
+        "alt": "Humidification connector component",
+        "caption": "Humidification connector component"
+      },
+      {
+        "src": "/products/medical/med-11-humidification-twin-tube.webp",
+        "alt": "Humidification twin tube",
+        "caption": "Humidification twin tube"
+      },
+      {
+        "src": "/products/medical/med-12-humidification-elbow.webp",
+        "alt": "Humidification elbow",
+        "caption": "Humidification elbow"
+      }
+    ]
+  },
+  {
+    "slug": "toys",
+    "name": "Toys",
+    "icon": "fa-puzzle-piece",
+    "title": "Toys",
+    "description": "Explore colourful injection-moulded components for toys and play products.",
+    "images": [
+      {
+        "src": "/products/toys/toy-03-suv-model.webp",
+        "alt": "Toy SUV car",
+        "caption": "Toy SUV car"
+      },
+      {
+        "src": "/products/toys/toy-04-bunny-ride-on.webp",
+        "alt": "Bunny ride-on toy",
+        "caption": "Bunny ride-on toy"
+      },
+      {
+        "src": "/products/toys/toy-02-elephant-pull-toy.webp",
+        "alt": "Blue elephant pull toy",
+        "caption": "Blue elephant pull toy"
+      },
+      {
+        "src": "/products/toys/toy-05-shape-sorter.webp",
+        "alt": "Shape-sorter cube",
+        "caption": "Shape-sorter cube"
+      },
+      {
+        "src": "/products/toys/toy-09-dino-figure.webp",
+        "alt": "Green crocodile toy",
+        "caption": "Green crocodile toy"
+      },
+      {
+        "src": "/products/toys/toy-08-digital-ice-lolly.webp",
+        "alt": "Digital ice lolly set",
+        "caption": "Digital ice lolly set"
+      },
+      {
+        "src": "/products/toys/toy-01-construction-trucks.webp",
+        "alt": "Blue construction trucks",
+        "caption": "Blue construction trucks"
+      },
+      {
+        "src": "/products/toys/toy-06-toy-collection.webp",
+        "alt": "Assorted toy parts",
+        "caption": "Assorted toy parts"
+      },
+      {
+        "src": "/products/toys/toy-07-ice-cream-set.webp",
+        "alt": "Toy ice cream set",
+        "caption": "Toy ice cream set"
+      }
+    ]
+  },
+  {
+    "slug": "electrical-electronic",
+    "name": "Electrical & Electronic Parts",
+    "icon": "fa-bolt",
+    "title": "Electrical & Electronic Parts",
+    "description": "Explore moulded plastic components for electrical and electronic applications.",
+    "images": [
+      {
+        "src": "/products/automotive/auto-01-reflector-cover.webp",
+        "alt": "Reflector cover housing",
+        "caption": "Reflector cover housing"
+      },
+      {
+        "src": "/products/automotive/auto-02-reflector-base.webp",
+        "alt": "Reflector base housing",
+        "caption": "Reflector base housing"
+      },
+      {
+        "src": "/products/automotive/auto-04-tail-lamp-shield-clear.webp",
+        "alt": "Tail lamp shield (clear)",
+        "caption": "Tail lamp shield (clear)"
+      },
+      {
+        "src": "/products/automotive/auto-05-tail-lamp-shield.webp",
+        "alt": "Tail lamp shield (black)",
+        "caption": "Tail lamp shield (black)"
+      },
+      {
+        "src": "/products/automotive/auto-06-side-indicator.webp",
+        "alt": "Side indicator",
+        "caption": "Side indicator"
+      }
+    ]
+  }
+]

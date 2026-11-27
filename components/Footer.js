@@ -21,13 +21,17 @@ export default function Footer({ data, site, settings }) {
     ? site.contactLinkTemplates.phone.replace("{phone}", settings.phoneE164)
     : data.contactInfo.phone.href;
   const emailLabel = settings?.email || data.contactInfo.email.label;
-  const emailHref = settings?.email
-    ? site.contactLinkTemplates.email.replace("{email}", emailLabel)
-    : data.contactInfo.email.href;
+  const departmentEmails = [
+    { id: "general", label: "General", email: emailLabel },
+    { id: "management", label: "Management", email: "ramchandra@gmail.com" },
+    { id: "tool-room", label: "Tool Room", email: "toolroom@gmail.com" },
+    { id: "accounts", label: "Accounts", email: "accounts@gmail.com" },
+    { id: "production", label: "Production", email: "production@gmail.com" },
+  ].filter((item) => hasText(item.email));
+  const emailHref = (email) => site.contactLinkTemplates.email.replace("{email}", email);
   const contactItems = [
     { ...data.contactInfo.address, id: "address", label: addressLabel, href: addressHref },
     { ...data.contactInfo.phone, id: "phone", label: phoneLabel, href: phoneHref },
-    { ...data.contactInfo.email, id: "email", label: emailLabel, href: emailHref },
   ].filter((item) => hasText(item.label) && hasText(item.href) && hasText(item.icon));
   const copyright = { ...data.copyright, ...settings?.copyright };
   const legacyCopyright = [
@@ -79,7 +83,7 @@ export default function Footer({ data, site, settings }) {
               </ul>
             </div>
           )}
-          {contactItems.length > 0 && (
+          {(contactItems.length > 0 || departmentEmails.length > 0) && (
             <div className="footer9-contact9">
               {hasText(data.sectionTitles.contactInfo) && (
                 <h4 className="footer9-title9">{data.sectionTitles.contactInfo}</h4>
@@ -97,6 +101,22 @@ export default function Footer({ data, site, settings }) {
                   </a>
                 </div>
               ))}
+              {departmentEmails.length > 0 && (
+                <div className="footer9-emails">
+                  <h5 className="footer9-email-heading">Email Us</h5>
+                  <ul className="footer9-email-grid">
+                    {departmentEmails.map((item) => (
+                      <li className="footer9-email-item" key={item.id}>
+                        <span className="footer9-email-label">{item.label}</span>
+                        <a className="footer9-email-link" href={emailHref(item.email)}>
+                          <i className="fa-solid fa-envelope" aria-hidden="true" />
+                          <span>{item.email}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
           )}
         </div>

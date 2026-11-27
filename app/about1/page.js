@@ -1,8 +1,10 @@
+import Image from "next/image";
 import PageLayout from "../../components/PageLayout";
 import PublicPageSections from "../../components/PublicPageSections";
 import { notFound } from "next/navigation";
 import { getById } from "../../lib/db";
 import { getPageMetadata } from "../../lib/pageMetadata";
+import { isLocalImageSource } from "../../lib/imageSource";
 
 export const dynamic = "force-dynamic";
 export async function generateMetadata() {
@@ -23,7 +25,9 @@ export default async function ValuesPage() {
             : section.type === "value" ? [section] : [];
           return values.filter((value) => value.visible !== false).map((value, valueIndex) => (
             <article className="value-card" key={`${value.heading || value.title || "value"}-${index}-${valueIndex}`}>
-              {value.image && <img src={value.image} alt={value.heading || value.title || ""} />}
+              {value.image && (isLocalImageSource(value.image)
+                ? <Image src={value.image} alt={value.heading || value.title || ""} width={300} height={300} sizes="150px" loading="lazy" />
+                : <img src={value.image} alt={value.heading || value.title || ""} />)}
               <p>{value.heading || value.title}</p>
               {value.text && <p>{value.text}</p>}
             </article>

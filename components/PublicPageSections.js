@@ -1,10 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import ImageLightboxGrid from "./ImageLightboxGrid";
+import ImageLightbox from "./ImageLightbox";
 import { useBrochureAction } from "./BrochureActionContext";
 import siteData from "../siteData";
 import { getBrochureAction } from "../lib/brochure";
+import { isLocalImageSource } from "../lib/imageSource";
 
 function normalizeHeading(value) {
   return String(value || "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
@@ -37,9 +40,27 @@ function textSection(section, index, pageTitle) {
 
 function imageTextSection(section, index, pageTitle) {
   const heading = visibleHeading(pageTitle, section.heading);
+  const imageOrder = section.imagePosition === "right" ? 2 : 0;
   if (!heading && !section.image && !section.text && !(section.buttonLabel && section.buttonHref)) return null;
   return <section key={section.id || `image-text-${index}`} style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: 24, margin: "24px 0" }}>
-    {section.image && <img src={section.image} alt={section.heading || ""} style={{ width: "min(100%, 360px)", maxHeight: 300, objectFit: "contain", order: section.imagePosition === "right" ? 2 : 0 }} />}
+    {section.image && (section.certificate
+      ? <ImageLightbox
+        src={section.image}
+        previewSrc={section.previewImage}
+        alt={section.heading || ""}
+        style={{ order: imageOrder }}
+      />
+      : isLocalImageSource(section.image)
+        ? <Image
+          src={section.image}
+          alt={section.heading || ""}
+          width={800}
+          height={600}
+          sizes="(max-width: 560px) 100vw, 360px"
+          loading="lazy"
+          style={{ width: "min(100%, 360px)", maxHeight: 300, objectFit: "contain", order: imageOrder }}
+        />
+        : <img src={section.image} alt={section.heading || ""} style={{ width: "min(100%, 360px)", maxHeight: 300, objectFit: "contain", order: imageOrder }} />)}
     <div style={{ flex: "1 1 280px" }}>
       {heading && <h3 className="detail-section-title">{heading}</h3>}
       {section.text && <p>{section.text}</p>}
@@ -56,19 +77,12 @@ function certificateGridSection(section, index) {
     <ul className="certificate-grid">
       {certificates.map((item, itemIndex) => {
         const title = item.title.trim();
-        const isPdf = /\.pdf(?:[?#]|$)/i.test(item.image);
         return <li key={item.id || `${section.id || "certificate"}-${itemIndex}`}>
-          <a
-            className="certificate-link"
-            href={item.image}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Open ${title} in a new tab`}
-          >
-            {isPdf
-              ? <span className="certificate-pdf-preview" aria-hidden="true">PDF</span>
-              : <img className="certificate-image" src={item.image} alt={title} />}
-          </a>
+          <ImageLightbox
+            src={item.image}
+            previewSrc={item.previewImage}
+            alt={title}
+          />
         </li>;
       })}
     </ul>
@@ -86,7 +100,9 @@ function cardsSection(section, index, pageTitle) {
         const heading = Array.isArray(item) ? item[0] : item.heading || item.title || item.name || "";
         const text = Array.isArray(item) ? item[1] : item.text || item.description || "";
         return <article className="value-card" key={item?.id || `${section.id || "card"}-${heading}-${itemIndex}`}>
-          {item.image && <img src={item.image} alt={heading} />}
+          {item.image && (isLocalImageSource(item.image)
+            ? <Image src={item.image} alt={heading} width={300} height={300} sizes="150px" loading="lazy" />
+            : <img src={item.image} alt={heading} />)}
           {heading && <h3>{heading}</h3>}
           {text && <p>{text}</p>}
         </article>;
@@ -139,7 +155,11 @@ export default function PublicPageSections({ sections = [], brochure, pageTitle 
       return <section key={section.id || `logos-${index}`}>
         {heading && <h3 className="detail-section-title">{heading}</h3>}
         <ul className="clients-grid">{logos.map((item, itemIndex) => <li key={item.id || `${section.id || "logo"}-${item.name || item.label}-${itemIndex}`}>
-          <span>{item.image ? <img src={item.image} alt={item.name || item.label || ""} /> : <strong>{item.name || item.label}</strong>}</span>
+          <span>{item.image
+            ? isLocalImageSource(item.image)
+              ? <Image src={item.image} alt={item.name || item.label || ""} width={400} height={200} sizes="(max-width: 560px) 100vw, 25vw" loading="lazy" />
+              : <img src={item.image} alt={item.name || item.label || ""} />
+            : <strong>{item.name || item.label}</strong>}</span>
         </li>)}</ul>
       </section>;
     }

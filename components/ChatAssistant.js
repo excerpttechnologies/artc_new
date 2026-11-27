@@ -40,7 +40,7 @@ function isValidEmail(value) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 }
 
-export default function ChatAssistant({ configuredFlow, settings }) {
+export default function ChatAssistant({ configuredFlow, settings, isHomePage = false }) {
   const chatFlow = configuredFlow?.steps?.length ? configuredFlow : defaultChatFlow;
   const [isOpen, setIsOpen] = useState(false);
   const [chatState, setChatState] = useState(initialState);
@@ -56,6 +56,55 @@ export default function ChatAssistant({ configuredFlow, settings }) {
   const messagesRef = useRef(null);
   const messageTimerRef = useRef(null);
   const interactionRef = useRef(0);
+  const sessionIdRef = useRef("");
+  const hasVisitorMessageRef = useRef(false);
+  const saveQueueRef = useRef(Promise.resolve());
+
+  const saveChatMessage = useCallback((role, text, contact = {}) => {
+    const message = typeof text === "string" ? text.trim().slice(0, 1000).trim() : "";
+    if (!message) return;
+    if (role === "visitor") hasVisitorMessageRef.current = true;
+    if (role === "assistant" && !hasVisitorMessageRef.current) return;
+
+    let sessionId;
+    try {
+      if (!sessionIdRef.current) {
+        const storageKey = `${chatFlow.storageKey}:session-id`;
+        const storedId = window.sessionStorage.getItem(storageKey);
+        const isUuid = typeof storedId === "string" &&
+          /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(storedId);
+        sessionIdRef.current = isUuid ? storedId : window.crypto.randomUUID();
+        if (!isUuid) window.sessionStorage.setItem(storageKey, sessionIdRef.current);
+      }
+      sessionId = sessionIdRef.current;
+    } catch (error) {
+      console.error("Unable to prepare the chat session for saving.", error);
+      return;
+    }
+
+    saveQueueRef.current = saveQueueRef.current
+      .catch(() => {})
+      .then(async () => {
+        const response = await fetch("/api/enquiries/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            sessionId,
+            role,
+            text: message,
+            pageUrl: `${window.location.pathname}${window.location.search}`,
+            website: honeypot,
+            ...contact,
+          }),
+        });
+        if (response.ok) return;
+        const result = await response.json().catch(() => ({}));
+        throw new Error(result.error || `Chat message save failed with status ${response.status}.`);
+      })
+      .catch((error) => {
+        console.error("Unable to save a chat message.", error);
+      });
+  }, [chatFlow.storageKey, honeypot]);
 
   const scheduleBotMessage = useCallback((text, options, onShown) => {
     window.clearTimeout(messageTimerRef.current);
@@ -66,10 +115,11 @@ export default function ChatAssistant({ configuredFlow, settings }) {
         ...current,
         messages: [...current.messages, makeMessage("bot", text, options)],
       }));
+      saveChatMessage("assistant", text);
       setTyping(false);
       if (onShown) onShown();
     }, chatFlow.typingDelay);
-  }, [chatFlow.typingDelay]);
+  }, [chatFlow.typingDelay, saveChatMessage]);
 
   const showWelcome = useCallback(() => {
     const firstStep = getStep("looking-for", chatFlow);
@@ -92,6 +142,7 @@ export default function ChatAssistant({ configuredFlow, settings }) {
               ...initialState,
               ...parsed,
             });
+            hasVisitorMessageRef.current = parsed.messages.some((message) => message?.role === "user");
           } else {
             showWelcome();
           }
@@ -165,55 +216,36 @@ export default function ChatAssistant({ configuredFlow, settings }) {
     setSubmitting(false);
     setChatState(initialState);
     setHoneypot("");
+    hasVisitorMessageRef.current = false;
     showWelcome();
   };
 
-  const submitLead = async (answers) => {
+  const submitLead = (answers) => {
     const interaction = interactionRef.current;
     setSubmitting(true);
     setTyping(true);
-    setFormError("");
-    try {
-      const response = await fetch("/api/chat-lead", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ answers, website: honeypot }),
-      });
-      const result = await response.json();
-      if (!response.ok || !result.success) {
-        throw new Error(result.error || chatFlow.ui.requestError);
-      }
+    setChatState((current) => ({ ...current, completed: true, activeStepId: null }));
+    const summary = chatFlow.ui.summaryFields
+      .map(({ key, label }) => `${label}: ${answers[key] || ""}`)
+      .join("\n");
+    const finalText = chatFlow.final.summaryTemplate
+      .replace("{heading}", chatFlow.ui.summaryHeading)
+      .replace("{summary}", summary)
+      .replace("{thankYou}", chatFlow.final.thankYou);
+    messageTimerRef.current = window.setTimeout(() => {
+      messageTimerRef.current = null;
       if (interaction !== interactionRef.current) return;
-      setChatState((current) => ({ ...current, completed: true, activeStepId: null }));
-      const summary = chatFlow.ui.summaryFields
-        .map(({ key, label }) => `${label}: ${answers[key]}`)
-        .join("\n");
-      const finalText = chatFlow.final.summaryTemplate
-        .replace("{heading}", chatFlow.ui.summaryHeading)
-        .replace("{summary}", summary)
-        .replace("{thankYou}", chatFlow.final.thankYou);
-      messageTimerRef.current = window.setTimeout(() => {
-        messageTimerRef.current = null;
-        if (interaction !== interactionRef.current) return;
-        setChatState((current) => ({
-          ...current,
-          messages: [
-            ...current.messages,
-            makeMessage("bot", finalText, chatFlow.final.actions),
-          ],
-        }));
-        setTyping(false);
-        setSubmitting(false);
-      }, chatFlow.typingDelay);
-    } catch (error) {
-      if (interaction !== interactionRef.current) return;
+      setChatState((current) => ({
+        ...current,
+        messages: [
+          ...current.messages,
+          makeMessage("bot", finalText, chatFlow.final.actions),
+        ],
+      }));
+      saveChatMessage("assistant", finalText);
       setTyping(false);
       setSubmitting(false);
-      setFormError(error.message || chatFlow.ui.requestError);
-      scheduleBotMessage(chatFlow.ui.requestError, [
-        { id: "retry", label: chatFlow.ui.retryLabel, action: "retry" },
-      ]);
-    }
+    }, chatFlow.typingDelay);
   };
 
   const answerStep = (value) => {
@@ -242,6 +274,12 @@ export default function ChatAssistant({ configuredFlow, settings }) {
     const answers = { ...chatState.answers, [step.answerKey]: answer };
     const nextStepId =
       typeof step.next === "string" ? step.next : step.next?.[answer];
+    saveChatMessage("visitor", answer, {
+      name: step.answerKey === "name" ? answer : "",
+      phone: step.answerKey === "phone" ? answer : "",
+      email: step.answerKey === "email" ? answer : "",
+      product: step.answerKey === "lookingFor" ? answer : "",
+    });
     setChatState((current) => ({
       ...current,
       answers,
@@ -270,6 +308,7 @@ export default function ChatAssistant({ configuredFlow, settings }) {
 
   const handleOption = (option) => {
     if (option.action === "retry") {
+      saveChatMessage("visitor", chatFlow.ui.retryUserText);
       setChatState((current) => ({
         ...current,
         messages: [
@@ -328,7 +367,7 @@ export default function ChatAssistant({ configuredFlow, settings }) {
       {!isOpen && (
         <button
           ref={launcherRef}
-          className={styles.launcher}
+          className={`${styles.launcher}${isHomePage ? ` ${styles.homeLauncher}` : ""}`}
           type="button"
           aria-label={chatFlow.ui.launcherAriaLabel}
           onClick={openChat}
@@ -518,6 +557,7 @@ export default function ChatAssistant({ configuredFlow, settings }) {
               </button>
             </form>
           )}
+          <p className={styles.saveNotice}>Your messages may be saved so our team can follow up.</p>
           {formError && <p className={styles.error} role="alert">{formError}</p>}
           <footer className={styles.footer}>{chatFlow.ui.footer}</footer>
         </section>

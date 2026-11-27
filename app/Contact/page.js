@@ -33,7 +33,7 @@ export default async function ContactPage() {
     >
       <PublicPageSections pageTitle={page.title || "Contact Us"} sections={pageSections.filter((section) => section.type !== "contact" && section !== enquirySection)} />
       <div className="contact-columns">
-        <section className="contact-details">
+        <section className="contact-details" id="office-details">
           <h4>{contactHeading}</h4>
           <p>
             {address}

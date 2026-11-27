@@ -18,7 +18,7 @@ export default async function AboutPage() {
   const textSections = visibleSections.filter((section) => section.type === "text" && !["Vision", "Mission", "Quality Policy"].includes(section.heading));
   const visualSections = visibleSections.filter((section) => section.type !== "text");
   return (
-    <PageLayout title={page?.title || "Company Profile"} heroImage={page?.heroImage || "/assets/images/company_profile_1-CVaGTy2M.jpg"}>
+    <PageLayout title={page?.title || "Company Profile"} heroImage={page?.heroImage ?? "/assets/images/company_profile_1-CVaGTy2M.jpg"}>
       {textSections.map((section, index) => <p key={`${section.heading || "text"}-${index}`}>{section.text}</p>)}
       {valueSections.length > 0 && (
         <div className="about-values">

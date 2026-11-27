@@ -25,7 +25,7 @@ export default async function InfrastructurePage() {
     .filter((image) => image.visible !== false && image.image)
     .map((image) => ({ src: image.image, alt: image.caption || "Infrastructure" }));
   return (
-    <PageLayout title={page?.title || "Infrastructure"} heroImage={page?.heroImage || "/assets/images/Gallery/images/moulds/thumb/opti/54.webp"} heroAlt="Infrastructure Banner">
+    <PageLayout title={page?.title || "Infrastructure"} heroImage={page?.heroImage || "/assets/images/cnc1.webp"} heroAlt="Silver CNC lathe" heroClassName="infrastructure-hero">
       {sections.filter((section) => section.type === "text" && section.visible !== false).map((section, index) => <p key={`${section.heading || "text"}-${index}`}>{section.text}</p>)}
       {gallerySection ? <>
         {gallerySection.heading && <h3 className="detail-section-title">{gallerySection.heading}</h3>}

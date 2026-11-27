@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function TopBar({ settings, config, socialLinks: configuredSocialLinks }) {
+export default function TopBar({ settings, config, socialLinks: configuredSocialLinks, onOpenContact }) {
   const configuredTopBar = settings?.topBar || {};
   if ((configuredTopBar.enabled ?? config.enabled) === false) return null;
 
@@ -27,7 +27,12 @@ export default function TopBar({ settings, config, socialLinks: configuredSocial
                 <li key={item.id || item.label}>
                   <a
                     href={item.url}
-                    aria-label={item.label}
+                    aria-label={`${item.label}: open office contact details`}
+                    aria-haspopup="dialog"
+                    onClick={(event) => {
+                      event.preventDefault();
+                      onOpenContact?.();
+                    }}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

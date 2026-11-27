@@ -295,17 +295,35 @@ function EnquiriesManager({ initialRecords }) {
   const state = useCollection("enquiries", initialRecords);
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState("");
+  const [source, setSource] = useState("");
   const [selected, setSelected] = useState(null);
   const [editing, setEditing] = useState(null);
   const [selectedIds, setSelectedIds] = useState([]);
+  const sources = [...new Set([...state.records.map((record) => record.source), "Chat assistant"])]
+    .filter(Boolean)
+    .sort();
   const records = state.records.filter((record) =>
     (!status || record.status === status) &&
-    (!query || `${record.name} ${record.phone} ${record.email} ${record.product} ${record.requirement}`.toLowerCase().includes(query.toLowerCase())),
+    (!source || record.source === source) &&
+    (!query || `${record.name} ${record.phone} ${record.email} ${record.product} ${record.requirement} ${(record.conversation || []).map((message) => message.text).join(" ")}`.toLowerCase().includes(query.toLowerCase())),
   );
 
   function exportCsv() {
-    const fields = ["name", "phone", "email", "product", "requirement", "source", "createdAt", "status"];
-    const csv = [fields.join(","), ...records.map((item) => fields.map((field) => `"${String(item[field] || "").replace(/"/g, '""')}"`).join(","))].join("\r\n");
+    const fields = ["name", "phone", "email", "product", "requirement", "source", "createdAt", "status", "pageUrl", "conversation"];
+    const csvCell = (value) => {
+      const text = String(value ?? "");
+      const safeText = /^[=+\-@\t\r]/.test(text) ? `'${text}` : text;
+      return `"${safeText.replace(/"/g, '""')}"`;
+    };
+    const csv = [
+      fields.map(csvCell).join(","),
+      ...records.map((item) => fields.map((field) => {
+        const value = field === "conversation"
+          ? (item.conversation || []).map((message) => `${message.role} [${message.time}]: ${message.text}`).join("\n")
+          : item[field];
+        return csvCell(value);
+      }).join(",")),
+    ].join("\r\n");
     const link = document.createElement("a");
     link.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
     link.download = "enquiries.csv";
@@ -322,6 +340,10 @@ function EnquiriesManager({ initialRecords }) {
         <select aria-label="Filter enquiries by status" value={status} onChange={(event) => setStatus(event.target.value)}>
           <option value="">All statuses</option><option>New</option><option>Contacted</option><option>Closed</option>
         </select>
+        <select aria-label="Filter enquiries by source" value={source} onChange={(event) => setSource(event.target.value)}>
+          <option value="">All sources</option>
+          {sources.map((itemSource) => <option key={itemSource}>{itemSource}</option>)}
+        </select>
       </div>
       <div className={styles.bulkSelectBar}>
         <label><input type="checkbox" checked={records.length > 0 && records.every((item) => selectedIds.includes(item.id))} onChange={(event) => {
@@ -335,11 +357,19 @@ function EnquiriesManager({ initialRecords }) {
       {records.length === 0 ? <p className={styles.empty}>No enquiries found.</p> : (
         <div className={styles.tableWrap}><table><thead><tr><th>Select</th><th>Name</th><th>Phone</th><th>Email</th><th>Product / requirement</th><th>Source</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
           <tbody>{records.map((item) => <tr key={item.id}>
-            <td><input aria-label={`Select enquiry from ${item.name}`} type="checkbox" checked={selectedIds.includes(item.id)} onChange={(event) => setSelectedIds((current) => event.target.checked ? [...new Set([...current, item.id])] : current.filter((id) => id !== item.id))} /></td>
-            <td>{item.name}{item.sample && <small className={styles.sample}>Sample</small>}</td><td>{item.phone || "—"}</td><td>{item.email || "—"}</td>
+            <td><input aria-label={`Select enquiry from ${item.name || "Website visitor"}`} type="checkbox" checked={selectedIds.includes(item.id)} onChange={(event) => setSelectedIds((current) => event.target.checked ? [...new Set([...current, item.id])] : current.filter((id) => id !== item.id))} /></td>
+            <td>{item.name || (item.source === "Chat assistant" ? "Website visitor" : "—")}{item.sample && <small className={styles.sample}>Sample</small>}</td><td>{item.phone || "—"}</td><td>{item.email || "—"}</td>
             <td>{item.product || item.lookingFor || item.requirement || item.subject || "—"}</td><td>{item.source || "Contact form"}</td><td>{formatDate(item.createdAt || item.receivedAt)}</td>
             <td><select aria-label={`Status for ${item.name}`} value={item.status || "New"} onChange={async (event) => {
-              try { await state.save({ ...item, status: event.target.value }); } catch (error) { state.notices.fail(error.message); }
+              try {
+                await requestJson(endpoint("enquiries", item.id), {
+                  method: "PATCH",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({ status: event.target.value }),
+                });
+                await state.refresh();
+                state.notices.success("Enquiry status updated.");
+              } catch (error) { state.notices.fail(error.message); }
             }}><option>New</option><option>Contacted</option><option>Closed</option></select></td>
             <td><button className={styles.smallButton} onClick={() => setSelected(item)}>View</button> <button className={styles.smallButton} onClick={() => setEditing(item)}>Edit</button> <button className={styles.smallDanger} onClick={async () => {
               if (!window.confirm("Move this enquiry to Trash?")) return;
@@ -349,8 +379,27 @@ function EnquiriesManager({ initialRecords }) {
         </table></div>
       )}
       {selected && <div className={styles.overlay} role="presentation" onClick={() => setSelected(null)}><section className={styles.drawer} role="dialog" aria-modal="true" aria-label="Enquiry details" onClick={(event) => event.stopPropagation()}>
-        <button className={styles.close} onClick={() => setSelected(null)} aria-label="Close enquiry details">×</button><h2>{selected.name}</h2><p>{selected.product || selected.lookingFor || selected.subject}</p>
-        <dl>{Object.entries(selected).filter(([key]) => !["id", "sample"].includes(key)).map(([key, value]) => <div key={key}><dt>{key}</dt><dd>{typeof value === "string" ? value : Array.isArray(value) ? value.join(", ") : value && typeof value === "object" ? Object.values(value).join(", ") : String(value ?? "—")}</dd></div>)}</dl>
+        <button className={styles.close} onClick={() => setSelected(null)} aria-label="Close enquiry details">×</button><h2>{selected.name || (selected.source === "Chat assistant" ? "Website visitor" : "Enquiry")}</h2><p>{selected.product || selected.lookingFor || selected.subject || selected.requirement || "—"}</p>
+        {selected.source === "Chat assistant" && <>
+          <section className={styles.chatEnquiryDetails}>
+            <p><strong>Page:</strong> {selected.pageUrl ? <a href={selected.pageUrl} target="_blank" rel="noopener noreferrer">{selected.pageUrl}</a> : "—"}</p>
+            <p><strong>Phone:</strong> {selected.phone || "—"}</p>
+            <p><strong>Email:</strong> {selected.email || "—"}</p>
+          </section>
+          <h3 className={styles.chatConversationHeading}>Chat conversation</h3>
+          <div className={styles.chatConversation}>
+            {(selected.conversation || []).map((message, index) => <article className={styles.chatMessage} key={`${message.time}-${index}`}>
+              <strong>{message.role === "assistant" ? "Assistant" : "Visitor"}</strong>
+              <time>{formatDate(message.time)}</time>
+              <p>{message.text}</p>
+            </article>)}
+          </div>
+        </>}
+        <dl>{Object.entries(selected).filter(([key]) => {
+          if (["id", "sample"].includes(key)) return false;
+          if (selected.source === "Chat assistant" && ["conversation", "sessionId", "pageUrl", "name", "phone", "email"].includes(key)) return false;
+          return true;
+        }).map(([key, value]) => <div key={key}><dt>{key}</dt><dd>{typeof value === "string" ? value : Array.isArray(value) ? value.join(", ") : value && typeof value === "object" ? Object.values(value).join(", ") : String(value ?? "—")}</dd></div>)}</dl>
         <button className={styles.primary} onClick={() => { setEditing(selected); setSelected(null); }}>Edit enquiry</button>
       </section></div>}
       {editing && <div className={styles.overlay} onClick={() => setEditing(null)}><form className={styles.modal} onSubmit={async (event) => {
@@ -358,14 +407,19 @@ function EnquiriesManager({ initialRecords }) {
         const form = event.currentTarget;
         const values = Object.fromEntries(["name", "phone", "email", "product", "requirement", "source", "message"].map((key) => [key, form.elements[key].value.trim()]));
         try {
-          if (!values.phone && !values.email) throw new Error("Enter a phone number or email address.");
-          await state.save({ ...editing, ...values, status: form.elements.status.value, createdAt: editing.createdAt || new Date().toISOString() });
+          if (editing.source !== "Chat assistant" && !values.phone && !values.email) throw new Error("Enter a phone number or email address.");
+          await state.save({
+            id: editing.id,
+            ...values,
+            status: form.elements.status.value,
+            createdAt: editing.createdAt || new Date().toISOString(),
+          });
           setEditing(null);
           setSelected(null);
         } catch (error) { state.notices.fail(error.message); }
       }} onClick={(event) => event.stopPropagation()}>
         <button type="button" className={styles.close} onClick={() => setEditing(null)} aria-label="Close enquiry form">×</button><h2>{editing.id ? "Edit enquiry" : "Add enquiry"}</h2>
-        <label>Name<input name="name" defaultValue={editing.name || ""} required /></label>
+        <label>Name<input name="name" defaultValue={editing.name || ""} required={editing.source !== "Chat assistant"} /></label>
         <label>Phone<input name="phone" defaultValue={editing.phone || ""} /></label>
         <label>Email<input name="email" type="email" defaultValue={editing.email || ""} /></label>
         <label>Product / enquiry<input name="product" defaultValue={editing.product || editing.lookingFor || ""} /></label>

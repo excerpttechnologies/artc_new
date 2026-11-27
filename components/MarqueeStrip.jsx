@@ -32,7 +32,7 @@ export default function MarqueeStrip({ facilitiesCarousel }) {
           <div className={styles.group} key={groupIndex} aria-hidden={groupIndex === 1}>
             {Array.from({ length: copiesPerGroup }, (_, copyIndex) => (
               <div className={styles.copy} key={copyIndex} aria-hidden={copyIndex !== 0}>
-                {images.map((image, imageIndex) => {
+                {images.map((image) => {
                   const item = (
                     <div className={styles.item}>
                       <Image
@@ -40,7 +40,7 @@ export default function MarqueeStrip({ facilitiesCarousel }) {
                         alt={image.alt || ""}
                         fill
                         sizes="(max-width: 600px) 150px, 200px"
-                        loading={groupIndex === 0 && copyIndex === 0 && imageIndex < 4 ? "eager" : "lazy"}
+                        loading="lazy"
                       />
                     </div>
                   );

@@ -1,11 +1,27 @@
 import "./globals.css";
+import "./public-theme.css";
+import { PT_Sans, Signika } from "next/font/google";
 import PublicSiteChrome from "../components/PublicSiteChrome";
-import FloatingContactButton from "../components/FloatingContactButton";
 import { getAll } from "../lib/db";
 import { getPublicBrochureAction } from "../lib/brochureServer";
 import { readContentFile } from "../lib/contentFiles";
 
 export const dynamic = "force-dynamic";
+
+const displayFont = Signika({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-display",
+  display: "swap",
+  preload: false,
+});
+const bodyFont = PT_Sans({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-body",
+  display: "swap",
+  preload: false,
+});
 
 export async function generateMetadata() {
   const site = await readContentFile("site");
@@ -35,8 +51,16 @@ export default async function RootLayout({ children }) {
         />
       </head>
       <body suppressHydrationWarning={true}>
-        <PublicSiteChrome settings={settings} siteData={siteData} footerData={footerData} brochure={brochure} brochureAction={brochureAction}>{children}</PublicSiteChrome>
-        <FloatingContactButton settings={settings} config={siteData} />
+        <PublicSiteChrome
+          settings={settings}
+          siteData={siteData}
+          footerData={footerData}
+          brochure={brochure}
+          brochureAction={brochureAction}
+          publicFontVariables={`${displayFont.variable} ${bodyFont.variable}`}
+        >
+          {children}
+        </PublicSiteChrome>
       </body>
     </html>
   );

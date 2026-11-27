@@ -7,8 +7,8 @@
   },
   "contactInfo": {
     "address": {
-      "label": "1st Floor, B134/1, KSSIDC ITI Estate, Whitefield Road, Mahadevpura Post Bangalore, Karnataka-560048",
-      "href": "https://www.google.com/maps/search/?api=1&query=1st%20Floor%2C%20B134%2F1%2C%20KSSIDC%20ITI%20Estate%2C%20Whitefield%20Road%2C%20Mahadevpura%20Post%20Bangalore%2C%20Karnataka-560048",
+      "label": "P-13, ITI Industrial Estate, Mahadevpura, Bangalore - 560048",
+      "href": "https://www.google.com/maps/search/?api=1&query=P-13%2C%20ITI%20Industrial%20Estate%2C%20Mahadevpura%2C%20Bangalore%20-%20560048",
       "icon": "fa-solid fa-location-dot",
       "target": "_blank",
       "rel": "noopener noreferrer"

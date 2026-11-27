@@ -1,7 +1,7 @@
 [
   {
     "id": "mould-1",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/44.webp",
+    "image": "/moulds/thumbs/mould-01-12-cavity.webp",
     "caption": "Mould 1",
     "category": "Moulds",
     "mediaType": "image",
@@ -10,16 +10,16 @@
   },
   {
     "id": "mould-2",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/45.webp",
+    "image": "/moulds/thumbs/mould-02-precision-base.webp",
     "caption": "Mould 2",
     "category": "Moulds",
     "mediaType": "image",
     "visible": true,
-    "sortOrder": 0
+    "sortOrder": 1
   },
   {
     "id": "mould-3",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/7.webp",
+    "image": "/moulds/thumbs/mould-03-3d-design.webp",
     "caption": "Mould 3",
     "category": "Moulds",
     "mediaType": "image",
@@ -28,7 +28,7 @@
   },
   {
     "id": "mould-4",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/14.webp",
+    "image": "/moulds/thumbs/mould-04-core-cavity.webp",
     "caption": "Mould 4",
     "category": "Moulds",
     "mediaType": "image",
@@ -37,7 +37,7 @@
   },
   {
     "id": "mould-5",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/13.webp",
+    "image": "/moulds/thumbs/mould-05-insert-plates.webp",
     "caption": "Mould 5",
     "category": "Moulds",
     "mediaType": "image",
@@ -46,7 +46,7 @@
   },
   {
     "id": "mould-6",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/21.webp",
+    "image": "/moulds/thumbs/mould-06-slider-mould.webp",
     "caption": "Mould 6",
     "category": "Moulds",
     "mediaType": "image",
@@ -55,7 +55,7 @@
   },
   {
     "id": "mould-7",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/17.webp",
+    "image": "/moulds/thumbs/mould-07-fitting-check.webp",
     "caption": "Mould 7",
     "category": "Moulds",
     "mediaType": "image",
@@ -64,7 +64,7 @@
   },
   {
     "id": "mould-8",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/1.webp",
+    "image": "/moulds/thumbs/mould-08-4-cavity.webp",
     "caption": "Mould 8",
     "category": "Moulds",
     "mediaType": "image",
@@ -73,7 +73,7 @@
   },
   {
     "id": "mould-9",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/31.webp",
+    "image": "/moulds/thumbs/mould-09-assembly.webp",
     "caption": "Mould 9",
     "category": "Moulds",
     "mediaType": "image",
@@ -82,7 +82,7 @@
   },
   {
     "id": "mould-10",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/39.webp",
+    "image": "/moulds/thumbs/mould-10-runner-cavity.webp",
     "caption": "Mould 10",
     "category": "Moulds",
     "mediaType": "image",
@@ -91,7 +91,7 @@
   },
   {
     "id": "mould-11",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/16.webp",
+    "image": "/moulds/thumbs/mould-11-slider-side.webp",
     "caption": "Mould 11",
     "category": "Moulds",
     "mediaType": "image",
@@ -100,7 +100,7 @@
   },
   {
     "id": "mould-12",
-    "image": "/assets/images/Gallery/images/moulds/thumb/opti/31.webp",
+    "image": "/moulds/thumbs/mould-12-slider-tall.webp",
     "caption": "Mould 12",
     "category": "Moulds",
     "mediaType": "image",
@@ -108,12 +108,93 @@
     "sortOrder": 11
   },
   {
+    "id": "mould-13",
+    "image": "/moulds/thumbs/mould-13-spring-return.webp",
+    "caption": "Mould 13",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 12
+  },
+  {
+    "id": "mould-14",
+    "image": "/moulds/thumbs/mould-14-side-action.webp",
+    "caption": "Mould 14",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 13
+  },
+  {
+    "id": "mould-15",
+    "image": "/moulds/thumbs/mould-15-attached-1.png",
+    "caption": "Mould 15",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 14
+  },
+  {
+    "id": "mould-16",
+    "image": "/moulds/thumbs/mould-16-attached-2.png",
+    "caption": "Mould 16",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 15
+  },
+  {
+    "id": "mould-17",
+    "image": "/moulds/thumbs/mould-17-attached-3.png",
+    "caption": "Mould 17",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 16
+  },
+  {
+    "id": "mould-18",
+    "image": "/moulds/thumbs/mould-18-attached-4.png",
+    "caption": "Mould 18",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 17
+  },
+  {
+    "id": "mould-19",
+    "image": "/moulds/thumbs/mould-19-attached-5.png",
+    "caption": "Mould 19",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 18
+  },
+  {
+    "id": "mould-20",
+    "image": "/moulds/thumbs/mould-20-attached-6.png",
+    "caption": "Mould 20",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 19
+  },
+  {
+    "id": "mould-21",
+    "image": "/moulds/thumbs/mould-21-attached-7.png",
+    "caption": "Mould 21",
+    "category": "Moulds",
+    "mediaType": "image",
+    "visible": true,
+    "sortOrder": 20
+  },
+  {
     "id": "gallery-video-1",
     "image": "/assets/images/video1.mp4",
     "caption": "video1.mp4",
     "category": "Videos",
     "mediaType": "video",
-    "visible": true,
+    "visible": false,
     "sortOrder": 12
   },
   {
@@ -122,7 +203,7 @@
     "caption": "video17.mp4",
     "category": "Videos",
     "mediaType": "video",
-    "visible": true,
+    "visible": false,
     "sortOrder": 13
   },
   {
@@ -149,7 +230,7 @@
     "caption": "video24.mp4",
     "category": "Videos",
     "mediaType": "video",
-    "visible": true,
+    "visible": false,
     "sortOrder": 16
   },
   {

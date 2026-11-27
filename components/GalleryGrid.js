@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
+import { isLocalImageSource } from "../lib/imageSource";
 
 export default function GalleryGrid({ moulds }) {
   const [selectedIndex, setSelectedIndex] = useState(null);
@@ -38,8 +40,19 @@ export default function GalleryGrid({ moulds }) {
               onClick={() => setSelectedIndex(index)}
               aria-label={`View ${mould.label}`}
             >
-              <img src={mould.image} alt={mould.label} />
-              <span>{mould.label}</span>
+              <span className="gallery-mould-image-frame">
+                {isLocalImageSource(mould.image)
+                  ? <Image
+                    src={mould.image}
+                    alt={mould.label}
+                    width={800}
+                    height={600}
+                    sizes="(max-width: 560px) 92vw, (max-width: 860px) 45vw, 25vw"
+                    loading="lazy"
+                  />
+                  : <img src={mould.image} alt={mould.label} loading="lazy" />}
+              </span>
+              <span className="gallery-mould-label">{mould.label}</span>
             </button>
           </li>
         ))}
@@ -71,12 +84,22 @@ export default function GalleryGrid({ moulds }) {
           >
             ‹
           </button>
-          <img
-            className="gallery-lightbox-image"
-            src={moulds[selectedIndex].image}
-            alt={moulds[selectedIndex].label}
-            onClick={(event) => event.stopPropagation()}
-          />
+          {isLocalImageSource(moulds[selectedIndex].image)
+            ? <Image
+              className="gallery-lightbox-image"
+              src={moulds[selectedIndex].image}
+              alt={moulds[selectedIndex].label}
+              width={1600}
+              height={1200}
+              sizes="90vw"
+              onClick={(event) => event.stopPropagation()}
+            />
+            : <img
+              className="gallery-lightbox-image"
+              src={moulds[selectedIndex].image}
+              alt={moulds[selectedIndex].label}
+              onClick={(event) => event.stopPropagation()}
+            />}
           <button
             className="gallery-lightbox-arrow next"
             type="button"

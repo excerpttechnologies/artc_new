@@ -66,13 +66,5 @@
     "heading": "Certification",
     "useCertificatesPageImage": true,
     "image": ""
-  },
-  "video": {
-    "heading": "Corporate Video",
-    "file": "/assets/videos/corporate-video.mp4",
-    "poster": "/assets/images/home/video-poster.jpg",
-    "loop": true,
-    "muted": true,
-    "showControls": false
   }
 }

@@ -1,11 +1,11 @@
 .root {
-  --chat-accent: #0097a7;
-  --chat-ink: #263238;
-  --chat-muted: #78868a;
-  --chat-border: #e7edef;
+  --chat-accent: #00b4d8;
+  --chat-ink: #17364b;
+  --chat-muted: #617889;
+  --chat-border: #dce9ee;
   position: relative;
   z-index: 110;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body-family, Arial, Helvetica, sans-serif);
 }
 
 .launcher {
@@ -19,13 +19,28 @@
   min-height: 60px;
   padding: 7px 8px 7px 10px;
   transform: translateX(-50%);
-  border: 1px solid rgba(0, 151, 167, 0.15);
+  border: 1px solid rgba(0, 180, 216, 0.2);
   border-radius: 999px;
-  background: #fff;
-  box-shadow: 0 8px 28px rgba(21, 43, 48, 0.2);
+  background: linear-gradient(130deg, #fff, #f1fbfd);
+  box-shadow: 0 12px 32px rgba(11, 61, 98, 0.2);
   color: var(--chat-ink);
   cursor: pointer;
   white-space: nowrap;
+}
+
+.homeLauncher {
+  animation: launcher-entry 500ms ease-out 900ms both;
+}
+
+@keyframes launcher-entry {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 14px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
 }
 
 .avatar {
@@ -35,7 +50,7 @@
   flex: 0 0 40px;
   place-items: center;
   border-radius: 50%;
-  background: var(--chat-accent);
+  background: linear-gradient(145deg, #087f9b, #0b2d48);
   color: #fff;
   font-size: 13px;
   font-weight: 700;
@@ -53,7 +68,7 @@
   flex: 0 0 44px;
   place-items: center;
   border-radius: 50%;
-  background: #1d282c;
+  background: linear-gradient(145deg, #ff6b35, #e95431);
   color: #fff;
 }
 
@@ -74,7 +89,7 @@
 .option:focus-visible,
 .sendButton:focus-visible,
 .inputForm input:focus-visible {
-  outline: 3px solid rgba(0, 151, 167, 0.45);
+  outline: 3px solid rgba(0, 180, 216, 0.5);
   outline-offset: 2px;
 }
 
@@ -89,10 +104,10 @@
   min-height: 360px;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(0, 151, 167, 0.14);
+  border: 1px solid rgba(0, 180, 216, 0.22);
   border-radius: 20px;
   background: #fff;
-  box-shadow: 0 16px 55px rgba(20, 42, 48, 0.24);
+  box-shadow: 0 22px 65px rgba(11, 61, 98, 0.25);
   color: var(--chat-ink);
 }
 
@@ -102,14 +117,14 @@
   align-items: center;
   gap: 11px;
   padding: 14px 16px;
-  background: var(--chat-accent);
+  background: linear-gradient(110deg, #0b2d48, #087f9b);
   color: #fff;
 }
 
 .header .avatar {
   border: 2px solid rgba(255, 255, 255, 0.85);
   background: #fff;
-  color: var(--chat-accent);
+  color: #087b94;
 }
 
 .headerCopy {
@@ -152,7 +167,7 @@
   overflow-y: auto;
   padding: 18px 14px;
   overscroll-behavior: contain;
-  background: #f7fafb;
+  background: linear-gradient(180deg, #f2fafc, #fff);
 }
 
 .messageRow {
@@ -189,7 +204,7 @@
 
 .bubble {
   padding: 10px 13px;
-  border-radius: 15px;
+  border-radius: 16px;
   font-size: 14px;
   line-height: 1.45;
   overflow-wrap: anywhere;
@@ -204,7 +219,7 @@
 
 .userBubble {
   border-bottom-right-radius: 5px;
-  background: #263238;
+  background: linear-gradient(135deg, #0b2d48, #075d83);
   color: #fff;
 }
 
@@ -227,10 +242,10 @@
   align-items: center;
   justify-content: center;
   padding: 7px 11px;
-  border: 1px solid rgba(0, 151, 167, 0.5);
+  border: 1px solid rgba(0, 180, 216, 0.5);
   border-radius: 18px;
   background: #fff;
-  color: #007784;
+  color: #075d83;
   cursor: pointer;
   font: inherit;
   font-size: 12px;
@@ -239,7 +254,7 @@
 }
 
 .option:hover:not(:disabled) {
-  background: #e9f8f9;
+  background: #e6f7f9;
 }
 
 .option:disabled {
@@ -261,7 +276,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #789398;
+  background: #00b4d8;
   animation: typingPulse 1s infinite ease-in-out;
 }
 
@@ -292,7 +307,7 @@
   min-width: 0;
   height: 43px;
   border: 1px solid var(--chat-border);
-  border-radius: 23px;
+  border-radius: 999px;
   outline: none;
   padding: 0 15px;
   color: var(--chat-ink);
@@ -324,7 +339,7 @@
   place-items: center;
   border: 0;
   border-radius: 50%;
-  background: var(--chat-accent);
+  background: linear-gradient(135deg, #ff6b35, #e95431);
   color: #fff;
   cursor: pointer;
 }
@@ -332,6 +347,14 @@
 .sendButton:disabled {
   cursor: not-allowed;
   opacity: 0.45;
+}
+
+.saveNotice {
+  margin: 0;
+  padding: 0 14px 8px;
+  color: var(--chat-muted);
+  font-size: 10px;
+  text-align: center;
 }
 
 .error {
@@ -386,6 +409,10 @@
 
 @media (prefers-reduced-motion: reduce) {
   .typing span {
+    animation: none;
+  }
+
+  .homeLauncher {
     animation: none;
   }
 }

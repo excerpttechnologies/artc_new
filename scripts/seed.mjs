@@ -8,6 +8,9 @@ import chatFlow from "../components/chatFlow.js";
 const dataDirectory = path.join(process.cwd(), "data");
 const seedVersion = 8;
 const seedStatePath = path.join(dataDirectory, ".seed-state.json");
+const facilitiesCarouselSeed = JSON.parse(
+  await readFile(path.join(dataDirectory, "facilities-carousel-seed.json"), "utf8"),
+);
 
 async function getSeedVersion() {
   try {
@@ -155,6 +158,7 @@ const pages = [
   {
     id: "home", slug: "home", route: "/", title: "Home", visible: true,
     heroImage: "/assets/images/41.webp",
+    facilitiesCarousel: facilitiesCarouselSeed,
     sections: [
       { type: "slides", items: [
         { image: "/assets/images/41.webp", heading: "Providing friendly consultation on product design, mould design and manufacture, and supplying the highest quality injection moulded components.", text: "", buttonLabel: "Get a Quote", buttonHref: "/Contact" },
@@ -224,12 +228,13 @@ const pages = [
   },
   {
     id: "product-design", slug: "product-design", route: "/product", title: "Product Design", visible: true,
-    heroImage: "/assets/images/product_design_1-BCz0twBW.jpg",
+    heroImage: "/moulds/thumbs/mould-03-3d-design.webp",
+    heroAlt: "3D injection mould design from AR Techno Craft",
     sections: [{ type: "text", heading: "Product Design", text: "Our Product Design team bridges creativity and engineering precision. We use advanced CAD/CAM software and 3D modeling tools to design plastic components that meet functional, aesthetic, and production requirements. Our engineers collaborate closely with clients to optimize each design for durability, material efficiency, and moldability. From concept sketches to final 3D prototypes, we ensure every product is ready for manufacturing and real-world performance." }],
   },
   {
     id: "rapid-prototype", slug: "rapid-prototype", route: "/Rapid", title: "Rapid Prototype", visible: true,
-    heroImage: "/assets/images/product/inner-bann/opti/rapid_protype_1.webp",
+    heroImage: "",
     sections: [
       { type: "text", heading: "Rapid Prototype", text: "Rapid prototyping creates physical samples of a design concept to evaluate form, fit, and function. We produce high-quality, cost-effective prototypes and support customers through volume manufacturing." },
       { type: "list", heading: "Benefits of Prototypes", items: ["Show customers and investors a model of your product", "Demonstrate appearance, dimensions, and features", "Test design suitability", "Identify design flaws early to save time and cost", "Improve and streamline production", "Compare colors and surface textures"] },
@@ -242,7 +247,7 @@ const pages = [
   },
   {
     id: "mould-manufacturing", slug: "mould-manufacturing", route: "/mmanu", title: "Mould manufacturing", visible: true,
-    heroImage: "/assets/images/mmanu/inner-bann/opti/mould_manufacturing_1.webp",
+    heroImage: "",
     sections: [
       { type: "text", heading: "Mould manufacturing", text: "With deep roots in mold tooling and design, we have the expertise to efficiently design, build, and deliver high-performing custom mould manufacturing solutions for a variety of applications." },
       { type: "text", heading: "Single & Multi-cavity Moulds", text: "From single-cavity moulds for smaller volumes to multi-cavity moulds for high-volume parts, we consider upfront costs, long-term maintenance, and overall quality." },
@@ -251,7 +256,8 @@ const pages = [
   },
   {
     id: "mould-testing", slug: "mould-testing", route: "/mtq", title: "Mould Testing & Qualifying", visible: true,
-    heroImage: "/assets/images/mtq/inner-bann/opti/mass_production_1.webp",
+    heroImage: "/assets/images/infrastructure/infrastructure-13.png",
+    heroAlt: "Precision injection mould plates used for testing and qualification",
     sections: [
       { type: "text", heading: "Mould Testing & Qualifying", text: "Mould testing is carried out at our premises using injection moulding machines across a range of capacities." },
       { type: "text", heading: "Qualification", text: "Our trained staff qualify moulds through careful stages and deliver validated tools to help ensure successful commissioning at customer sites." },
@@ -259,7 +265,7 @@ const pages = [
   },
   {
     id: "mass-production", slug: "mass-production", route: "/mp", title: "Mass Production", visible: true,
-    heroImage: "/assets/images/mp/inner-bann/opti/mould_testing_1.webp",
+    heroImage: "",
     sections: [
       { type: "text", heading: "Mass Production", text: "We integrate in-house processes with outsource partners to maintain quality and efficiency. Oversight of material selection and mould design supports a successful run from start to finish and helps manage delivery schedules." },
       { type: "text", heading: "Service highlighting points", text: "We continually strive for sustainable manufacturing. Efficient and environmentally considerate practices help improve customer profitability through economical plastic components and industrial solutions." },
@@ -268,7 +274,7 @@ const pages = [
   },
   {
     id: "infrastructure", slug: "infrastructure", route: "/inf", title: "Infrastructure", visible: true,
-    heroImage: "/assets/images/Gallery/images/moulds/thumb/opti/54.webp",
+    heroImage: "/assets/images/cnc1.webp",
     sections: [
       { type: "text", heading: "Machining support", text: "Our machining and CNC facilities support precision mould and component manufacturing." },
       { type: "table", title: "Machining Support", columns: ["Sl.No", "Machine Type", "Machine Name"], rows: machiningRows },
@@ -292,7 +298,14 @@ const pages = [
     sections: [
       { type: "text", heading: "ISO 9001:2015", text: certificateDetails },
       { type: "text", heading: "Quality Policy", text: qualityPolicy },
-      { type: "imageText", certificate: true, heading: "ISO 9001:2015 Certificate", text: certificateDetails, image: "/assets/images/certicates_1-Dua14a-F.jpg" },
+      {
+        type: "imageText",
+        certificate: true,
+        heading: "ISO 9001:2015 Certificate",
+        text: certificateDetails,
+        image: "/certificates/A-R-TECHNO-CRAFT-ISO-9001-2015-Final.pdf",
+        previewImage: "/certificates/A-R-TECHNO-CRAFT-ISO-9001-2015-Final-preview.webp",
+      },
       { type: "imageText", certificate: true, heading: "Quality Certificate", text: "Otabu · Certificate No. 0615Q198423", image: "/assets/images/certify3.webp" },
     ],
     items: [],

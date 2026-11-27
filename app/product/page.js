@@ -6,6 +6,8 @@ export async function generateMetadata() {
   return getPageMetadata("product-design", { title: "AR-TECHNO- CRAFT", description: "Product Design" });
 }
 
+const productDesignImage = "/moulds/thumbs/mould-03-3d-design.webp";
+
 export default function ProductDesignPage() {
-  return <ContentDataPage pageId="product-design" fallbackTitle="Product Design" fallbackImage="/assets/images/product_design_1-BCz0twBW.jpg" />;
+  return <ContentDataPage pageId="product-design" fallbackTitle="Product Design" fallbackImage={productDesignImage} />;
 }

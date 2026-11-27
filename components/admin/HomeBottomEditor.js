@@ -7,7 +7,6 @@ import styles from "./PageSectionEditor.module.css";
 
 const imageTypes = new Set(["image/jpeg", "image/png", "image/webp"]);
 const maxImageSize = 5 * 1024 * 1024;
-const maxVideoSize = 20 * 1024 * 1024;
 const iconOptions = [
   ["FaDraftingCompass", "Design / drafting compass"],
   ["FaCubes", "Raw material / cubes"],
@@ -44,18 +43,6 @@ async function uploadImages(files) {
   const result = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(result.error || "Image upload failed.");
   return result.urls;
-}
-
-async function uploadVideo(file) {
-  if (file.type !== "video/mp4" || !file.size || file.size > maxVideoSize) {
-    throw new Error("Choose an MP4 video no larger than 20 MB.");
-  }
-  const formData = new FormData();
-  formData.append("file", file);
-  const response = await fetch("/api/admin/uploads/home-video", { method: "POST", body: formData, cache: "no-store" });
-  const result = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(result.error || "Video upload failed.");
-  return result.url;
 }
 
 function TextField({ label, value, onChange, type = "text", placeholder, error }) {
@@ -100,15 +87,14 @@ function ImageUpload({ label, value, onChange, onError, multiple = false, onUplo
 
 export default function HomeBottomEditor({ value, onChange, onError, errors = {} }) {
   const [uploadingImages, setUploadingImages] = useState(false);
-  const [uploadingVideo, setUploadingVideo] = useState(false);
   const data = {
     ...seed,
     ...value,
     process: { ...seed.process, ...value?.process, steps: value?.process?.steps || seed.process.steps },
     moulds: { ...seed.moulds, ...value?.moulds, items: value?.moulds?.items || seed.moulds.items },
     certification: { ...seed.certification, ...value?.certification },
-    video: { ...seed.video, ...value?.video },
   };
+  delete data.video;
 
   function patchProcess(values) {
     onChange({ ...data, process: { ...data.process, ...values } });
@@ -144,7 +130,7 @@ export default function HomeBottomEditor({ value, onChange, onError, errors = {}
 
   return <section className={styles.facilitiesCarouselEditor}>
     <div className={styles.sectionHeading}>
-      <div><h2>Bottom section</h2><p>Edit the process steps, moulds, certificate, and corporate video.</p></div>
+      <div><h2>Bottom section</h2><p>Edit the process steps, moulds, and certificate.</p></div>
       <button type="button" className={styles.secondaryButton} onClick={reset}>Reset to live site content</button>
     </div>
 
@@ -223,34 +209,5 @@ export default function HomeBottomEditor({ value, onChange, onError, errors = {}
       />}
     </fieldset>
 
-    <fieldset className={styles.itemCard}>
-      <legend>Corporate video</legend>
-      <TextField label="Heading" value={data.video.heading} error={errors.homeBottomVideoHeading} onChange={(heading) => onChange({ ...data, video: { ...data.video, heading } })} />
-      <div className={styles.fieldsGrid}>
-        <label className={styles.field}><span>MP4 video (up to 20 MB)</span>
-          <input type="file" accept="video/mp4,.mp4" disabled={uploadingVideo} onChange={async (event) => {
-            const input = event.currentTarget;
-            const file = input.files?.[0];
-            if (!file) return;
-            setUploadingVideo(true);
-            onError("");
-            try {
-              const url = await uploadVideo(file);
-              onChange({ ...data, video: { ...data.video, file: url } });
-            } catch (error) {
-              onError(error.message);
-            } finally {
-              setUploadingVideo(false);
-              input.value = "";
-            }
-          }} />
-        </label>
-        <TextField label="Video file URL" value={data.video.file} error={errors.homeBottomVideoFile} onChange={(file) => onChange({ ...data, video: { ...data.video, file } })} />
-        <ImageUpload label="Poster image" value={data.video.poster} onChange={(poster) => onChange({ ...data, video: { ...data.video, poster } })} onError={onError} />
-        <label className={styles.switch}><input type="checkbox" checked={data.video.loop !== false} onChange={(event) => onChange({ ...data, video: { ...data.video, loop: event.target.checked } })} /> Loop</label>
-        <label className={styles.switch}><input type="checkbox" checked={data.video.muted !== false} onChange={(event) => onChange({ ...data, video: { ...data.video, muted: event.target.checked } })} /> Muted</label>
-        <label className={styles.switch}><input type="checkbox" checked={data.video.showControls === true} onChange={(event) => onChange({ ...data, video: { ...data.video, showControls: event.target.checked } })} /> Show player controls</label>
-      </div>
-    </fieldset>
   </section>;
 }

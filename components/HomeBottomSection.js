@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import ImageLightbox from "./ImageLightbox";
 import {
   FaArrowDown,
   FaArrowRight,
@@ -27,82 +27,13 @@ const icons = {
   FaCheckCircle,
 };
 
-function CorporateVideo({ data }) {
-  const frameRef = useRef(null);
-  const videoRef = useRef(null);
-  const [isVisible, setIsVisible] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
-  const [failed, setFailed] = useState(false);
-
-  useEffect(() => {
-    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const updatePreference = () => setReducedMotion(preference.matches);
-    updatePreference();
-    preference.addEventListener("change", updatePreference);
-    return () => preference.removeEventListener("change", updatePreference);
-  }, []);
-
-  useEffect(() => {
-    const frame = frameRef.current;
-    if (!frame) return undefined;
-    if (!("IntersectionObserver" in window)) {
-      const timer = window.setTimeout(() => setIsVisible(true), 0);
-      return () => window.clearTimeout(timer);
-    }
-    const observer = new IntersectionObserver(([entry]) => {
-      setIsVisible(entry.isIntersecting);
-    }, { rootMargin: "120px", threshold: 0.1 });
-    observer.observe(frame);
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return;
-    if (!isVisible || reducedMotion || failed || data.muted === false) {
-      video.pause();
-      return;
-    }
-    const playback = video.play();
-    if (playback) playback.catch(() => setFailed(true));
-  }, [data.file, data.muted, failed, isVisible, reducedMotion]);
-
-  const showPoster = reducedMotion || failed;
-  const showControls = data.showControls === true;
-
-  return <div className={styles.videoFrame} ref={frameRef}>
-    {showPoster
-      ? data.poster && <Image
-        className={styles.videoPoster}
-        src={data.poster}
-        alt={data.heading}
-        fill
-        sizes="(max-width: 860px) 92vw, 40vw"
-        loading="lazy"
-      />
-      : <video
-        ref={videoRef}
-        className={`${styles.video}${showControls ? "" : ` ${styles.videoNoControls}`}`}
-        src={isVisible ? data.file : undefined}
-        poster={data.poster || undefined}
-        autoPlay={isVisible && data.muted !== false}
-        muted={data.muted !== false}
-        loop={data.loop !== false}
-        playsInline
-        preload={isVisible ? "metadata" : "none"}
-        controls={showControls}
-        aria-label={data.heading}
-        onError={() => setFailed(true)}
-      />}
-  </div>;
-}
+const workflowColors = ["#00B4D8", "#FF6B35", "#0B2D48", "#00B4D8"];
 
 export default function HomeBottomSection({ data }) {
   if (!data) return null;
   const steps = (data.process?.steps || []).filter((step) => step.visible !== false);
   const moulds = (data.moulds?.items || []).filter((item) => item.visible !== false && item.image);
   const certificate = data.certification || {};
-  const video = data.video || {};
 
   return <section className={styles.section}>
     <div className="container">
@@ -116,7 +47,7 @@ export default function HomeBottomSection({ data }) {
                 <FaArrowRight className={styles.arrowRight} />
                 <FaArrowDown className={styles.arrowDown} />
               </span>}
-              <article className={styles.processStep} style={{ "--step-color": step.color }}>
+              <article className={styles.processStep} style={{ "--step-color": workflowColors[index % workflowColors.length] }}>
                 <Icon className={styles.processIcon} aria-hidden="true" />
                 <h3>{step.title}</h3>
                 <p>{step.subtitle}</p>
@@ -146,23 +77,14 @@ export default function HomeBottomSection({ data }) {
 
         <section className={styles.column}>
           <h2 className={styles.columnHeading}>{certificate.heading}</h2>
-          {certificate.image && <a className={styles.certificateLink} href={certificate.image} target="_blank" rel="noopener noreferrer">
-            <Image
-              className={styles.certificateImage}
-              src={certificate.image}
-              alt={certificate.heading}
-              width={1241}
-              height={1754}
-              sizes="(max-width: 860px) 92vw, 24vw"
-              loading="lazy"
-            />
-          </a>}
+          {certificate.image && <ImageLightbox
+            src={certificate.image}
+            previewSrc={certificate.previewImage}
+            alt={certificate.alt || certificate.heading}
+            style={{ width: "min(100%, 360px)", marginInline: "auto" }}
+          />}
         </section>
 
-        <section className={styles.column}>
-          <h2 className={styles.columnHeading}>{video.heading}</h2>
-          {video.file && <CorporateVideo data={video} />}
-        </section>
       </div>
     </div>
   </section>;

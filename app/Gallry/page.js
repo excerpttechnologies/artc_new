@@ -1,3 +1,4 @@
+import Image from "next/image";
 import GalleryGrid from "../../components/GalleryGrid";
 import Sidebar from "../../components/Sidebar";
 import { getAll } from "../../lib/db";
@@ -21,9 +22,12 @@ export default async function GalleryPage() {
     <main className="gallery-layout">
       <div className="gallery-main">
         <div className="gallery-hero">
-          <img
-            src="/assets/images/Gallery/images/moulds/thumb/opti/4.png"
-            alt="Main Banner"
+          <Image
+            src="/moulds/moulds-gallery-feature.webp"
+            alt="Precision steel injection mould"
+            fill
+            sizes="(max-width: 860px) 100vw, 75vw"
+            preload
           />
         </div>
         <h2 className="gallery-section-title">Moulds</h2>

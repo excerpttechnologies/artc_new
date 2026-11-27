@@ -35,7 +35,8 @@ function clone(value) {
 }
 
 function normalizeHomeBottom(value) {
-  const bottom = value || {};
+  const bottom = { ...(value || {}) };
+  delete bottom.video;
   return {
     ...homeBottomSeed,
     ...bottom,
@@ -50,7 +51,6 @@ function normalizeHomeBottom(value) {
       items: Array.isArray(bottom.moulds?.items) ? bottom.moulds.items : clone(homeBottomSeed.moulds.items),
     },
     certification: { ...homeBottomSeed.certification, ...bottom.certification },
-    video: { ...homeBottomSeed.video, ...bottom.video },
   };
 }
 
@@ -785,8 +785,6 @@ export default function PageSectionEditor({ record, onSave, notices, busy, setti
       if (!bottom.certification.useCertificatesPageImage && !bottom.certification.image?.trim()) {
         nextErrors.homeBottomCertificationImage = "Choose a certification image.";
       }
-      if (!bottom.video.heading?.trim()) nextErrors.homeBottomVideoHeading = "Enter the video heading.";
-      if (!bottom.video.file?.trim()) nextErrors.homeBottomVideoFile = "Upload an MP4 video or enter its URL.";
 
       const highlights = draft.homeHighlights;
       if (!/^#[0-9a-f]{6}$/i.test(highlights.iconColor || "")) {

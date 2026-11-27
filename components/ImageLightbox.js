@@ -1,12 +1,15 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import styles from "./ImageLightbox.module.css";
+import { isLocalImageSource } from "../lib/imageSource";
 
 export default function ImageLightbox({
   src,
+  previewSrc,
   alt,
-  hint = "Click to view full certificate",
+  hint = "Click to view",
   className = "",
   style,
 }) {
@@ -14,6 +17,10 @@ export default function ImageLightbox({
   const [zoom, setZoom] = useState(1);
   const dialogRef = useRef(null);
   const closeButtonRef = useRef(null);
+  const isPdf = /\.pdf(?:[?#]|$)/i.test(src || "");
+  const thumbnailSrc = previewSrc || (isPdf ? "" : src);
+  const imageSrc = isPdf ? previewSrc : src;
+  const showsImage = Boolean(imageSrc);
 
   useEffect(() => {
     if (!isOpen) return undefined;
@@ -76,7 +83,12 @@ export default function ImageLightbox({
           setIsOpen(true);
         }}
       >
-        <img className={styles.thumbnailImage} src={src} alt={alt || ""} />
+        {thumbnailSrc
+          ? isLocalImageSource(thumbnailSrc)
+            ? <Image className={styles.thumbnailImage} src={thumbnailSrc} alt="" fill sizes="300px" loading="lazy" />
+            : <img className={styles.thumbnailImage} src={thumbnailSrc} alt="" />
+          : <span className={styles.pdfPlaceholder}><strong>PDF</strong><small>Certificate</small></span>}
+        <span className={styles.thumbnailOverlay}>{hint}</span>
       </button>
       <span className={styles.hint}>{hint}</span>
       {isOpen && (
@@ -91,25 +103,49 @@ export default function ImageLightbox({
           }}
         >
           <div className={styles.toolbar}>
-            <button type="button" aria-label="Zoom out" disabled={zoom <= 1} onClick={() => setZoom((value) => Math.max(1, value - 0.5))}>−</button>
-            <span aria-live="polite">{Math.round(zoom * 100)}%</span>
-            <button type="button" aria-label="Zoom in" disabled={zoom >= 3} onClick={() => setZoom((value) => Math.min(3, value + 0.5))}>+</button>
+            {(showsImage || isPdf) && <>
+              <button type="button" aria-label="Zoom out" disabled={zoom <= 1} onClick={() => setZoom((value) => Math.max(1, value - 0.5))}>−</button>
+              <span aria-live="polite">{zoom === 1 ? "Fit" : `${Math.round(zoom * 100)}%`}</span>
+              <button type="button" aria-label="Zoom in" disabled={zoom >= 3} onClick={() => setZoom((value) => Math.min(3, value + 0.5))}>+</button>
+              <button type="button" aria-label="Fit certificate to screen" disabled={zoom === 1} onClick={() => setZoom(1)}>Fit to screen</button>
+            </>}
             <a href={src} download={downloadName}>Download</a>
             <button ref={closeButtonRef} type="button" aria-label="Close full-size certificate" onClick={close}>×</button>
           </div>
           <div
-            className={styles.viewport}
+            className={`${styles.viewport} ${zoom > 1 ? styles.zoomedViewport : ""}`}
             onClick={(event) => {
               if (event.target === event.currentTarget) close();
             }}
           >
-            <img
-              className={styles.fullImage}
-              src={src}
-              alt={alt || ""}
-              style={{ transform: `scale(${zoom})` }}
-              onClick={() => setZoom((value) => value === 1 ? 2 : 1)}
-            />
+            {showsImage
+                ? isLocalImageSource(imageSrc)
+                  ? <Image
+                    className={styles.fullImage}
+                    src={imageSrc}
+                    alt={alt || ""}
+                    width={1600}
+                    height={1200}
+                    sizes="90vw"
+                    loading="lazy"
+                    style={{ transform: `scale(${zoom})` }}
+                  />
+                  : <img
+                    className={styles.fullImage}
+                    src={imageSrc}
+                    alt={alt || ""}
+                    style={{ transform: `scale(${zoom})` }}
+                  />
+              : isPdf
+                ? <iframe
+                className={styles.pdfFrame}
+                src={`${src}#toolbar=0&navpanes=0&view=Fit&zoom=page-fit`}
+                style={{ transform: `scale(${zoom})` }}
+                title={alt || "Certificate PDF"}
+              >
+                <a href={src}>Open the certificate PDF</a>
+              </iframe>
+                : null}
           </div>
         </div>
       )}

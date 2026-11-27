@@ -8,7 +8,7 @@
     "heroImage": "/assets/images/41.webp",
     "facilitiesCarousel": {
       "enabled": true,
-      "ariaLabel": "Product images",
+      "ariaLabel": "Automotive, medical, and toy product images",
       "autoplay": true,
       "speed": 30,
       "pauseOnHover": true,
@@ -16,64 +16,190 @@
       "images": [
         {
           "id": "facility-01",
-          "src": "/assets/images/home-facilities/facility-01.webp",
-          "alt": "Colorful perforated plastic mesh tubes",
+          "src": "/products/automotive/auto-01-reflector-cover.webp",
+          "alt": "Automotive reflector cover",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-02",
-          "src": "/assets/images/home-facilities/facility-02.webp",
-          "alt": "Colorful green, blue and red plastic cups",
+          "src": "/products/automotive/auto-02-reflector-base.webp",
+          "alt": "Automotive reflector base",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-03",
-          "src": "/assets/images/home-facilities/facility-03.webp",
-          "alt": "Yellow, blue, pink and brown perforated mesh tubes",
+          "src": "/products/automotive/auto-03-seat-belt-guide.webp",
+          "alt": "Automotive seat belt guide",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-04",
-          "src": "/assets/images/home-facilities/facility-04.webp",
-          "alt": "Rows of green, blue and red plastic cups",
+          "src": "/products/automotive/auto-04-tail-lamp-shield-clear.webp",
+          "alt": "Clear automotive tail lamp shield",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-05",
-          "src": "/assets/images/home-facilities/facility-05.webp",
-          "alt": "Rows of colorful plastic marker pens",
+          "src": "/products/automotive/auto-05-tail-lamp-shield.webp",
+          "alt": "Automotive tail lamp shield",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-06",
-          "src": "/assets/images/home-facilities/facility-06.webp",
-          "alt": "Precision metal components in a blue tray",
+          "src": "/products/automotive/auto-06-side-indicator.webp",
+          "alt": "Automotive side indicator",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-07",
-          "src": "/assets/images/home-facilities/facility-07.webp",
-          "alt": "Colorful injection-moulded plastic caps",
+          "src": "/products/medical/med-01-nebulizer-part.webp",
+          "alt": "Nebulizer component",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-08",
-          "src": "/assets/images/home-facilities/facility-08.webp",
-          "alt": "Technician working with a 3D printer",
+          "src": "/products/medical/med-02-nebulizer-part.webp",
+          "alt": "Nebulizer component",
           "visible": true,
           "link": ""
         },
         {
           "id": "facility-09",
-          "src": "/assets/images/home-facilities/facility-09.webp",
-          "alt": "Colorful plastic toy nuts and bolts",
+          "src": "/products/medical/med-03-nebulizer-cap.webp",
+          "alt": "Nebulizer cap",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-10",
+          "src": "/products/medical/med-04-urine-bag-handle.webp",
+          "alt": "Urine bag handle",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-11",
+          "src": "/products/medical/med-05-urine-bag-cap.webp",
+          "alt": "Urine bag cap",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-12",
+          "src": "/products/medical/med-06-urine-bag-connector.webp",
+          "alt": "Urine bag connector",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-13",
+          "src": "/products/medical/med-07-humidification-part.webp",
+          "alt": "Humidification component",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-14",
+          "src": "/products/medical/med-08-humidification-cup.webp",
+          "alt": "Humidification cup",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-15",
+          "src": "/products/medical/med-09-humidification-connector.webp",
+          "alt": "Humidification connector",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-16",
+          "src": "/products/medical/med-10-humidification-connector.webp",
+          "alt": "Humidification connector, second design",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-17",
+          "src": "/products/medical/med-11-humidification-twin-tube.webp",
+          "alt": "Humidification twin tube",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-18",
+          "src": "/products/medical/med-12-humidification-elbow.webp",
+          "alt": "Humidification elbow",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-19",
+          "src": "/products/toys/toy-01-construction-trucks.webp",
+          "alt": "Toy construction trucks",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-20",
+          "src": "/products/toys/toy-02-elephant-pull-toy.webp",
+          "alt": "Blue elephant pull toy",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-21",
+          "src": "/products/toys/toy-03-suv-model.webp",
+          "alt": "Toy SUV model",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-22",
+          "src": "/products/toys/toy-04-bunny-ride-on.webp",
+          "alt": "Bunny ride-on toy",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-23",
+          "src": "/products/toys/toy-05-shape-sorter.webp",
+          "alt": "Shape sorter toy",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-24",
+          "src": "/products/toys/toy-06-toy-collection.webp",
+          "alt": "Collection of moulded toys",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-25",
+          "src": "/products/toys/toy-07-ice-cream-set.webp",
+          "alt": "Toy ice cream set",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-26",
+          "src": "/products/toys/toy-08-digital-ice-lolly.webp",
+          "alt": "Digital ice lolly toy",
+          "visible": true,
+          "link": ""
+        },
+        {
+          "id": "facility-27",
+          "src": "/products/toys/toy-09-dino-figure.webp",
+          "alt": "Dinosaur toy figure",
           "visible": true,
           "link": ""
         }
@@ -175,15 +301,9 @@
       "certification": {
         "heading": "Certification",
         "useCertificatesPageImage": true,
-        "image": ""
-      },
-      "video": {
-        "heading": "Corporate Video",
-        "file": "/assets/videos/corporate-video.mp4",
-        "poster": "/assets/images/home/video-poster.jpg",
-        "loop": true,
-        "muted": true,
-        "showControls": false
+        "image": "",
+        "previewImage": "/certificates/A-R-TECHNO-CRAFT-ISO-9001-2015-Final-preview.webp",
+        "alt": "AR Techno Craft ISO 9001:2015 certificate"
       }
     },
     "sections": [
@@ -192,8 +312,8 @@
         "items": [
           {
             "id": "hero-slide-01",
-            "image": "/assets/images/home-slider/slide-01.webp",
-            "alt": "Colourful numbered injection-moulded plastic components",
+            "image": "/assets/images/infrastructure/infrastructure-13.png",
+            "alt": "Precision injection mould tool plates from AR Techno Craft",
             "heading": "providing friendly consultation on product design, mould design and manufacture and supply of the highest quality injection moulded components.",
             "text": "",
             "buttonLabel": "",
@@ -212,8 +332,8 @@
           },
           {
             "id": "hero-slide-03",
-            "image": "/assets/images/home-slider/slide-03.webp",
-            "alt": "Precision industrial moulding machinery",
+            "image": "/assets/images/infrastructure/bfw-cnc-operator.webp",
+            "alt": "Operator working at a BFW CNC machining centre",
             "heading": "Engineered to be enjoyed",
             "text": "",
             "buttonLabel": "",
@@ -417,14 +537,8 @@
           {
             "type": "image",
             "title": "Certification",
-            "image": "/assets/images/certify3-BtZagwWK.jpg",
-            "alt": "ISO 9001:2015 Otabu certificate"
-          },
-          {
-            "type": "video",
-            "title": "Corporate Video",
-            "src": "/assets/images/video.mp4",
-            "poster": "/assets/images/hp1.webp"
+            "image": "/certificates/A-R-TECHNO-CRAFT-ISO-9001-2015-Final-preview.webp",
+            "alt": "AR Techno Craft ISO 9001:2015 certificate"
           }
         ]
       },
@@ -467,7 +581,7 @@
     "route": "/about",
     "title": "Company Profile",
     "visible": true,
-    "heroImage": "/assets/images/company_profile_1-CVaGTy2M.jpg",
+    "heroImage": "",
     "sections": [
       {
         "type": "text",
@@ -507,7 +621,7 @@
     "route": "/company-profile",
     "title": "Company Profile",
     "visible": true,
-    "heroImage": "/assets/images/company_profile_1-CVaGTy2M.jpg",
+    "heroImage": "",
     "sections": [
       {
         "type": "text",
@@ -588,7 +702,7 @@
     "route": "/product",
     "title": "Product Design",
     "visible": true,
-    "heroImage": "/assets/images/product_design_1-BCz0twBW.jpg",
+    "heroImage": "/moulds/thumbs/mould-03-3d-design.webp",
     "sections": [
       {
         "type": "text",
@@ -604,7 +718,8 @@
     "route": "/Rapid",
     "title": "Rapid Prototype",
     "visible": true,
-    "heroImage": "/assets/images/product/inner-bann/opti/rapid_protype_1.webp",
+    "heroImage": "/assets/images/cnc1.webp",
+    "heroAlt": "CNC machine used for precision tooling and prototyping",
     "sections": [
       {
         "type": "text",
@@ -637,7 +752,7 @@
     "route": "/mould",
     "title": "Mould Design",
     "visible": true,
-    "heroImage": "/assets/images/mould/inner-bann/opti/mould_design_1.webp",
+    "heroImage": "/gallery/mould-design/mould-design-hero.webp",
     "sections": [
       {
         "type": "text",
@@ -645,7 +760,193 @@
         "heading": "Mould Design",
         "text": "With our wide ranging experience in tooling, we have the expertise and perspectives to design and deliver. Staying sharp and up to date with these fundamental skills allows us to invent higher innovative solutions, continuously reinventing how we do molds. Understanding the crux of the technical outlook permits us to approach our designs with endless creativity. Addtionaly, using automated programs allows us to test our designs before going into production, giving us added flexibility when designing and engineering molds."
       }
-    ]
+    ],
+    "gallery": {
+      "items": [
+        {
+          "id": "mould-design-01",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-01.webp",
+          "fullImage": "/gallery/mould-design/mould-design-01.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-02",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-02.webp",
+          "fullImage": "/gallery/mould-design/mould-design-02.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-03",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-03.webp",
+          "fullImage": "/gallery/mould-design/mould-design-03.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-04",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-04.webp",
+          "fullImage": "/gallery/mould-design/mould-design-04.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-05",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-05.webp",
+          "fullImage": "/gallery/mould-design/mould-design-05.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-06",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-06.webp",
+          "fullImage": "/gallery/mould-design/mould-design-06.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-07",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-07.webp",
+          "fullImage": "/gallery/mould-design/mould-design-07.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-08",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-08.webp",
+          "fullImage": "/gallery/mould-design/mould-design-08.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-09",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-09.webp",
+          "fullImage": "/gallery/mould-design/mould-design-09.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-10",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-10.webp",
+          "fullImage": "/gallery/mould-design/mould-design-10.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-11",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-11.webp",
+          "fullImage": "/gallery/mould-design/mould-design-11.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-12",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-12.webp",
+          "fullImage": "/gallery/mould-design/mould-design-12.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-13",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-13.webp",
+          "fullImage": "/gallery/mould-design/mould-design-13.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-14",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-14.webp",
+          "fullImage": "/gallery/mould-design/mould-design-14.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-15",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-15.webp",
+          "fullImage": "/gallery/mould-design/mould-design-15.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-16",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-16.webp",
+          "fullImage": "/gallery/mould-design/mould-design-16.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-17",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-17.webp",
+          "fullImage": "/gallery/mould-design/mould-design-17.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-18",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-18.webp",
+          "fullImage": "/gallery/mould-design/mould-design-18.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-19",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-19.webp",
+          "fullImage": "/gallery/mould-design/mould-design-19.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-20",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-20.webp",
+          "fullImage": "/gallery/mould-design/mould-design-20.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-21",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-21.webp",
+          "fullImage": "/gallery/mould-design/mould-design-21.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-22",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-22.webp",
+          "fullImage": "/gallery/mould-design/mould-design-22.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-23",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-23.webp",
+          "fullImage": "/gallery/mould-design/mould-design-23.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-24",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-24.webp",
+          "fullImage": "/gallery/mould-design/mould-design-24.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-25",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-25.webp",
+          "fullImage": "/gallery/mould-design/mould-design-25.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        },
+        {
+          "id": "mould-design-26",
+          "thumbnail": "/gallery/mould-design/thumbs/mould-design-26.webp",
+          "fullImage": "/gallery/mould-design/mould-design-26.webp",
+          "alt": "Precision injection mould design by AR Techno Craft",
+          "visible": true
+        }
+      ]
+    }
   },
   {
     "id": "mould-manufacturing",
@@ -653,7 +954,7 @@
     "route": "/mmanu",
     "title": "Mould manufacturing",
     "visible": true,
-    "heroImage": "/assets/images/mmanu/inner-bann/opti/mould_manufacturing_1.webp",
+    "heroImage": "",
     "sections": [
       {
         "type": "text",
@@ -681,7 +982,8 @@
     "route": "/mtq",
     "title": "Mould Testing & Qualifying",
     "visible": true,
-    "heroImage": "/assets/images/mtq/inner-bann/opti/mass_production_1.webp",
+    "heroImage": "/assets/images/infrastructure/infrastructure-13.png",
+    "heroAlt": "Precision injection mould plates used for testing and qualification",
     "sections": [
       {
         "type": "text",
@@ -703,7 +1005,7 @@
     "route": "/mp",
     "title": "Mass Production",
     "visible": true,
-    "heroImage": "/assets/images/mp/inner-bann/opti/mould_testing_1.webp",
+    "heroImage": "",
     "sections": [
       {
         "type": "text",
@@ -729,7 +1031,7 @@
     "route": "/inf",
     "title": "Infrastructure",
     "visible": true,
-    "heroImage": "/assets/images/Gallery/images/moulds/thumb/opti/54.webp",
+    "heroImage": "/assets/images/cnc1.webp",
     "sections": [
       {
         "type": "text",
@@ -738,7 +1040,7 @@
       },
       {
         "type": "gallery",
-        "heading": "CNC and Infrastructure Gallery",
+        "heading": "",
         "items": [
           {
             "image": "/assets/images/cnc1.webp",
@@ -753,72 +1055,8 @@
             "caption": "CNC machine 3"
           },
           {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/46.webp",
-            "caption": "Infrastructure 1"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/47.webp",
-            "caption": "Infrastructure 2"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/48.webp",
-            "caption": "Infrastructure 3"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/49.webp",
-            "caption": "Infrastructure 4"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/50.webp",
-            "caption": "Infrastructure 5"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/51.webp",
-            "caption": "Infrastructure 6"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/52.webp",
-            "caption": "Infrastructure 7"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/53.webp",
-            "caption": "Infrastructure 8"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/35.webp",
-            "caption": "Infrastructure 9"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/36.webp",
-            "caption": "Infrastructure 10"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/37.webp",
-            "caption": "Infrastructure 11"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/9.webp",
-            "caption": "Infrastructure 12"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/54.webp",
-            "caption": "Infrastructure 13"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/55.webp",
-            "caption": "Infrastructure 14"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/56.webp",
-            "caption": "Infrastructure 15"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/57.webp",
-            "caption": "Infrastructure 16"
-          },
-          {
-            "image": "/assets/images/Gallery/images/moulds/thumb/opti/58.webp",
-            "caption": "Infrastructure 17"
+            "image": "/assets/images/infrastructure/injection-machine.webp",
+            "caption": "Injection moulding machine"
           }
         ]
       }
@@ -950,7 +1188,8 @@
         "items": [
           {
             "title": "ISO 9001:2015 Certificate",
-            "image": "/assets/images/home/certificate.jpg",
+            "image": "/certificates/A-R-TECHNO-CRAFT-ISO-9001-2015-Final.pdf",
+            "previewImage": "/certificates/A-R-TECHNO-CRAFT-ISO-9001-2015-Final-preview.webp",
             "visible": true
           }
         ]

@@ -7,5 +7,5 @@ export async function generateMetadata() {
 }
 
 export default function MouldManufacturingPage() {
-  return <ContentDataPage pageId="mould-manufacturing" fallbackTitle="Mould manufacturing" fallbackImage="/assets/images/mmanu/inner-bann/opti/mould_manufacturing_1.webp" />;
+  return <ContentDataPage pageId="mould-manufacturing" fallbackTitle="Mould manufacturing" />;
 }

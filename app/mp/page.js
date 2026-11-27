@@ -7,5 +7,5 @@ export async function generateMetadata() {
 }
 
 export default function MassProductionPage() {
-  return <ContentDataPage pageId="mass-production" fallbackTitle="Mass Production" fallbackImage="/assets/images/mp/inner-bann/opti/mould_testing_1.webp" />;
+  return <ContentDataPage pageId="mass-production" fallbackTitle="Mass Production" />;
 }

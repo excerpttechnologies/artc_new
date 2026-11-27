@@ -22,5 +22,152 @@
     "source": "Chat assistant",
     "createdAt": "2026-01-02T10:00:00.000Z",
     "status": "New"
+  },
+  {
+    "id": "6702ae58-ca35-4c0c-bde5-29f124f5eb6f",
+    "name": "",
+    "phone": "6362950139",
+    "email": "banashettyshraddha@gmail.com",
+    "product": "Jigs & Fixtures",
+    "requirement": "Jigs & Fixtures",
+    "source": "Chat assistant",
+    "status": "New",
+    "createdAt": "2026-11-23T10:56:31.153Z",
+    "updatedAt": "2026-11-23T11:12:20.973Z",
+    "pageUrl": "/",
+    "sessionId": "85bd4820-5652-49c2-86e2-dd37e3fffbc8",
+    "conversation": [
+      {
+        "role": "visitor",
+        "text": "6362950139",
+        "time": "2026-11-23T10:56:31.153Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What is your email address?",
+        "time": "2026-11-23T10:56:31.153Z"
+      },
+      {
+        "role": "visitor",
+        "text": "banashettyshraddha@gmail.com",
+        "time": "2026-11-23T10:56:42.170Z"
+      },
+      {
+        "role": "assistant",
+        "text": "Enquiry summary\nEnquiry: Press Tools\nProduct details: Two-plate mould for a bottle cap\nQuantity / requirement: 10000 pieces per month, PP material, 2 cavity\nName: shraddha\nPhone: 6362950139\nEmail: banashettyshraddha@gmail.com\n\nThank you! Our team will contact you shortly.",
+        "time": "2026-11-23T10:56:45.704Z"
+      },
+      {
+        "role": "assistant",
+        "text": "👋 What are you looking for?",
+        "time": "2026-11-23T10:56:45.935Z"
+      },
+      {
+        "role": "visitor",
+        "text": "Jigs & Fixtures",
+        "time": "2026-11-23T11:12:20.843Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What operation or component should the jig or fixture support?",
+        "time": "2026-11-23T11:12:20.973Z"
+      }
+    ]
+  },
+  {
+    "id": "13ef7adf-f57b-454e-9331-8ade047b80fa",
+    "name": "ss",
+    "phone": "6362950139",
+    "email": "banashettyshraddha@gmail.com",
+    "product": "Injection Moulds",
+    "requirement": "Injection Moulds",
+    "source": "Chat assistant",
+    "status": "New",
+    "createdAt": "2026-11-24T06:19:28.427Z",
+    "updatedAt": "2026-11-24T06:20:35.128Z",
+    "pageUrl": "/",
+    "sessionId": "27d1d559-22d2-4dd7-aa3b-a59d0fca027d",
+    "conversation": [
+      {
+        "role": "visitor",
+        "text": "Other Enquiry",
+        "time": "2026-11-24T06:19:28.427Z"
+      },
+      {
+        "role": "assistant",
+        "text": "Please tell us a little more about your enquiry.",
+        "time": "2026-11-24T06:19:28.498Z"
+      },
+      {
+        "role": "visitor",
+        "text": "Injection Moulds",
+        "time": "2026-11-24T06:19:31.081Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What product do you need an injection mould for?",
+        "time": "2026-11-24T06:19:31.725Z"
+      },
+      {
+        "role": "visitor",
+        "text": "xyz",
+        "time": "2026-11-24T06:19:48.982Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What quantity or other requirement details should we know?",
+        "time": "2026-11-24T06:19:49.622Z"
+      },
+      {
+        "role": "visitor",
+        "text": "23",
+        "time": "2026-11-24T06:19:56.283Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What is your name?",
+        "time": "2026-11-24T06:19:56.932Z"
+      },
+      {
+        "role": "visitor",
+        "text": "ss",
+        "time": "2026-11-24T06:20:00.509Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What is the best 10-digit Indian mobile number to reach you?",
+        "time": "2026-11-24T06:20:01.153Z"
+      },
+      {
+        "role": "visitor",
+        "text": "6362950139",
+        "time": "2026-11-24T06:20:23.194Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What is your email address?",
+        "time": "2026-11-24T06:20:23.852Z"
+      },
+      {
+        "role": "visitor",
+        "text": "banashettyshraddha@gmail.com",
+        "time": "2026-11-24T06:20:27.049Z"
+      },
+      {
+        "role": "assistant",
+        "text": "Enquiry summary\nEnquiry: Injection Moulds\nProduct details: xyz\nQuantity / requirement: 23\nName: ss\nPhone: 6362950139\nEmail: banashettyshraddha@gmail.com\n\nThank you! Our team will contact you shortly.",
+        "time": "2026-11-24T06:20:29.348Z"
+      },
+      {
+        "role": "visitor",
+        "text": "Injection Moulds",
+        "time": "2026-11-24T06:20:34.479Z"
+      },
+      {
+        "role": "assistant",
+        "text": "What product do you need an injection mould for?",
+        "time": "2026-11-24T06:20:35.128Z"
+      }
+    ]
   }
 ]

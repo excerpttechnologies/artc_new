@@ -6,7 +6,10 @@
     "categoryId": "category-automotive-parts",
     "shortDescription": "Precision moulded cover component for automotive reflector assemblies.",
     "description": "Precision moulded cover component for automotive reflector assemblies.",
-    "images": [],
+    "images": [
+      "/products/automotive/auto-01-reflector-cover.webp"
+    ],
+    "mainImage": "/products/automotive/auto-01-reflector-cover.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Reflector Cover | AR TECHNO CRAFT",
@@ -20,7 +23,10 @@
     "categoryId": "category-automotive-parts",
     "shortDescription": "Moulded base component developed for automotive reflector assemblies.",
     "description": "Moulded base component developed for automotive reflector assemblies.",
-    "images": [],
+    "images": [
+      "/products/automotive/auto-02-reflector-base.webp"
+    ],
+    "mainImage": "/products/automotive/auto-02-reflector-base.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Reflector Base | AR TECHNO CRAFT",
@@ -34,7 +40,10 @@
     "categoryId": "category-automotive-parts",
     "shortDescription": "Automotive tail lamp shield component, type 1.",
     "description": "Automotive tail lamp shield component, type 1.",
-    "images": [],
+    "images": [
+      "/products/automotive/auto-04-tail-lamp-shield-clear.webp"
+    ],
+    "mainImage": "/products/automotive/auto-04-tail-lamp-shield-clear.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Tail Lamp Shield (Type 1) | AR TECHNO CRAFT",
@@ -48,7 +57,10 @@
     "categoryId": "category-automotive-parts",
     "shortDescription": "Automotive tail lamp shield component, type 2.",
     "description": "Automotive tail lamp shield component, type 2.",
-    "images": [],
+    "images": [
+      "/products/automotive/auto-05-tail-lamp-shield.webp"
+    ],
+    "mainImage": "/products/automotive/auto-05-tail-lamp-shield.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Tail Lamp Shield (Type 2) | AR TECHNO CRAFT",
@@ -63,8 +75,10 @@
     "shortDescription": "Moulded seat-belt guide component for automotive applications.",
     "description": "Moulded seat-belt guide component for automotive applications.",
     "images": [
+      "/products/automotive/auto-03-seat-belt-guide.webp",
       "/assets/images/seatbelt.webp"
     ],
+    "mainImage": "/products/automotive/auto-03-seat-belt-guide.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Seat Belt Guide | AR TECHNO CRAFT",
@@ -78,7 +92,10 @@
     "categoryId": "category-automotive-parts",
     "shortDescription": "Left-hand side indicator component for automotive applications.",
     "description": "Left-hand side indicator component for automotive applications.",
-    "images": [],
+    "images": [
+      "/products/automotive/auto-06-side-indicator.webp"
+    ],
+    "mainImage": "/products/automotive/auto-06-side-indicator.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Side Indicator (LH) | AR TECHNO CRAFT",
@@ -92,7 +109,10 @@
     "categoryId": "category-automotive-parts",
     "shortDescription": "Right-hand side indicator component for automotive applications.",
     "description": "Right-hand side indicator component for automotive applications.",
-    "images": [],
+    "images": [
+      "/products/automotive/auto-06-side-indicator.webp"
+    ],
+    "mainImage": "/products/automotive/auto-06-side-indicator.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Side Indicator (RH) | AR TECHNO CRAFT",
@@ -106,7 +126,11 @@
     "categoryId": "category-medical-parts",
     "shortDescription": "Precision moulded components for nebulizer assemblies.",
     "description": "Precision moulded components for nebulizer assemblies.",
-    "images": [],
+    "images": [
+      "/products/medical/med-01-nebulizer-part.webp",
+      "/products/medical/med-02-nebulizer-part.webp"
+    ],
+    "mainImage": "/products/medical/med-01-nebulizer-part.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Nebulizer Parts | AR TECHNO CRAFT",
@@ -120,7 +144,12 @@
     "categoryId": "category-medical-parts",
     "shortDescription": "Moulded components developed for urine-bag assemblies.",
     "description": "Moulded components developed for urine-bag assemblies.",
-    "images": [],
+    "images": [
+      "/products/medical/med-04-urine-bag-handle.webp",
+      "/products/medical/med-05-urine-bag-cap.webp",
+      "/products/medical/med-06-urine-bag-connector.webp"
+    ],
+    "mainImage": "/products/medical/med-04-urine-bag-handle.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Urine Bag Parts | AR TECHNO CRAFT",
@@ -134,12 +163,37 @@
     "categoryId": "category-medical-parts",
     "shortDescription": "Precision components for intersurgical humidification products.",
     "description": "Precision components for intersurgical humidification products.",
-    "images": [],
+    "images": [
+      "/products/medical/med-07-humidification-part.webp",
+      "/products/medical/med-08-humidification-cup.webp",
+      "/products/medical/med-09-humidification-connector.webp",
+      "/products/medical/med-10-humidification-connector.webp",
+      "/products/medical/med-11-humidification-twin-tube.webp",
+      "/products/medical/med-12-humidification-elbow.webp"
+    ],
+    "mainImage": "/products/medical/med-07-humidification-part.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Intersurgical Humidification Parts | AR TECHNO CRAFT",
     "seoDescription": "Precision components for intersurgical humidification products.",
     "sortOrder": 9
+  },
+  {
+    "id": "product-nebulizer-cap",
+    "name": "Nebulizer Cap",
+    "slug": "nebulizer-cap",
+    "categoryId": "category-medical-parts",
+    "shortDescription": "Moulded cap component for nebulizer assemblies.",
+    "description": "Moulded cap component for nebulizer assemblies.",
+    "images": [
+      "/products/medical/med-03-nebulizer-cap.webp"
+    ],
+    "mainImage": "/products/medical/med-03-nebulizer-cap.webp",
+    "specifications": [],
+    "visible": true,
+    "seoTitle": "Nebulizer Cap | AR TECHNO CRAFT",
+    "seoDescription": "Moulded cap component for nebulizer assemblies.",
+    "sortOrder": 10
   },
   {
     "id": "product-toy-car",
@@ -148,7 +202,10 @@
     "categoryId": "category-toys",
     "shortDescription": "Injection-moulded toy car components.",
     "description": "Injection-moulded toy car components.",
-    "images": [],
+    "images": [
+      "/products/toys/toy-03-suv-model.webp"
+    ],
+    "mainImage": "/products/toys/toy-03-suv-model.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Toy Car | AR TECHNO CRAFT",
@@ -176,7 +233,10 @@
     "categoryId": "category-toys",
     "shortDescription": "Moulded parts for an elephant pull toy.",
     "description": "Moulded parts for an elephant pull toy.",
-    "images": [],
+    "images": [
+      "/products/toys/toy-02-elephant-pull-toy.webp"
+    ],
+    "mainImage": "/products/toys/toy-02-elephant-pull-toy.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Elephant Pull Toy | AR TECHNO CRAFT",
@@ -190,7 +250,10 @@
     "categoryId": "category-toys",
     "shortDescription": "Injection-moulded components for a shape sorter cube.",
     "description": "Injection-moulded components for a shape sorter cube.",
-    "images": [],
+    "images": [
+      "/products/toys/toy-05-shape-sorter.webp"
+    ],
+    "mainImage": "/products/toys/toy-05-shape-sorter.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Shape Sorter Cube | AR TECHNO CRAFT",
@@ -204,7 +267,10 @@
     "categoryId": "category-toys",
     "shortDescription": "Moulded components for a digital ice-lolly toy.",
     "description": "Moulded components for a digital ice-lolly toy.",
-    "images": [],
+    "images": [
+      "/products/toys/toy-08-digital-ice-lolly.webp"
+    ],
+    "mainImage": "/products/toys/toy-08-digital-ice-lolly.webp",
     "specifications": [],
     "visible": true,
     "seoTitle": "Digital Ice Lolly | AR TECHNO CRAFT",
@@ -271,71 +337,88 @@
     "id": "71240135-7deb-484e-aefa-c60dfc275904"
   },
   {
-    "id": "product-plastic-clips",
-    "name": "Colored Plastic Clips",
-    "slug": "colored-plastic-clips",
-    "categoryId": "category-products",
-    "shortDescription": "Colorful plastic clips in assorted shapes.",
-    "description": "Colorful plastic clips in assorted shapes.",
+    "id": "product-construction-trucks",
+    "name": "Construction Trucks",
+    "slug": "construction-trucks",
+    "categoryId": "category-toys",
+    "shortDescription": "Injection-moulded construction truck toy set.",
+    "description": "Injection-moulded construction truck toy set.",
     "images": [
-      "/assets/images/products/product-01.webp"
+      "/products/toys/toy-01-construction-trucks.webp"
     ],
-    "mainImage": "/assets/images/products/product-01.webp",
+    "mainImage": "/products/toys/toy-01-construction-trucks.webp",
     "specifications": [],
     "visible": true,
-    "seoTitle": "Colored Plastic Clips | AR TECHNO CRAFT",
-    "seoDescription": "Colorful plastic clips in assorted shapes.",
-    "sortOrder": 0
+    "seoTitle": "Construction Trucks | AR TECHNO CRAFT",
+    "seoDescription": "Injection-moulded construction truck toy set.",
+    "sortOrder": 19
   },
   {
-    "id": "product-purple-pop-it-toy",
-    "name": "Purple Pop-It Toy",
-    "slug": "purple-pop-it-toy",
-    "categoryId": "category-products",
-    "shortDescription": "Purple pop-it sensory toy.",
-    "description": "Purple pop-it sensory toy.",
+    "id": "product-bunny-ride-on",
+    "name": "Bunny Ride-On",
+    "slug": "bunny-ride-on",
+    "categoryId": "category-toys",
+    "shortDescription": "Injection-moulded components for a bunny ride-on toy.",
+    "description": "Injection-moulded components for a bunny ride-on toy.",
     "images": [
-      "/assets/images/products/product-02.webp"
+      "/products/toys/toy-04-bunny-ride-on.webp"
     ],
-    "mainImage": "/assets/images/products/product-02.webp",
+    "mainImage": "/products/toys/toy-04-bunny-ride-on.webp",
     "specifications": [],
     "visible": true,
-    "seoTitle": "Purple Pop-It Toy | AR TECHNO CRAFT",
-    "seoDescription": "Purple pop-it sensory toy.",
-    "sortOrder": 1
+    "seoTitle": "Bunny Ride-On | AR TECHNO CRAFT",
+    "seoDescription": "Injection-moulded components for a bunny ride-on toy.",
+    "sortOrder": 20
   },
   {
-    "id": "product-colorful-caps-containers",
-    "name": "Colorful Plastic Caps and Containers",
-    "slug": "colorful-plastic-caps-containers",
-    "categoryId": "category-products",
-    "shortDescription": "Colorful plastic caps and containers.",
-    "description": "Colorful plastic caps and containers.",
+    "id": "product-toy-collection",
+    "name": "Toy Collection",
+    "slug": "toy-collection",
+    "categoryId": "category-toys",
+    "shortDescription": "A collection of injection-moulded plastic toys.",
+    "description": "A collection of injection-moulded plastic toys.",
     "images": [
-      "/assets/images/products/product-03.webp"
+      "/products/toys/toy-06-toy-collection.webp"
     ],
-    "mainImage": "/assets/images/products/product-03.webp",
+    "mainImage": "/products/toys/toy-06-toy-collection.webp",
     "specifications": [],
     "visible": true,
-    "seoTitle": "Colorful Plastic Caps and Containers | AR TECHNO CRAFT",
-    "seoDescription": "Colorful plastic caps and containers.",
-    "sortOrder": 2
+    "seoTitle": "Toy Collection | AR TECHNO CRAFT",
+    "seoDescription": "A collection of injection-moulded plastic toys.",
+    "sortOrder": 21
   },
   {
-    "id": "product-toy-doctor-kit",
-    "name": "Toy Doctor Kit",
-    "slug": "toy-doctor-kit",
-    "categoryId": "category-products",
-    "shortDescription": "Colorful plastic toy doctor kit.",
-    "description": "Colorful plastic toy doctor kit.",
+    "id": "product-ice-cream-toy-set",
+    "name": "Ice Cream Toy Set",
+    "slug": "ice-cream-toy-set",
+    "categoryId": "category-toys",
+    "shortDescription": "Injection-moulded components for a toy ice cream set.",
+    "description": "Injection-moulded components for a toy ice cream set.",
     "images": [
-      "/assets/images/products/product-04.webp"
+      "/products/toys/toy-07-ice-cream-set.webp"
     ],
-    "mainImage": "/assets/images/products/product-04.webp",
+    "mainImage": "/products/toys/toy-07-ice-cream-set.webp",
     "specifications": [],
     "visible": true,
-    "seoTitle": "Toy Doctor Kit | AR TECHNO CRAFT",
-    "seoDescription": "Colorful plastic toy doctor kit.",
-    "sortOrder": 3
+    "seoTitle": "Ice Cream Toy Set | AR TECHNO CRAFT",
+    "seoDescription": "Injection-moulded components for a toy ice cream set.",
+    "sortOrder": 22
+  },
+  {
+    "id": "product-dinosaur-figure",
+    "name": "Dinosaur Figure",
+    "slug": "dinosaur-figure",
+    "categoryId": "category-toys",
+    "shortDescription": "Injection-moulded dinosaur toy figure.",
+    "description": "Injection-moulded dinosaur toy figure.",
+    "images": [
+      "/products/toys/toy-09-dino-figure.webp"
+    ],
+    "mainImage": "/products/toys/toy-09-dino-figure.webp",
+    "specifications": [],
+    "visible": true,
+    "seoTitle": "Dinosaur Figure | AR TECHNO CRAFT",
+    "seoDescription": "Injection-moulded dinosaur toy figure.",
+    "sortOrder": 23
   }
 ]
